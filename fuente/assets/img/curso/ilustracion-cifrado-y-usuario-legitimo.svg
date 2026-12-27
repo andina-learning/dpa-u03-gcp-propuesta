@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img"
+     aria-label="Tres tarjetas en fila; en cada una, una persona frente al mismo dato. En la primera, rotulada «cifrado en reposo» y «quien obtiene acceso físico o lógico al medio de almacenamiento», el dato está dentro de un disco, oscuro y con un candado cerrado. En la segunda, rotulada «cifrado en tránsito» y «quien intercepta la comunicación», el dato viaja por un canal entre dos equipos, también oscuro y con el candado cerrado. En la tercera, rotulada «Ninguno de los dos protege», «un usuario legítimo» y «para él los datos se descifran de manera transparente», la persona lleva una credencial y el dato aparece en amarillo, con sus renglones a la vista y el candado abierto.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · dpa-u03-gcp · tema 3 (cuerpo · 3.1, después del párrafo del
+       primer «Importante», «El cifrado no equivale a cumplimiento…», y antes de «Conviene precisar dos términos…»)
+       Concepto (DI): «Ninguno de los dos protege frente al riesgo más frecuente en organizaciones de salud: un usuario
+       legítimo que consulta información que no le corresponde, porque para él los datos se descifran de manera
+       transparente.»
+       El mismo dato en las tres tarjetas: cerrado ante quien obtiene el medio y ante quien intercepta; abierto ante
+       el usuario legítimo.
+       Único amarillo: el dato descifrado, en la tercera tarjeta.
+       Rótulos literales del DI. Quedan fuera la mitigación (control de acceso, seudonimización, auditoría) y la
+       gestión de las llaves: otras ideas del párrafo. Guion en insumos/ILUSTRACIONES-tema3.md. -->
+  <defs>
+    <linearGradient id="ilu-cifrado-y-usuario-legitimo-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <filter id="ilu-cifrado-y-usuario-legitimo-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+    <marker id="ilu-cifrado-y-usuario-legitimo-punta" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="4.4" markerHeight="4.4" orient="auto">
+      <path d="M2 1 L10 6 L2 11" fill="none" stroke="#3A93D0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="440" rx="18" fill="url(#ilu-cifrado-y-usuario-legitimo-fondo)"/>
+
+  <g filter="url(#ilu-cifrado-y-usuario-legitimo-sombra)" fill="#FFFFFF">
+    <rect x="90"  y="62" width="300" height="250" rx="16"/>
+    <rect x="450" y="62" width="300" height="250" rx="16"/>
+    <rect x="810" y="62" width="300" height="250" rx="16"/>
+  </g>
+  <!-- ══ 1 · Cifrado en reposo: quien obtiene acceso al medio de almacenamiento ══ -->
+  <g>
+    <path d="M118 234 V224 a34 30 0 0 1 68 0 V234 Z" fill="#E8EDF5" stroke="#00417B" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="152" cy="160" r="19" fill="#E8EDF5" stroke="#00417B" stroke-width="5"/>
+  </g>
+  <path d="M200 190 H230" fill="none" stroke="#3A93D0" stroke-width="5" stroke-linecap="round" marker-end="url(#ilu-cifrado-y-usuario-legitimo-punta)"/>
+  <g>
+    <path d="M243 112 V262 a62 16 0 0 0 124 0 V112" fill="#FFFFFF" stroke="#00417B" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="305" cy="112" rx="62" ry="16" fill="#E8EDF5" stroke="#00417B" stroke-width="5"/>
+    <path d="M243 140 a62 16 0 0 0 124 0" fill="none" stroke="#3A93D0" stroke-width="3.5" opacity=".7"/>
+  </g>
+  <g>
+    <rect x="265" y="175" width="80" height="62" rx="9" fill="#132B41"/>
+    <path d="M297 207 V199 a8 8 0 0 1 16 0 V207" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="291" y="206" width="28" height="22" rx="5" fill="#FFFFFF"/>
+    <circle cx="305" cy="215" r="3.2" fill="#132B41"/><rect x="303.6" y="215" width="2.8" height="8" rx="1.4" fill="#132B41"/>
+  </g>
+  <!-- ══ 2 · Cifrado en tránsito: quien intercepta la comunicación ══ -->
+  <g>
+    <path d="M478 234 V224 a34 30 0 0 1 68 0 V234 Z" fill="#E8EDF5" stroke="#00417B" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="512" cy="160" r="19" fill="#E8EDF5" stroke="#00417B" stroke-width="5"/>
+  </g>
+  <g>
+    <path d="M665 118 V258" stroke="#3A93D0" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+    <rect x="639" y="84" width="52" height="34" rx="7" fill="#FFFFFF" stroke="#00417B" stroke-width="5"/>
+    <rect x="651" y="97" width="28" height="8" rx="4" fill="#3A93D0"/>
+    <rect x="639" y="258" width="52" height="34" rx="7" fill="#FFFFFF" stroke="#00417B" stroke-width="5"/>
+    <rect x="651" y="271" width="28" height="8" rx="4" fill="#3A93D0"/>
+  </g>
+  <g>
+    <rect x="625" y="157" width="80" height="62" rx="9" fill="#132B41"/>
+    <path d="M657 189 V181 a8 8 0 0 1 16 0 V189" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+    <rect x="651" y="188" width="28" height="22" rx="5" fill="#FFFFFF"/>
+    <circle cx="665" cy="197" r="3.2" fill="#132B41"/><rect x="663.6" y="197" width="2.8" height="8" rx="1.4" fill="#132B41"/>
+  </g>
+  <path d="M560 190 H612" fill="none" stroke="#3A93D0" stroke-width="5" stroke-linecap="round" marker-end="url(#ilu-cifrado-y-usuario-legitimo-punta)"/>
+  <!-- ══ 3 · Un usuario legítimo: para él los datos se descifran ══ -->
+  <g>
+    <path d="M838 234 V224 a34 30 0 0 1 68 0 V234 Z" fill="#E8EDF5" stroke="#00417B" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="872" cy="160" r="19" fill="#E8EDF5" stroke="#00417B" stroke-width="5"/>
+    <circle cx="872" cy="218" r="11" fill="#00417B"/>
+    <path d="M866.5 218.5 l4 4 l7.5 -8.5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M920 190 H960" fill="none" stroke="#3A93D0" stroke-width="5" stroke-linecap="round" marker-end="url(#ilu-cifrado-y-usuario-legitimo-punta)"/>
+  <!-- ÚNICO AMARILLO: el dato descifrado -->
+  <g>
+    <rect x="975" y="168" width="100" height="78" rx="10" fill="#F0B443"/>
+    <g fill="#132B41">
+      <rect x="989" y="183" width="44" height="9" rx="4.5"/>
+      <rect x="989" y="203" width="72" height="8" rx="4" opacity=".75"/>
+      <rect x="989" y="219" width="60" height="8" rx="4" opacity=".75"/>
+    </g>
+  </g>
+  <!-- el candado, abierto -->
+  <g transform="translate(0 8)">
+    <path d="M1033 128 V114 a9 9 0 0 1 18 0 V120" fill="none" stroke="#00417B" stroke-width="5" stroke-linecap="round"/>
+    <rect x="1009" y="126" width="32" height="25" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="5"/>
+    <circle cx="1025" cy="136" r="3.2" fill="#00417B"/><rect x="1023.6" y="136" width="2.8" height="8" rx="1.4" fill="#00417B"/>
+  </g>
+
+  <!-- Los rótulos: las palabras del párrafo -->
+  <g font-family="Manrope, system-ui, sans-serif" font-size="17" font-weight="600" fill="#132B41" text-anchor="middle">
+    <text x="240" y="42">cifrado en reposo</text>
+    <text x="600" y="42">cifrado en tránsito</text>
+    <text x="960" y="42">Ninguno de los dos protege</text>
+    <text x="240" y="350">quien obtiene acceso físico o lógico</text>
+    <text x="240" y="372">al medio de almacenamiento</text>
+    <text x="600" y="350">quien intercepta</text>
+    <text x="600" y="372">la comunicación</text>
+    <text x="960" y="350">un usuario legítimo</text>
+    <text x="960" y="372">para él los datos se descifran</text>
+    <text x="960" y="394">de manera transparente</text>
+  </g>
+</svg>

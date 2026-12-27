@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img"
+     aria-label="Un recorrido de izquierda a derecha, marcado con una línea punteada, que sale de un formulario y termina en una tarjeta con datos guardados. En el camino hay tres controles con una marca de verificación. El primero, amarillo y con el rótulo «punto de captura», está justo después del formulario: un dato marcado con una equis se devuelve y no pasa. El segundo, con el rótulo «ingesta», desvía dos datos marcados con una equis a un corral de borde punteado, con el rótulo «cuarentena», mientras los demás siguen su camino. El tercero, con el rótulo «dato ya almacenado», está sobre la tarjeta final y señala un dato marcado con una equis que ya está guardado entre los demás; debajo dice «detectar y corregir después».">
+  <!-- Ilustración de marca · Universidad Andina Virtual · dpa-u03-gcp · tema 2 (cuerpo · 2.1, después del párrafo
+       «Dos decisiones acompañan a la medición y determinan su utilidad…» y antes de «Importante»)
+       Concepto (DI): «Validar en el punto de captura evita que el dato defectuoso entre al sistema y es siempre
+       preferible; validar en la ingesta hacia el repositorio analítico permite aislar en cuarentena lo que no cumple,
+       sin detener el resto; y validar sobre el dato ya almacenado solo permite detectar y corregir después. Un
+       programa maduro usa las tres, en ese orden de prioridad.»
+       Ficha blanca con equis = el dato defectuoso / lo que no cumple. Ficha azul = el resto.
+       Único amarillo: el control del punto de captura («es siempre preferible», el primero en el orden de prioridad).
+       Rótulos literales del DI: «punto de captura», «ingesta», «cuarentena», «dato ya almacenado»,
+       «detectar y corregir después». Guion en insumos/ILUSTRACIONES-tema2.md. -->
+  <defs>
+    <linearGradient id="ilu-donde-se-valida-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <filter id="ilu-donde-se-valida-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="440" rx="18" fill="url(#ilu-donde-se-valida-fondo)"/>
+
+  <!-- El recorrido del dato -->
+  <g fill="none" stroke="#00417B" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 7" opacity=".55">
+    <path d="M200 220 H314"/><path d="M346 220 H604"/><path d="M636 220 H872"/>
+  </g>
+  <path d="M872 211 l10 9 l-10 9" fill="none" stroke="#00417B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+
+  <!-- ══ La captura: un formulario ══ -->
+  <g filter="url(#ilu-donde-se-valida-sombra)">
+    <rect x="58" y="136" width="134" height="168" rx="16" fill="#FFFFFF"/>
+  </g>
+  <g>
+    <rect x="76" y="156" width="56" height="8" rx="4" fill="#132B41" opacity=".45"/>
+    <g fill="#F5F8FB" stroke="#9299A0" stroke-width="2.5">
+      <rect x="76" y="176" width="98" height="24" rx="7"/>
+      <rect x="76" y="210" width="98" height="24" rx="7"/>
+    </g>
+    <g stroke="#9299A0" stroke-width="4" stroke-linecap="round">
+      <path d="M86 188 H132"/><path d="M86 222 H118"/>
+    </g>
+    <rect x="76" y="250" width="58" height="28" rx="9" fill="#00417B"/>
+  </g>
+
+  <!-- El dato defectuoso no entra: se devuelve -->
+  <g>
+    <rect x="252" y="207" width="46" height="26" rx="8" fill="#FFFFFF" stroke="#132B41" stroke-width="2.5"/>
+    <path d="M269 214 l12 12 M281 214 l-12 12" stroke="#132B41" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g fill="none" stroke="#132B41" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".6">
+    <path d="M275 244 C275 282 252 284 216 284"/>
+    <path d="M226 275 l-10 9 l10 9"/>
+  </g>
+
+  <!-- ══ ÚNICO AMARILLO: el control en el punto de captura ══ -->
+  <g>
+    <rect x="323" y="152" width="14" height="46" rx="7" fill="#F0B443"/>
+    <rect x="323" y="242" width="14" height="46" rx="7" fill="#F0B443"/>
+    <path d="M330 134 V152" stroke="#F0B443" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="330" cy="110" r="25" fill="#F0B443"/>
+    <path d="M318 111 l8 8 l15 -17" fill="none" stroke="#132B41" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Lo que sí entra -->
+  <g fill="#3A93D0">
+    <rect x="384" y="207" width="46" height="26" rx="8"/>
+    <rect x="468" y="207" width="46" height="26" rx="8"/>
+  </g>
+
+  <!-- ══ El control en la ingesta ══ -->
+  <g>
+    <rect x="613" y="152" width="14" height="46" rx="7" fill="#00417B"/>
+    <rect x="613" y="242" width="14" height="46" rx="7" fill="#00417B"/>
+    <path d="M620 134 V152" stroke="#00417B" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="620" cy="110" r="23" fill="#FFFFFF" stroke="#00417B" stroke-width="5"/>
+    <path d="M608 111 l8 8 l15 -17" fill="none" stroke="#00417B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Lo que no cumple se aísla en cuarentena -->
+  <g fill="none" stroke="#132B41" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".6">
+    <path d="M552 220 C576 220 578 250 578 304"/>
+    <path d="M569 296 l9 10 l9 -10"/>
+  </g>
+  <rect x="506" y="322" width="144" height="70" rx="14" fill="#F5F8FB" stroke="#132B41" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round" opacity=".7"/>
+  <g>
+    <rect x="524" y="344" width="46" height="26" rx="8" fill="#FFFFFF" stroke="#132B41" stroke-width="2.5"/>
+    <path d="M541 351 l12 12 M553 351 l-12 12" stroke="#132B41" stroke-width="3" stroke-linecap="round"/>
+    <rect x="586" y="344" width="46" height="26" rx="8" fill="#FFFFFF" stroke="#132B41" stroke-width="2.5"/>
+    <path d="M603 351 l12 12 M615 351 l-12 12" stroke="#132B41" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- …sin detener el resto -->
+  <g fill="#3A93D0">
+    <rect x="674" y="207" width="46" height="26" rx="8"/>
+    <rect x="758" y="207" width="46" height="26" rx="8"/>
+  </g>
+
+  <!-- ══ El dato ya almacenado ══ -->
+  <g filter="url(#ilu-donde-se-valida-sombra)">
+    <rect x="900" y="136" width="250" height="168" rx="16" fill="#FFFFFF"/>
+  </g>
+  <g fill="#3A93D0">
+    <rect x="926" y="160" width="46" height="26" rx="8"/>
+    <rect x="1078" y="160" width="46" height="26" rx="8"/>
+    <rect x="926" y="207" width="46" height="26" rx="8"/>
+    <rect x="1002" y="207" width="46" height="26" rx="8"/>
+    <rect x="1078" y="207" width="46" height="26" rx="8"/>
+    <rect x="926" y="254" width="46" height="26" rx="8"/>
+    <rect x="1002" y="254" width="46" height="26" rx="8"/>
+    <rect x="1078" y="254" width="46" height="26" rx="8"/>
+  </g>
+  <g>
+    <rect x="1002" y="160" width="46" height="26" rx="8" fill="#FFFFFF" stroke="#132B41" stroke-width="2.5"/>
+    <path d="M1019 167 l12 12 M1031 167 l-12 12" stroke="#132B41" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- El control sobre lo almacenado: lo detecta cuando ya está dentro -->
+  <g>
+    <rect x="993" y="151" width="64" height="44" rx="13" fill="none" stroke="#00417B" stroke-width="5"/>
+    <path d="M1025 134 V151" stroke="#00417B" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="1025" cy="110" r="23" fill="#FFFFFF" stroke="#00417B" stroke-width="5"/>
+    <path d="M1013 111 l8 8 l15 -17" fill="none" stroke="#00417B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Los rótulos, con las palabras del párrafo -->
+  <g font-family="Manrope, system-ui, sans-serif" font-size="17" font-weight="600" fill="#132B41" text-anchor="middle">
+    <text x="330" y="58">punto de captura</text>
+    <text x="620" y="58">ingesta</text>
+    <text x="1025" y="58">dato ya almacenado</text>
+    <text x="1025" y="352">detectar y corregir después</text>
+    <text x="664" y="363" text-anchor="start">cuarentena</text>
+  </g>
+</svg>

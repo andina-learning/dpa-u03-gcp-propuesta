@@ -1,0 +1,459 @@
+      <div class="ua-encabezado"><img src="assets/img/curso/encabezado-tema.jpg" alt="" /></div>
+      <!-- Cabecera sin lead: el propósito del tema va como párrafo (C1). El título es el del Word, literal, con su
+           paréntesis y «Streaming» en cursiva como en el Word. ERRORES-ORIGEN P1 (no bloquea): el título va literal, sin
+           corregir. -->
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title"><em>Streaming</em> de datos (Seguridad, privacidad y cumplimiento)</h1>
+      </header>
+
+      <p data-reveal>El propósito de este tercer tema es que usted pueda <strong>traducir una obligación normativa en un control técnico que deje evidencia verificable</strong>. Es la competencia que cierra el resultado de aprendizaje de la unidad y también la que distingue a un arquitecto de datos de un especialista en cumplimiento documental: no basta con conocer la norma ni con conocer los controles; hay que saber unir ambos extremos y demostrar que la unión funciona.</p>
+
+      <!-- ERRORES-ORIGEN F1 (no bloquea): «Las dos situaciones» remite a dos situaciones que el Word no presenta antes
+           de este párrafo. Va literal, sin corregir. -->
+      <p data-reveal>Las dos situaciones requieren investigación: una copia de producción con datos de salud en pruebas aumenta la exposición y exige verificar finalidad y medidas; la ausencia de ODP exige confirmar el supuesto y plazo de designación. Identifique los datos que faltan antes de calificar un incumplimiento.</p>
+
+      <!-- 3.1 · el numeral va escrito en el título de la sección y en el menú (C6). -->
+      <section class="ua-seccion" id="tema3-1" data-reveal>
+        <h2 class="ua-seccion__titulo">3.1 Controles de acceso, protección y trazabilidad de datos</h2>
+      </section>
+
+      <p data-reveal>La seguridad del dato puede organizarse como una cadena: identidad, autenticación, autorización, protección, auditoría y monitoreo. La autenticación establece quién es el sujeto; la autorización determina qué puede hacer sobre qué recurso y bajo qué contexto; la protección reduce la exposición mediante controles como cifrado o enmascaramiento; la auditoría registra acciones para hacerlas demostrables; y el monitoreo permite detectar desviaciones. Esta separación evita confundir autenticación con autorización o asumir que el cifrado reemplaza el control de acceso (National Institute of Standards and Technology, 2020; PostgreSQL Global Development Group, 2026).</p>
+      <p data-reveal>Cuatro principios ordenan el diseño de los controles y conviene enunciarlos antes que cualquier tecnología.</p>
+
+      <!-- Tarjetas que giran (catálogo): «Tarjeta N», «Frente:» y «Reverso:» no se muestran; el número lo pone la pieza. Sin
+           «Etiqueta:» ni «Responde a:» (el Word no los trae); frente sin negrilla, como en el Word. Llamado: «Instrucción:»
+           del Word. «Toque para girar» es fijo de la pieza. Cuatro tarjetas en 2 × 2: ova:extras, al final (como en
+           dpa-u02-adr tema2; de corrido, a confirmar). -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>Cuatro principios para diseñar los controles</h3>
+      <p class="ova-llamado" data-reveal><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Seleccione cada una de las tarjetas para conocer su contenido.</p>
+      <div class="ova-giros ova-giros--con-aire" data-reveal>
+        <button type="button" class="ova-giro" aria-pressed="false">
+          <span class="ova-giro__cara ova-giro__frente">
+            <span class="ova-giro__num">01</span>
+            <span class="ova-giro__titulo">Mínimo privilegio</span>
+            <span class="ova-giro__pista"><iconify-icon icon="mdi:rotate-3d-variant"></iconify-icon> Toque para girar</span>
+          </span>
+          <span class="ova-giro__cara ova-giro__dorso">
+            <span class="ova-giro__texto">Establece que cada persona o servicio disponga únicamente de los permisos necesarios para su función.</span>
+          </span>
+        </button>
+        <button type="button" class="ova-giro" aria-pressed="false">
+          <span class="ova-giro__cara ova-giro__frente">
+            <span class="ova-giro__num">02</span>
+            <span class="ova-giro__titulo">Necesidad de conocer</span>
+            <span class="ova-giro__pista"><iconify-icon icon="mdi:rotate-3d-variant"></iconify-icon> Toque para girar</span>
+          </span>
+          <span class="ova-giro__cara ova-giro__dorso">
+            <span class="ova-giro__texto">Complementa el mínimo privilegio restringiendo el alcance: un médico de la sede de Cusco necesita acceder a historias clínicas, pero no a todas.</span>
+          </span>
+        </button>
+        <button type="button" class="ova-giro" aria-pressed="false">
+          <span class="ova-giro__cara ova-giro__frente">
+            <span class="ova-giro__num">03</span>
+            <span class="ova-giro__titulo">Segregación de funciones</span>
+            <span class="ova-giro__pista"><iconify-icon icon="mdi:rotate-3d-variant"></iconify-icon> Toque para girar</span>
+          </span>
+          <span class="ova-giro__cara ova-giro__dorso">
+            <span class="ova-giro__texto">Impide que una misma persona controle un proceso de principio a fin sin contrapeso: quien otorga accesos no debería ser quien audita los accesos otorgados.</span>
+          </span>
+        </button>
+        <button type="button" class="ova-giro" aria-pressed="false">
+          <span class="ova-giro__cara ova-giro__frente">
+            <span class="ova-giro__num">04</span>
+            <span class="ova-giro__titulo">Defensa en profundidad</span>
+            <span class="ova-giro__pista"><iconify-icon icon="mdi:rotate-3d-variant"></iconify-icon> Toque para girar</span>
+          </span>
+          <span class="ova-giro__cara ova-giro__dorso">
+            <span class="ova-giro__texto">Asume que cualquier control puede fallar, de modo que el diseño superpone varios: el cifrado no sustituye al control de acceso, y este no sustituye al registro de auditoría.</span>
+          </span>
+        </button>
+      </div>
+
+      <p data-reveal>El control de acceso admite modelos con capacidades distintas. El basado en <strong>roles</strong> agrupa permisos por función ―médico, admisionista, analista― y es el modelo por defecto en cualquier organización; resulta insuficiente cuando la decisión depende del contexto. El basado en <strong>atributos</strong> evalúa características del usuario, del recurso y de la situación: la sede a la que pertenece el profesional, el estado de la atención, la existencia de una relación asistencial vigente con ese paciente. La implementación más efectiva en bases relacionales combina ambos con <strong>seguridad a nivel de fila</strong>, que aplica el motor a toda consulta, provenga del servicio que provenga. Esa última propiedad es determinante: un filtro implementado en la capa de aplicación protege únicamente a las consultas que pasan por esa capa, y en cualquier sistema con algunos años existen informes, extracciones y <em>scripts</em> que no lo hacen.</p>
+
+      <!-- Bloque de código (catálogo) · sin «Título:» en el Word: no lleva rótulo. «Lenguaje:» no se muestra como etiqueta.
+           Las líneas van tal como vienen en la celda del Word, sin sangría (C11). -->
+      <figure class="ova-codigo" data-reveal>
+        <figcaption>SQL</figcaption>
+        <pre><code>-- Acceso por fila aplicado por el motor, independiente del servicio que consulte
+ALTER TABLE historia_clinica ENABLE ROW LEVEL SECURITY;
+CREATE POLICY hc_relacion_asistencial ON historia_clinica
+FOR SELECT
+USING (
+EXISTS (SELECT 1
+FROM atencion a
+WHERE a.paciente_id = historia_clinica.paciente_id
+AND a.profesional_id = current_setting('app.profesional_id', true)::uuid
+AND a.estado IN ('EN_CURSO','CERRADA')
+AND a.ocurrido_en &gt; now() - interval '180 days')
+);
+-- Enmascaramiento para el rol analitico: sin identificadores directos
+CREATE VIEW atencion_analitica AS
+SELECT hash_paciente(paciente_id) AS seudonimo,
+sede_id, especialidad_id, diagnostico_cie10,
+date_trunc('month', ocurrido_en) AS periodo
+FROM atencion;</code></pre>
+      </figure>
+
+      <p data-reveal>Este ejemplo requiere que la aplicación establezca la identidad autenticada y no permita al usuario modificarla. Ejecute las pruebas con un rol sin SUPERUSER ni BYPASSRLS y distinto del propietario; valore FORCE ROW LEVEL SECURITY para este último. Pruebe un acceso permitido y otro denegado. La ventana de 180 días es un supuesto didáctico que debe validar el responsable clínico. Fuente: documentación PostgreSQL 18 sobre Row Security Policies.</p>
+      <p data-reveal>La política limita las consultas de los roles sujetos a RLS cuando la identidad de sesión es confiable. La vista reduce identificadores directos, pero la seudonimización conserva riesgos de vinculación. Ambas decisiones deben probarse con perfiles autorizados y no autorizados, y complementarse con revisión de permisos y auditoría.</p>
+
+      <!-- Aviso sin rótulo en el Word: subtítulo con viñeta nivel 2 y texto corrido, sin recuadro (C3). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Importante</h3>
+      <p data-reveal>El <strong>cifrado no equivale a cumplimiento</strong>, y confundirlos produce una falsa sensación de protección que aparece con frecuencia en los comités. El cifrado en reposo protege frente a quien obtiene acceso físico o lógico al medio de almacenamiento ―un disco, una copia de respaldo, un depósito de objetos mal configurado―, y el cifrado en tránsito protege frente a quien intercepta la comunicación. Ninguno de los dos protege frente al riesgo más frecuente en organizaciones de salud: un usuario legítimo que consulta información que no le corresponde, porque para él los datos se descifran de manera transparente. Ese riesgo se mitiga con control de acceso, seudonimización y registro de auditoría. Conviene además no olvidar la gestión de las llaves: un cifrado cuya llave reside junto al dato y es accesible por los mismos usuarios aporta poco más que una declaración.</p>
+
+      <!-- Ilustración del agente (.ova-ilustracion, catálogo). Concepto: 3.1, primer «Importante»: «Ninguno de los dos protege frente al riesgo más frecuente… un usuario legítimo… porque para él los datos se descifran de manera transparente»;
+           va después del párrafo que ilustra. EDITORIAL · pie y texto alternativo no vienen del DI.
+           Guion en insumos/ILUSTRACIONES.md (aprobada por el arquitecto, 2026-12-14). -->
+      <figure class="ova-ilustracion" data-reveal>
+        <img src="assets/img/curso/ilustracion-cifrado-y-usuario-legitimo.svg" alt="Tres tarjetas, cada una con una persona frente al mismo dato. En la primera, cifrado en reposo, el dato está dentro de un disco, con un candado cerrado, ante quien obtiene acceso al medio de almacenamiento. En la segunda, cifrado en tránsito, el dato viaja por un canal, con el candado cerrado, ante quien intercepta la comunicación. En la tercera, un usuario legítimo ve el dato en claro, con el candado abierto: ninguno de los dos cifrados protege frente a él." />
+        <figcaption>El cifrado cierra el dato ante quien obtiene el medio de almacenamiento o intercepta la comunicación; ante un usuario legítimo, el dato se descifra.</figcaption>
+      </figure>
+
+      <p data-reveal>Conviene precisar dos términos que se usan como sinónimos y no lo son.</p>
+
+      <!-- Comparativo (catálogo), neutro. En cada tarjeta, solo su párrafo; «La dificultad es que…» queda fuera, como
+           texto corrido (C2). -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>Seudonimización y anonimización</h3>
+      <div class="ova-vs" data-reveal>
+        <div class="ova-vs__card">
+          <span class="ova-vs__card-tag"><strong>Seudonimización</strong></span>
+          <p>Sustituye los identificadores directos por un valor que no permite reconocer al titular sin información adicional, pero conserva la posibilidad de revertir el proceso mediante esa información, que debe custodiarse por separado. Un conjunto seudonimizado <strong>sigue siendo dato personal</strong> y conserva todas las obligaciones asociadas.</p>
+        </div>
+        <div class="ova-vs__divider">VS</div>
+        <div class="ova-vs__card ova-vs__card--alt">
+          <span class="ova-vs__card-tag"><strong>Anonimización</strong></span>
+          <p>Elimina de manera irreversible la posibilidad de reidentificar, y por eso un conjunto efectivamente anonimizado deja de estar sujeto a la normativa de protección de datos.</p>
+        </div>
+      </div>
+
+      <p data-reveal>La dificultad es que lograr esa irreversibilidad es mucho más difícil de lo que parece: la combinación de fecha de nacimiento, sede de atención, sexo y diagnóstico poco frecuente puede identificar a una persona sin ningún nombre a la vista, especialmente en ciudades intermedias donde el número de casos de una condición determinada es reducido. La recomendación profesional, y la enuncio como tal, es tratar como seudonimizado todo conjunto cuya anonimización no haya sido evaluada formalmente frente a riesgos de reidentificación.</p>
+
+      <!-- Tabla simple (catálogo) · Tabla 5 con Nota y Fuente; Nota y Fuente sin cursiva (ova:extras, al final; C9). -->
+      <figure class="ova-apa-tabla" data-reveal>
+        <figcaption>
+          <span class="ova-apa-tabla__num"><strong>Tabla 5</strong></span>
+          <span class="ova-apa-tabla__titulo"><em>Controles de protección: riesgo que mitigan, dónde se implementan y evidencia que producen</em></span>
+        </figcaption>
+        <div class="ova-tabla"><table>
+          <thead>
+            <tr><th><strong>Control</strong></th><th><strong>Riesgo que mitiga</strong></th><th><strong>Dónde se implementa</strong></th><th><strong>Evidencia verificable</strong></th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Acceso por rol y por fila</td><td>Consulta de información por personas sin necesidad funcional de conocerla.</td><td>En el motor de datos, mediante roles y políticas de fila aplicadas a toda consulta.</td><td>Prueba documentada de acceso denegado a un perfil no autorizado.</td></tr>
+            <tr><td>Cifrado en reposo y en tránsito</td><td>Acceso no autorizado al medio de almacenamiento o interceptación de la comunicación.</td><td>En el almacenamiento, el motor y los canales de comunicación, con llaves custodiadas aparte.</td><td>Configuración vigente y registro de rotación de llaves.</td></tr>
+            <tr><td>Seudonimización para uso analítico</td><td>Exposición de identidades en tratamientos que no requieren identificar al titular.</td><td>En la capa que publica datos hacia análisis, mediante vistas o procesos de transformación.</td><td>Comparación entre el conjunto publicado y el de origen, mostrando ausencia de identificadores.</td></tr>
+            <tr><td>Enmascaramiento en entornos no productivos</td><td>Presencia de datos reales en desarrollo, pruebas y capacitación.</td><td>En el proceso que genera los entornos, antes de su puesta a disposición.</td><td>Muestreo del entorno no productivo que confirma ausencia de datos reales.</td></tr>
+            <tr><td>Registro de auditoría de accesos</td><td>Imposibilidad de demostrar quién consultó información sensible y cuándo.</td><td>En el motor o en una capa intermedia, con almacenamiento de permisos separados.</td><td>Consulta del registro ante un caso concreto, con tiempo de respuesta medido.</td></tr>
+            <tr><td>Revisión periódica de permisos</td><td>Acumulación de accesos por cambios de puesto o salidas no comunicadas.</td><td>En el procedimiento de gestión de identidades, con periodicidad declarada.</td><td>Acta de revisión con permisos retirados y responsables que la suscriben.</td></tr>
+          </tbody>
+        </table></div>
+        <p class="ova-apa-tabla__nota"><strong>Nota.</strong> Ningún control de la tabla sustituye a los demás; la protección efectiva proviene de su combinación y de la verificación periódica de cada uno.</p>
+        <p class="ova-apa-tabla__fuente"><strong>Fuente:</strong> elaboración propia a partir de National Institute of Standards and Technology (2020) y PostgreSQL Global Development Group (2026).</p>
+      </figure>
+
+      <p data-reveal>La <strong>trazabilidad</strong> es el tercer pilar y el que convierte una política de acceso en algo demostrable. El registro de auditoría debe responder cinco preguntas para cada acceso a información sensible: quién, qué, cuándo, desde dónde y con qué justificación cuando el sistema la exige. Tres condiciones lo hacen útil. Debe ser <strong>inalterable</strong> por quienes operan el sistema, o al menos estar replicado en un almacén con permisos distintos; un registro que el administrador puede editar no prueba nada. Debe ser <strong>consultable</strong> en un plazo razonable, porque un registro que exige tres días de extracción no sirve durante un incidente. Y debe tener su propia <strong>política de retención</strong>, porque el registro contiene a su vez datos personales ―quién consultó qué historia clínica es información sobre dos personas― y conservarlo indefinidamente no es una decisión neutra.</p>
+
+      <!-- Aviso sin rótulo en el Word: subtítulo con viñeta nivel 2 y texto corrido (C3). Solo el primer párrafo es el
+           aviso; «Ese hallazgo suele destapar…» sigue el tema como texto corrido. -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Error frecuente</h3>
+      <p data-reveal>El error más grave y común en organizaciones de salud es <strong>poblar los entornos no productivos con una copia de producción</strong>. Ocurre porque es la forma más rápida de obtener datos realistas para probar, y porque el entorno de pruebas se percibe como interno e inofensivo. Sus consecuencias son severas: ese entorno suele tener controles de acceso más laxos, credenciales compartidas, menos monitoreo y copias que nadie inventaría, de modo que concentra el mismo riesgo que producción con una fracción de la protección; además, constituye un tratamiento de datos personales sin finalidad habilitante. Se detecta consultando en el entorno de pruebas si existe algún registro con nombre, documento o diagnóstico real. Se previene con un proceso de generación de entornos que seudonimice o sintetice los datos antes de ponerlos a disposición, y con la regla de que ningún entorno no productivo recibe datos reales sin una autorización expresa, temporal y registrada.</p>
+      <p data-reveal>Ese hallazgo suele destapar además una práctica emparentada y igual de extendida: las extracciones ad hoc. Se trata de archivos generados para una necesidad puntual ―un análisis solicitado por una gerencia, una migración, una prueba de un proveedor― que se descargan a un equipo personal o a una carpeta compartida y permanecen allí indefinidamente, fuera de todo control de acceso y de todo registro. En términos normativos son bancos de datos no inscritos; en términos de riesgo, son copias sin dueño. La mitigación no consiste en prohibirlas, porque la necesidad es real y la prohibición se incumple: consiste en ofrecer un mecanismo autorizado ―un espacio con acceso controlado, vigencia limitada y registro de quién extrajo qué― que resulte más cómodo que la alternativa informal.</p>
+
+      <!-- Bloque destacado - fondo de color (catálogo) · «Para tener en cuenta» (amarillo). El Word no trae Nota de icono:
+           el del ejemplo de la pieza. EDITORIAL · el icono. -->
+      <div class="ova-destacados ova-destacados--color" data-reveal>
+        <div class="ova-destacado ova-destacado--alerta">
+          <span class="ova-destacado__icono" aria-hidden="true"><img class="ua-ic " src="assets/img/iconos/bombillo.svg" alt="" /></span>
+          <div>
+            <h4 class="ova-destacado__titulo"><strong>Para tener en cuenta</strong></h4>
+            <p>Al diseñar los controles, <strong>distinga entre prevenir, detectar y responder</strong>, y verifique que existe al menos uno de cada tipo para los datos sensibles. Los controles preventivos ―permisos, cifrado, enmascaramiento― reducen la probabilidad del evento. Los detectivos ―registro de auditoría, alertas por patrones inusuales de consulta, revisión de permisos― permiten advertirlo cuando ocurre. Y los de respuesta ―procedimiento de incidentes, circuito de notificación, capacidad de revocar accesos― acotan su impacto. Una organización con solo controles preventivos descubre sus incidentes cuando alguien externo se lo comunica, que es la peor manera de enterarse y la que más agrava la evaluación de la autoridad.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3.2 -->
+      <section class="ua-seccion" id="tema3-2" data-reveal>
+        <h2 class="ua-seccion__titulo">3.2 Ley N.º 29733 y Reglamento aprobado mediante D.S. N.º 016-2024-JUS</h2>
+      </section>
+
+      <p data-reveal>Para traducir una obligación jurídica a una decisión técnica conviene seguir una secuencia explícita: identificar la obligación y el riesgo asociado, determinar qué decisión de gobierno corresponde, seleccionar el control técnico, definir la evidencia que demostrará su funcionamiento y establecer la periodicidad de verificación. En este proceso también debe distinguirse seudonimización de anonimización: la primera reduce la identificación directa pero mantiene la posibilidad de vinculación bajo determinadas condiciones; la segunda exige que la identificación de la persona deje de ser razonablemente posible según el contexto y las técnicas disponibles. El cumplimiento, por tanto, no se demuestra con una declaración aislada, sino con controles operativos y evidencia verificable (Perú. Congreso de la República, 2011; Perú. Ministerio de Justicia y Derechos Humanos, 2024).</p>
+      <p data-reveal>El Reglamento aprobado por D.S. N.º 016-2024-JUS fue publicado el 30 de noviembre de 2024 y está vigente desde el 31 de marzo de 2025. El análisis técnico debe vincular las obligaciones aplicables con controles y evidencia.</p>
+      <p data-reveal>Conviene fijar primero el vocabulario, porque cada término define responsabilidades distintas. El <strong>titular</strong> es la persona natural a quien corresponden los datos. El <strong>responsable del tratamiento</strong> decide las finalidades y los medios; en el caso, la red de clínicas. El <strong>encargado del tratamiento</strong> trata datos por cuenta del responsable; el proveedor de la historia clínica electrónica y el laboratorio externo lo son. El <strong>banco de datos personales</strong> es el conjunto organizado de datos, cuya inscripción en el registro nacional constituye una obligación. El <strong>tratamiento</strong> abarca cualquier operación sobre datos personales, incluida la mera conservación. Y los <strong>datos sensibles</strong> comprenden expresamente los relativos a la salud y los biométricos, categoría que en el caso alcanza a la mayor parte de la información que la organización administra.</p>
+      <p data-reveal>Los principios que rigen el tratamiento tienen, cada uno, una traducción técnica que conviene reconocer.</p>
+
+      <!-- Acordeón (catálogo): «Ítem N» no se muestra. El título de cada franja es el del Word, en negrilla como en el
+           Word. Llamado: «Instrucción:» del Word. La primera franja abierta al cargar, como el ejemplo de la pieza. -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>Principios del tratamiento y su traducción técnica</h3>
+      <p class="ova-llamado" data-reveal><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Despliegue cada sección para conocer su contenido.</p>
+      <div class="ova-acordeon" data-reveal>
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><strong>Legalidad</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">La <strong>legalidad</strong> exige una base habilitante, que en la mayoría de los casos es el consentimiento y en otros la ejecución de un contrato, una obligación legal o la atención de una situación de salud.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><strong>Consentimiento</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">El <strong>consentimiento</strong> debe ser previo, expreso, inequívoco e informado; una casilla preseleccionada dentro de términos y condiciones genéricos no satisface ese estándar.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><strong>Finalidad</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">La <strong>finalidad</strong> exige que los datos se usen para aquello que se informó, lo que prohíbe reutilizar sin nueva base la información clínica para una campaña comercial.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><strong>Proporcionalidad</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">La <strong>proporcionalidad</strong> ordena recoger y conservar solo lo necesario.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><strong>Calidad</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">La <strong>calidad</strong> exige que los datos sean exactos y actualizados, conectando directamente con el Tema 2.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><strong>Seguridad</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">La <strong>seguridad</strong> exige medidas proporcionales al riesgo.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><strong>Responsabilidad proactiva</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">La <strong>responsabilidad proactiva</strong> desplaza la carga: no basta con cumplir, hay que poder demostrarlo.</div></div>
+        </div>
+      </div>
+
+      <p data-reveal>Identifique para cada tratamiento las obligaciones aplicables: inscripción de bancos de datos; ODP cuando corresponda según supuesto y cronograma; gestión de incidentes; atención de derechos; y condiciones de transferencia internacional. La EIPD es una herramienta preventiva facultativa conforme al artículo 40.1. En los supuestos del artículo 34.1, notifique a la ANPD como máximo dentro de las 48 horas de tomar conocimiento o constancia del incidente. Diferencie la obligación normativa de la recomendación profesional y documente su fuente.</p>
+
+      <!-- Aviso sin rótulo en el Word: subtítulo con viñeta nivel 2 y texto corrido (C3). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Importante</h3>
+      <p data-reveal>Documente el circuito de incidentes con responsables y suplentes. Evalúe si el evento corresponde a los supuestos del artículo 34.1 y registre cuándo se tomó conocimiento o constancia. Cuando proceda, presente la notificación a la ANPD dentro del máximo de 48 horas y conserve constancia del envío. El encargado debe comunicar el incidente al responsable de inmediato, conforme al artículo 36.</p>
+
+      <p data-reveal>Las <strong>transferencias internacionales</strong> merecen un tratamiento específico porque afectan a prácticamente toda organización peruana que use servicios en la nube, y porque se incumplen con frecuencia por desconocimiento más que por decisión. Cuando la información se aloja o se procesa en infraestructura ubicada fuera del país ―el correo corporativo, la plataforma de gestión de relaciones con clientes, el repositorio analítico, el servicio de mensajería, la herramienta de videoconferencia que graba consultas― existe una transferencia internacional de datos personales que debe cumplir condiciones.</p>
+
+      <!-- Foto decorativa (catálogo) · 08_img del diseñador, sin pie (el Word no trae «Pie:»). «Vincular…» y el enlace de
+           Drive no se muestran (C14). La foto ya viene enmarcada por el diseñador (mordida con sol, esquinas redondeadas):
+           va tal como llegó, sin el marco de la piel encima ni recorte a franja (ova:extras, al final; como pae-u01-fpta
+           tema1 y gov-u03-dcc; de corrido, a confirmar). Texto alternativo literal de Accesibilidad_imagenes.docx. -->
+      <figure class="ova-foto-ancha ova-foto-ancha--tal-cual" data-reveal>
+        <img src="assets/img/curso/08_img_datosypersistenciaavanzada.webp"
+             alt="Persona trabajando frente a un computador, con un mapa del mundo superpuesto que representa la conexión global." />
+      </figure>
+
+      <p data-reveal>El Reglamento vigente establece criterios para reconocer si el país de destino ofrece un nivel adecuado de protección, considerando su marco legal, los principios que reconoce, los derechos disponibles para los titulares y la existencia de una autoridad de control; cuando ese nivel no se acredita, la transferencia requiere garantías adicionales, habitualmente cláusulas contractuales. La consecuencia práctica para el diseño es doble: conviene mantener un inventario actualizado de proveedores con la ubicación efectiva de su procesamiento, y conviene considerar la ubicación de los datos como un criterio más al elegir una arquitectura, junto con la latencia y el costo que usted evaluó en la unidad 2.</p>
+      <p data-reveal>El régimen sancionador clasifica las infracciones en leves, graves y muy graves, con multas expresadas en unidades impositivas tributarias que van de 0,5 a 100 unidades. Con el valor vigente en 2026, la multa máxima asciende a S/ 550 000, y existe además un límite que la acota al 10 % de los ingresos netos anuales del ejercicio anterior, previsión que protege a las organizaciones pequeñas y permite sanciones significativas a las grandes. Conviene subrayar el sentido de esta información en una asignatura técnica: no se trata de que usted memorice cuantías, sino de que pueda dimensionar ante la dirección el costo de no implementar un control, que es la única forma de obtener presupuesto para hacerlo.</p>
+      <p data-reveal>Los derechos requieren capacidades técnicas: localizar información para acceso, propagar rectificaciones y atender supresión u oposición según su procedencia. Antes de eliminar, examine obligaciones de conservación y documente el tratamiento de copias y respaldos. Para portabilidad, confirme las condiciones del artículo 76 del Reglamento antes de definir el formato y la entrega.</p>
+
+      <!-- Aviso sin rótulo en el Word: subtítulo con viñeta nivel 2 y texto corrido (C3). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Para tener en cuenta</h3>
+      <p data-reveal>La evaluación de impacto es una herramienta preventiva facultativa conforme al artículo 40.1 del Reglamento. Resulta especialmente pertinente para datos sensibles, personas vulnerables o grandes volúmenes. En el ejercicio se recomienda para justificar decisiones de diseño y riesgos residuales; si se afirma una obligación adicional, identifique la norma específica aplicable y confirme su vigencia.</p>
+
+      <p data-reveal>La pieza que integra todo lo anterior ―y el aporte central de este tema― es la traducción de cada obligación en un control técnico y en una evidencia. La siguiente tabla desarrolla esa correspondencia para el caso de estudio.</p>
+
+      <!-- Tabla simple (catálogo) · Tabla 6 con Nota y Fuente -->
+      <figure class="ova-apa-tabla" data-reveal>
+        <figcaption>
+          <span class="ova-apa-tabla__num"><strong>Tabla 6</strong></span>
+          <span class="ova-apa-tabla__titulo"><em>De la obligación normativa al control técnico y a su evidencia</em></span>
+        </figcaption>
+        <div class="ova-tabla"><table>
+          <thead>
+            <tr><th><strong>Obligación</strong></th><th><strong>Control técnico que la implementa</strong></th><th><strong>Evidencia que produce</strong></th><th><strong>Verificación periódica</strong></th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Consentimiento previo, expreso e informado</td><td>Registro del consentimiento con fecha, versión del texto informativo, canal y finalidad específica.</td><td>Constancia recuperable por titular y por finalidad.</td><td>Muestreo trimestral de titulares y contraste con la finalidad efectivamente aplicada.</td></tr>
+            <tr><td>Principio de finalidad</td><td>Etiquetado de cada conjunto con su finalidad declarada y control de los usos derivados.</td><td>Metadato de gobierno en el catálogo y registro de autorizaciones de nuevos usos.</td><td>Revisión de los nuevos tratamientos aprobados en el periodo.</td></tr>
+            <tr><td>Proporcionalidad y minimización</td><td>Publicación hacia análisis mediante vistas seudonimizadas sin identificadores directos.</td><td>Comparación entre el conjunto publicado y el de origen.</td><td>Inspección semestral de los conjuntos expuestos a análisis.</td></tr>
+            <tr><td>Medidas de seguridad proporcionales al riesgo</td><td>Acceso por rol y por fila, cifrado con llaves custodiadas aparte y enmascaramiento en entornos no productivos.</td><td>Configuración vigente y resultado de la prueba de acceso no autorizado.</td><td>Ensayo documentado de acceso denegado, al menos semestral.</td></tr>
+            <tr><td>Registro de incidentes y notificación a la ANPD dentro de 48 horas cuando corresponda según el artículo 34.1</td><td>Detección y alerta sobre patrones de acceso inusuales, con circuito de notificación definido.</td><td>Registro de incidentes con fecha, alcance y decisión de notificar o no.</td><td>Simulacro anual del circuito, con medición desde el conocimiento o constancia hasta el envío y conservación del acuse de recepción.</td></tr>
+            <tr><td>Derecho de supresión del titular</td><td>Trazabilidad del dato en conjuntos derivados y procedimiento de supresión que alcance copias e índices.</td><td>Constancia de supresión con alcance, fecha y sistemas comprendidos.</td><td>Ensayo de supresión selectiva con datos sintéticos, registrando alcance, excepciones de conservación, copias afectadas y tiempo empleado.</td></tr>
+            <tr><td>Transferencias internacionales</td><td>Inventario de proveedores y ubicaciones, con cláusulas contractuales y evaluación del destino.</td><td>Registro de transferencias y contratos vigentes con encargados.</td><td>Revisión anual del inventario y de los contratos.</td></tr>
+          </tbody>
+        </table></div>
+        <p class="ova-apa-tabla__nota"><strong>Nota.</strong> La columna de verificación es la que suele faltar: sin ella, la organización dispone de controles, pero no puede demostrar que operaron durante el periodo fiscalizado.</p>
+        <p class="ova-apa-tabla__fuente"><strong>Fuente:</strong> elaboración propia a partir del Reglamento de la Ley N.º 29733 (Perú, 2024) y de National Institute of Standards and Technology (2020).</p>
+      </figure>
+
+      <p data-reveal>Conviene mencionar el marco de referencia internacional que sustenta esta forma de trabajar. El marco de privacidad del Instituto Nacional de Estándares y Tecnología de los Estados Unidos organiza la gestión del riesgo de privacidad en funciones ―identificar, gobernar, controlar, comunicar y proteger― y resulta útil porque aporta un vocabulario de resultados esperados que puede mapearse contra las obligaciones locales (National Institute of Standards and Technology, 2020). Es un marco voluntario y no sustituye a la norma peruana; su valor está en ofrecer una estructura para organizar los controles. Conviene advertir que su versión 1.1, alineada con el marco de ciberseguridad actualizado e incorporando consideraciones sobre inteligencia artificial, se encontraba en proceso de publicación al momento de elaborar este material, por lo que corresponde verificar si ya fue publicada antes de adoptarla como referencia.</p>
+      <p data-reveal>La siguiente representación sintetiza la cadena completa que recorre esta unidad, desde la obligación hasta su verificación, y puede consultarse como guía al diseñar el esquema de gobierno de una organización propia.</p>
+
+      <!-- Ruta en zigzag - numerada (catálogo): «Paso N» no se muestra; el número lo pone el componente. Después del quinto
+           paso el Word trae «Regla de cierre.» y «Nota.»: no son pasos, van debajo de la ruta (ver sus comentarios). -->
+      <h4 class="ova-rotulo dpa-rotulo--normal" data-reveal>De la obligación normativa al control verificable: cadena de gobierno de datos</h4>
+      <ol class="ova-ruta ova-ruta--texto" data-reveal>
+        <li class="ova-ruta__paso">
+          <span class="ova-ruta__num" aria-hidden="true">1</span>
+          <div class="ova-ruta__texto"><h4><strong>Obligación o principio</strong></h4><p>Ley 29733 y su Reglamento, política interna aprobada, compromiso contractual y requisito sectorial.</p></div>
+        </li>
+        <li class="ova-ruta__paso">
+          <span class="ova-ruta__num" aria-hidden="true">2</span>
+          <div class="ova-ruta__texto"><h4><strong>Decisión de gobierno</strong></h4><p>Quién decide y responde, clasificación del dato, finalidad y base habilitante, y plazo de conservación.</p></div>
+        </li>
+        <li class="ova-ruta__paso">
+          <span class="ova-ruta__num" aria-hidden="true">3</span>
+          <div class="ova-ruta__texto"><h4><strong>Control técnico</strong></h4><p>Acceso por rol y por fila, cifrado y gestión de llaves, seudonimización y reglas de calidad en la ingesta.</p></div>
+        </li>
+        <li class="ova-ruta__paso">
+          <span class="ova-ruta__num" aria-hidden="true">4</span>
+          <div class="ova-ruta__texto"><h4><strong>Evidencia que deja</strong></h4><p>Registro de auditoría, catálogo y linaje, registro de incidentes y constancia de consentimiento.</p></div>
+        </li>
+        <li class="ova-ruta__paso">
+          <span class="ova-ruta__num" aria-hidden="true">5</span>
+          <div class="ova-ruta__texto"><h4><strong>Verificación periódica</strong></h4><p>Prueba de acceso no autorizado, indicador de calidad y umbral, ensayo de supresión selectiva y revisión de la evaluación.</p></div>
+        </li>
+      </ol>
+
+      <!-- «Regla de cierre.» y «Nota.» de la ruta: etiqueta en negrilla dentro del párrafo, no se separa como título ni va
+           en recuadro (C4). -->
+      <p data-reveal><strong>Regla de cierre.</strong> Una obligación sin control técnico es una declaración; un control sin evidencia no es demostrable, y una evidencia que nadie revisa caduca.</p>
+      <p data-reveal><strong>Nota.</strong> La cadena se recorre del paso 1 al 5, pero la verificación retroalimenta el punto de partida: el resultado de una prueba puede obligar a revisar la decisión de gobierno o la propia política.</p>
+
+      <p data-reveal>Vale la pena detenerse en un patrón de razonamiento que parece diligente y conduce a resultados deficientes. Obsérvelo en la siguiente situación.</p>
+
+      <!-- Aviso sin rótulo en el Word («Contraejemplo» en negrilla, renglón propio; en la unidad 2 traía rótulo y aquí no):
+           subtítulo con viñeta nivel 2 y texto corrido, sin recuadro (C3). Los dos párrafos del caso van debajo, corridos. -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Contraejemplo</h3>
+      <p data-reveal>Una institución educativa privada de Lima, ante el nuevo reglamento, contrató una asesoría que produjo en dos meses un conjunto completo de documentos: política de privacidad publicada en el portal, política interna de protección de datos, inventario de bancos inscritos en el registro nacional y designación formal de un oficial. La dirección consideró cerrado el asunto. Catorce meses después, un incidente expuso una hoja de cálculo con datos de apoderados que un área había compartido por un enlace público. La revisión posterior mostró que ninguno de los documentos había producido un cambio en los sistemas: los permisos nunca se revisaron, el entorno de pruebas seguía con datos reales, no existía registro de auditoría de accesos a la información de menores, nadie había ensayado el circuito de notificación y el oficial designado no había recibido tiempo asignado ni acceso a los sistemas.</p>
+      <p data-reveal>La organización tenía cumplimiento documental y carecía de controles. Contraste esta situación con el caso de la aseguradora presentado en el tema anterior: allí una capacidad técnica ―el linaje― resolvió un problema en cuatro horas y se convirtió en un control permanente; aquí un conjunto de documentos correctos no evitó nada, porque ninguno terminaba en un control con evidencia y con verificación. Documentar no equivale a proteger.</p>
+
+      <p data-reveal>Conviene cerrar la parte técnica con una recomendación sobre el momento en que estos controles se incorporan. La práctica habitual consiste en construir el sistema y añadir después los controles de privacidad y seguridad, casi siempre bajo presión de una auditoría. El resultado es predecible: los controles añadidos al final son más caros, más frágiles y a menudo incompatibles con decisiones de diseño ya tomadas ―un modelo que dispersó identificadores en veinte tablas hace inviable la supresión selectiva; una canalización que no registró el origen de cada registro impide reconstruir el linaje―. Incorporar la privacidad desde el diseño no es una consigna: en términos concretos significa decidir, antes de escribir la primera tabla, qué datos no se recogerán, cuáles se seudonimizarán en el origen, qué plazo de conservación se configurará y qué eventos quedarán registrados para auditoría. Esas cuatro decisiones cuestan horas al inicio del proyecto y semanas o meses cuando se toman después.</p>
+      <p data-reveal>La lección que conviene extraer de ese contraste no es que la documentación sobre. Las políticas, el inventario de bancos de datos y la designación del oficial son obligaciones exigibles y deben existir. Lo que el caso muestra es que la documentación constituye el punto de partida de un programa y no su conclusión: cada documento debería terminar en un control implementado, y cada control en una evidencia que alguien revisa con periodicidad declarada. Cuando una asesoría entrega documentos sin esa continuidad, la organización compra tranquilidad y no protección, y descubre la diferencia en el primer incidente.</p>
+
+      <!-- Aviso sin rótulo en el Word: subtítulo con viñeta nivel 2 y texto corrido (C3). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Criterio de aceptación</h3>
+      <p data-reveal>Un esquema es aceptable cuando vincula cada obligación aplicable con control, evidencia y responsable; incluye controles preventivos, detectivos y de respuesta; protege la integridad de la auditoría; minimiza datos en pruebas; ensaya supresión con datos sintéticos y simula el envío de notificaciones dentro del plazo aplicable. Documente los resultados y la periodicidad de revisión.</p>
+
+      <p data-reveal>Antes de cerrar, enfrente una situación de decisión completa cuyas restricciones difieren de las del caso trabajado.</p>
+
+      <!-- Bloque destacado - fondo claro (catálogo) · «Póngase a prueba». Icono de la Nota del Word (destornillador).
+           EDITORIAL · el icono mdi concreto. Dentro, el párrafo etiquetado, «Determine y justifique:» y la «Lista numerada
+           básica» (catálogo; numeración automática del Word, 1–5) que lo completa: no se entienden solos (excepción de C2,
+           como en dpa-u02-adr tema3). «Redacte su respuesta…» queda fuera, como texto corrido (C2). De corrido, a confirmar. -->
+      <div class="ova-destacados" data-reveal>
+        <div class="ova-destacado">
+          <span class="ova-destacado__icono" aria-hidden="true"><img class="ua-ic " src="assets/img/iconos/pregunta.svg" alt="" /></span>
+          <div>
+            <h4 class="ova-destacado__titulo"><strong>Póngase a prueba</strong></h4>
+            <p>Una municipalidad provincial del sur del país administra un sistema de trámite documentario con 260 000 ciudadanos registrados, un padrón de beneficiarios de programas sociales que incluye información socioeconómica y de salud, y un sistema de videovigilancia con reconocimiento facial en tres plazas públicas. Recibe dos requerimientos simultáneos: un ciudadano solicita la supresión de sus datos del padrón de beneficiarios, y un medio de comunicación solicita, por transparencia, el listado de beneficiarios del último programa ejecutado.</p>
+            <p>Determine y justifique:</p>
+            <ol class="ova-numerada ova-numerada--basica">
+              <li>Qué clasificación de sensibilidad corresponde a cada uno de los tres conjuntos de datos y qué controles técnicos exige cada nivel.</li>
+              <li>Cómo respondería a los dos requerimientos, identificando la tensión entre acceso a la información pública y protección de datos personales, y quién debe resolverla dentro de la entidad.</li>
+              <li>Qué evaluación previa exigiría el sistema de reconocimiento facial y por qué.</li>
+              <li>Qué evidencia debería poder presentar la entidad ante una fiscalización.</li>
+              <li>Qué tres controles implantaría primero si dispusiera de un solo trimestre.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <p data-reveal>Redacte su respuesta como un informe de una página dirigido a la gerencia municipal.</p>
+
+      <!-- Botón de ventana modal (catálogo, KIT-006). «Título del botón:» y «Texto de la ventana:» no se muestran; la
+           ventana lleva el título del botón (el Word no trae «Título de la ventana:»; C7, capa editorial). Sin llamado (C7). -->
+      <div class="ova-ventana" data-reveal>
+        <button class="ova-btn ova-btn--outline ova-ventana__boton" data-ova-modal-open="ventana-orientacion"><iconify-icon icon="mdi:card-text-outline"></iconify-icon> Orientación para contrastar su respuesta</button>
+        <div class="ova-modal" id="ventana-orientacion"><div class="ova-modal__dialog">
+          <div class="ova-modal__head"><h3>Orientación para contrastar su respuesta</h3><button class="ova-modal__close" data-ova-modal-close aria-label="Cerrar"><iconify-icon icon="mdi:close"></iconify-icon></button></div>
+          <div class="ova-modal__body">
+            <p>Al terminar, compruebe que su informe diferencia hechos y supuestos, identifica quién decide cada requerimiento, justifica conservación o supresión y propone tres controles con evidencia. Presente la EIPD como recomendación preventiva conforme al artículo 40.1, salvo que identifique otra obligación específica. Corrija los puntos que no cumplan estos criterios.</p>
+          </div>
+          <div class="ova-modal__foot"><button class="ova-btn ova-btn--outline" data-ova-modal-close>Cerrar</button></div>
+        </div></div>
+      </div>
+
+      <p data-reveal>Observe cómo cambia el análisis cuando cambia una restricción. Si la entidad fuera privada, la solicitud del medio de comunicación carecería de sustento en el régimen de transparencia y la respuesta sería más simple. Si el sistema de videovigilancia no utilizara reconocimiento facial, dejaría de tratar datos biométricos y el nivel de exigencia descendería de manera significativa. Y si el padrón se compartiera con un ministerio, aparecería una transferencia entre entidades con sus propias condiciones. Reconocer qué restricción hace cambiar la decisión ―y declararlo― es la competencia que esta asignatura ha buscado formar a lo largo de las tres unidades.</p>
+      <p data-reveal>El siguiente recurso, en español, presenta medidas de protección de privacidad en un entorno digital y permite discutir cómo una arquitectura incorpora controles antes, durante y después del tratamiento de datos.</p>
+
+      <!-- Video (catálogo) · Wikimedia Commons, enlace del Word
+           (https://commons.wikimedia.org/wiki/File:C%C3%B3mo_Wikipedia_protege_la_privacidad_de_los_lectores_%E2%80%93_A_WIKI_MINUTE_16-9.webm),
+           incrustado con el reproductor de Commons (?embedplayer=yes; C8). «Instrucción:» y «Leyenda:» no se muestran; la
+           leyenda va literal, sin «Video N.». EDITORIAL · el title del iframe sale del título de la leyenda. -->
+      <p class="ova-llamado" data-reveal><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Haga clic en el botón para reproducir el video.</p>
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <div class="ova-video ova-video--marco">
+          <div class="ova-video__frame" style="position:relative; padding-top:56.25%; border-radius:var(--r-lg); overflow:hidden; background:#000;">
+            <iframe src="https://commons.wikimedia.org/wiki/File:C%C3%B3mo_Wikipedia_protege_la_privacidad_de_los_lectores_%E2%80%93_A_WIKI_MINUTE_16-9.webm?embedplayer=yes" title="Cómo Wikipedia protege la privacidad de los lectores - A WIKI MINUTE 16-9" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute; inset:0; width:100%; height:100%;"></iframe>
+          </div>
+        </div>
+        <figcaption class="ova-figura__leyenda">
+          <strong>Fuente:</strong> Wikimedia Foundation. (2024, 30 de mayo). <em>Cómo Wikipedia protege la privacidad de los lectores - A WIKI MINUTE 16-9</em> [video]. Wikimedia Commons.
+        </figcaption>
+      </figure>
+
+      <!-- «Para reflexionar» en negrilla negra y renglón propio, sin rótulo: título y texto, no la pieza del catálogo (C5, C3). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Para reflexionar</h3>
+      <p data-reveal>¿Qué controles técnicos deberían existir para que la protección de datos sea una propiedad operativa del sistema y no solo una declaración?</p>
+
+      <!-- DISEÑO: «Cierre de aprendizaje» no trae rótulo de componente y viene en negrilla en renglón propio: subtítulo
+           con viñeta nivel 2 y texto corrido (C3 por analogía, como en dpa-u02-adr; de corrido, a confirmar). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Cierre de aprendizaje</h3>
+      <p data-reveal>Use el caso como referencia comparativa y traduzca una medida observada a obligación, riesgo, control técnico, evidencia y verificación, sin asumir que el contexto jurídico del recurso sustituye la normativa peruana.</p>
+
+      <p data-reveal>Con este tema cierra la unidad 3 y con ella la asignatura. El recorrido tuvo una lógica deliberada: en la unidad 1 usted decidió cómo representar y persistir los datos, en la unidad 2 evaluó y optimizó la arquitectura que los sostiene, y en esta unidad estableció los controles que hacen ese sistema gobernable y demostrable. Las tres capas son interdependientes y esa interdependencia es precisamente lo que el portafolio integrador le pedirá evidenciar: un modelo de datos que separó la información personal desde el diseño hace posible un control de acceso efectivo; una arquitectura que conservó el linaje y las instantáneas hace posible explicar una cifra y suprimir de forma selectiva; y un esquema de gobierno que definió responsables y umbrales convierte esas capacidades técnicas en una práctica sostenible.</p>
+      <p data-reveal>Un sistema de datos maduro no es aquel que aplica más tecnología, sino aquel cuyas decisiones pueden explicarse, verificarse y defenderse.</p>
+      <p data-reveal>La evaluación final de 30 preguntas integra las tres unidades. Para prepararla, analice cómo el modelo condiciona el acceso y la eliminación, cómo la arquitectura permite rastrear fuentes y copias, y cómo el gobierno asigna responsables y verifica controles.</p>
+
+      <!-- Tabla simple (catálogo) · Tabla 7, solo con Fuente (el Word no trae Nota) -->
+      <figure class="ova-apa-tabla" data-reveal>
+        <figcaption>
+          <span class="ova-apa-tabla__num"><strong>Tabla 7</strong></span>
+          <span class="ova-apa-tabla__titulo"><em>Articulación de la unidad 3 con las unidades anteriores</em></span>
+        </figcaption>
+        <div class="ova-tabla"><table>
+          <thead>
+            <tr><th><strong>Unidad anterior</strong></th><th><strong>Decisión que se recibe</strong></th><th><strong>Transformación en la unidad actual</strong></th><th><strong>Evidencia que debe quedar</strong></th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Unidad 1</td><td>Esquemas, modelos NoSQL/vectoriales, trazabilidad y decisiones de persistencia.</td><td>Aplicar controles de gobierno a datos ya estructurados y persistidos.</td><td>Clasificación, responsables, políticas de acceso, metadatos y reglas de calidad.</td></tr>
+            <tr><td>Unidad 2</td><td>Arquitectura analítica, particionado, distribución, replicación y métricas de rendimiento.</td><td>Demostrar que las decisiones de gobierno funcionan sobre una arquitectura distribuida y escalable.</td><td>Linaje entre fuentes y copias, controles de acceso, evidencias, auditoría y verificación.</td></tr>
+          </tbody>
+        </table></div>
+        <p class="ova-apa-tabla__fuente"><strong>Fuente:</strong> elaboración propia.</p>
+      </figure>
+
+      <p data-reveal>Compruebe lo aprendido en este tema con la siguiente actividad.</p>
+
+      <!-- Ordenar (catálogo). Llamado: «Instrucción:» del Word. El «N.» de cada elemento no se muestra: es su lugar en el
+           Word (data-ova-order) y el número lo pone la pieza; los elementos van mezclados. -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>De la obligación jurídica a la decisión técnica</h3>
+      <p class="ova-llamado" data-reveal><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Ordene los elementos y después seleccione «Verificar orden».</p>
+      <ul class="ova-orden" data-reveal>
+        <li class="ova-orden__item" data-ova-order="3"><span class="ova-orden__num">1</span> Seleccionar el control técnico.</li>
+        <li class="ova-orden__item" data-ova-order="1"><span class="ova-orden__num">2</span> Identificar la obligación y el riesgo asociado.</li>
+        <li class="ova-orden__item" data-ova-order="5"><span class="ova-orden__num">3</span> Establecer la periodicidad de verificación.</li>
+        <li class="ova-orden__item" data-ova-order="2"><span class="ova-orden__num">4</span> Determinar qué decisión de gobierno corresponde.</li>
+        <li class="ova-orden__item" data-ova-order="4"><span class="ova-orden__num">5</span> Definir la evidencia que demostrará su funcionamiento.</li>
+      </ul>
+      <button class="ova-btn ova-btn--primary" data-ova-orden-check data-reveal><iconify-icon icon="mdi:check-bold"></iconify-icon> Verificar orden</button>
+
+<!-- ova:extras -->
+<style>
+  /* Estilo propio de esta pantalla (andina/dpa-u03-gcp · tema3). No toca el motor ni la piel. Mismas reglas que el tema 3
+     de dpa-u02-adr. Nota y Fuente de las tablas sin cursiva (pedido del cliente, 2026-11-23; el Word no las trae en
+     cursiva) hasta KIT-022 #9. */
+  .ova-apa-tabla__nota, .ova-apa-tabla__fuente { font-style: normal; }
+  /* Rótulo de pieza a peso normal: en el Word el valor de «Título:» no va en negrilla (C20). */
+  .ova-rotulo.dpa-rotulo--normal { font-weight: 400; }
+  /* Tarjetas que giran: 40 px antes del párrafo siguiente y, con cuatro tarjetas, 2 × 2 desde 721 px (la pieza reparte
+     en tres columnas y dejaba una sola en la segunda fila); el reverso, centrado en alto. Las mismas reglas de
+     dpa-u02-adr tema2 y gov-u03-aca tema2. De corrido, a confirmar. */
+  .ova-giros--con-aire { margin-bottom: 40px !important; }
+  @media (min-width: 721px) {
+    .ova-giros:has(> .ova-giro:nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  .ova-giro__dorso { justify-content: center; }
+  /* Foto decorativa tal como llegó del diseñador (08_img), que ya trae su marco: sin la mordida con sol, la estrella
+     ni los cuadros de la piel, y sin recortarla a franja (la variante de pae-u01-fpta, gov-u01-irp y gov-u03-dcc).
+     De corrido, a confirmar. */
+  .ova-foto-ancha--tal-cual::before,
+  .ova-foto-ancha--tal-cual::after { content: none; }
+  .ova-foto-ancha--tal-cual img {
+    height: auto; max-height: none;
+    object-fit: contain;
+    border-radius: 0;
+  }
+  /* «Póngase a prueba»: la lista numerada va dentro del recuadro, a 12 px del párrafo que completa (como dpa-u02-adr). */
+  .ova-destacado p + .ova-numerada { margin-top: 12px; }
+  /* DISEÑO: «Determine y justifique:» es párrafo aparte en el Word: 12 px del anterior, como la lista (el catálogo deja 0
+     entre párrafos del recuadro; revisión del diagramador). De corrido, a confirmar. */
+  .ova-destacado p + p { margin-top: 12px; }
+  /* Lupa de la ilustración colgada de la esquina en el celular, como en gov-u01-irp, gov-u02-ddd, pae-u01-fpta, dpa-u01-mep y dpa-u02-adr:
+     dentro del dibujo, a 390 px, tapa parte de la ilustración. Candidata a la piel de Andina por REQ. */
+  @media (max-width: 720px) { .ova-ilustracion .ova-ampliar { top: -12px; right: -6px; } }
+</style>

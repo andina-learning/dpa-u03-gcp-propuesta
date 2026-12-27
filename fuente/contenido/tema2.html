@@ -1,0 +1,415 @@
+      <div class="ua-encabezado"><img src="assets/img/curso/encabezado-tema.jpg" alt="" /></div>
+      <!-- Cabecera sin lead: el propósito del tema va como párrafo (C1). ERRORES-ORIGEN P1 (Pregunta, no bloquea): el título
+           va literal, con su paréntesis, como en la tabla de «Contenido de la unidad» y en el menú. -->
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">Herramientas modernas de persistencia (Calidad, metadatos y linaje)</h1>
+      </header>
+
+      <p data-reveal>El propósito de este segundo tema es que usted pueda <strong>medir la calidad de los datos con reglas verificables y rastrear el origen de cualquier cifra publicada</strong>. Son las dos capacidades que convierten el gobierno en algo demostrable: sin medición de calidad, las políticas sobre datos correctos son aspiraciones; sin linaje, ninguna afirmación sobre el origen de un número puede sostenerse ante un auditor, ante una aseguradora o ante la autoridad.</p>
+
+      <!-- ERRORES-ORIGEN F1 (Corregir, no bloquea): «Retome la discrepancia del caso» de Red Salud Wari, que el Word nunca
+           presenta. Va literal. -->
+      <p data-reveal>Retome la discrepancia del caso: el tablero de la gerencia médica informa 47 210 atenciones en el mes y el reporte enviado a la aseguradora informa 44 860. Antes de leer, piense qué necesitaría para resolverla. La respuesta intuitiva ―revisar las consultas― suele consumir días y termina en una reunión donde cada área defiende su número. La respuesta profesional consiste en disponer de la definición publicada de la métrica, del linaje que muestra de qué tablas y transformaciones proviene cada cifra, y de los indicadores de calidad de los conjuntos involucrados. Con esos tres elementos, la discrepancia se explica en minutos.</p>
+
+      <!-- 2.1 · el numeral va escrito en el título de la sección y en el menú (C6). -->
+      <section class="ua-seccion" id="tema2-1" data-reveal>
+        <h2 class="ua-seccion__titulo">2.1 Dimensiones de calidad de datos</h2>
+      </section>
+
+      <p data-reveal>Las dimensiones de calidad no son propiedades absolutas: su importancia depende del uso del dato. La exactitud puede ser crítica para un diagnóstico, mientras que la oportunidad puede dominar en un tablero operativo. Por ello, una regla de calidad debe vincular dimensión, población evaluada, métrica, umbral, responsable y acción. Además de detectar errores, un programa maduro de calidad debe distinguir controles preventivos en el punto de captura, controles durante la ingesta y controles posteriores de monitoreo y remediación (DAMA International, 2024).</p>
+      <p data-reveal>En el siguiente video se explican las seis dimensiones de calidad de datos y los cuatro elementos que deben definirse juntos para medir cada una.</p>
+
+      <!-- Video (catálogo) · Vimeo, enlace del Word. Llamado: «Instrucción:» del Word. «Leyenda:» no se muestra; su valor sí.
+           EDITORIAL · el title del iframe sale de la leyenda. -->
+      <p class="ova-llamado" data-reveal><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Haga clic en el botón para reproducir el video.</p>
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <div class="ova-video ova-video--marco">
+          <div class="ova-video__frame" style="position:relative; padding-top:56.25%; border-radius:var(--r-lg); overflow:hidden; background:#000;">
+            <iframe src="https://player.vimeo.com/video/1254527455" title="Dimensiones de calidad de datos y cómo medirlas" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute; inset:0; width:100%; height:100%;"></iframe>
+          </div>
+        </div>
+        <figcaption class="ova-figura__leyenda">
+          Dimensiones de calidad de datos y cómo medirlas.
+        </figcaption>
+      </figure>
+
+      <p data-reveal>En Red Salud Wari, cada dimensión tiene una manifestación concreta que conviene reconocer.</p>
+
+      <!-- DESVIACIÓN DEL DI: el Word rotula «Tarjetas con foto»; con textos al pie de 17 a 45 palabras va «Tarjetas con foto
+           y descripción», las cinco con la misma pieza (C16; de corrido, a confirmar, 2026-12-14) -->
+      <!-- Tarjetas con foto y descripción (catálogo): foto arriba, nombre y texto debajo. «Tema:», «Tarjeta N ·», «Imagen:» y
+           «Texto al pie:» no se muestran; los enlaces de Drive tampoco (C14). Fotos del diseñador (03_img a 07_img), ya en
+           16:10: la pieza no las recorta. Texto alternativo: literal de Accesibilidad_imagenes.docx. Cinco tarjetas en
+           3 + 2 con la segunda fila centrada: ova:extras, al final (de corrido, a confirmar). -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>Cómo falla cada dimensión en Red Salud Wari</h3>
+      <div class="ova-tarjetas ova-tarjetas--foto" data-reveal>
+        <div class="ova-tarjeta">
+          <img src="assets/img/curso/03_img_datosypersistenciaavanzada.webp" alt="Admisionista de una clínica registrando a un paciente en emergencia mientras revisa su documento de identidad." />
+          <div class="ova-tarjeta__cuerpo">
+            <h4><strong>Unicidad</strong></h4>
+            <p>La unicidad falla cuando un mismo paciente figura tres veces porque se registró con documento de identidad, con carné de extranjería y con un número temporal asignado en emergencia; la consecuencia no es estadística sino clínica, porque el historial de alergias queda dividido.</p>
+          </div>
+        </div>
+        <div class="ova-tarjeta">
+          <img src="assets/img/curso/04_img_datosypersistenciaavanzada.webp" alt="Primer plano de una persona digitando un número de documento en un formulario en pantalla." />
+          <div class="ova-tarjeta__cuerpo">
+            <h4><strong>Validez</strong></h4>
+            <p>La validez falla cuando el campo de documento admite cadenas libres y contiene guiones, espacios o valores como «por verificar».</p>
+          </div>
+        </div>
+        <div class="ova-tarjeta">
+          <img src="assets/img/curso/05_img_datosypersistenciaavanzada.webp" alt="Mujer revisando un informe de resultados antes de validarlo." />
+          <div class="ova-tarjeta__cuerpo">
+            <h4><strong>Completitud</strong></h4>
+            <p>La completitud falla cuando un resultado de laboratorio carece de fecha de validación, lo que impide determinar si es publicable.</p>
+          </div>
+        </div>
+        <div class="ova-tarjeta">
+          <img src="assets/img/curso/06_img_datosypersistenciaavanzada.webp" alt="Enfermera mirando en una pantalla de pared el tablero de ocupación de camas de una clínica." />
+          <div class="ova-tarjeta__cuerpo">
+            <h4><strong>Oportunidad</strong></h4>
+            <p>La oportunidad falla cuando el tablero de ocupación muestra datos de hace seis horas sin advertirlo.</p>
+          </div>
+        </div>
+        <div class="ova-tarjeta">
+          <img src="assets/img/curso/07_img_datosypersistenciaavanzada.webp" alt="Informes impresos sobre una mesa con cifras distintas resaltadas, comparándolos con una calculadora." />
+          <div class="ova-tarjeta__cuerpo">
+            <h4><strong>Consistencia</strong></h4>
+            <p>Y la consistencia falla exactamente en el caso que abre este tema: dos informes que cuentan de manera distinta la misma realidad.</p>
+          </div>
+        </div>
+      </div>
+
+      <p data-reveal>La siguiente tabla aplica las dimensiones al caso con su regla, su métrica y su umbral.</p>
+
+      <!-- Tabla simple (catálogo) · Tabla 3 con Nota y Fuente; Nota y Fuente sin cursiva (ova:extras, al final; C9) -->
+      <figure class="ova-apa-tabla" data-reveal>
+        <figcaption>
+          <span class="ova-apa-tabla__num"><strong>Tabla 3</strong></span>
+          <span class="ova-apa-tabla__titulo"><em>Dimensiones de calidad aplicadas al caso: regla, métrica y umbral</em></span>
+        </figcaption>
+        <div class="ova-tabla"><table>
+          <thead>
+            <tr><th><strong>Dimensión</strong></th><th><strong>Regla verificable</strong></th><th><strong>Métrica</strong></th><th><strong>Umbral y acción ante incumplimiento</strong></th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Unicidad</td><td>La combinación de tipo y número de documento no se repite entre pacientes activos.</td><td>Porcentaje de pacientes sin duplicado detectado.</td><td>99,8 %. Por debajo, el administrador del dominio clínico ejecuta el procedimiento de fusión de registros.</td></tr>
+            <tr><td>Validez</td><td>El número de documento respeta la longitud y la composición del tipo declarado.</td><td>Porcentaje de documentos que superan la validación de formato.</td><td>99,5 %. Por debajo, se bloquea el registro en el punto de captura y se corrige el formulario.</td></tr>
+            <tr><td>Completitud</td><td>Todo resultado de laboratorio publicado tiene fecha y responsable de validación.</td><td>Porcentaje de resultados con ambos campos presentes.</td><td>100 %. Cualquier incumplimiento impide la publicación del resultado.</td></tr>
+            <tr><td>Consistencia</td><td>El total de atenciones del tablero coincide con el del reporte regulatorio del mismo periodo.</td><td>Diferencia absoluta entre ambos totales.</td><td>Cero. Toda diferencia se escala al propietario del dominio antes de emitir el reporte.</td></tr>
+            <tr><td>Oportunidad</td><td>El tablero de ocupación refleja información con menos de treinta minutos de antigüedad.</td><td>Percentil 95 del desfase entre el evento y su disponibilidad.</td><td>30 minutos. Por encima, el tablero muestra la marca de antigüedad de forma visible.</td></tr>
+            <tr><td>Exactitud</td><td>El diagnóstico codificado corresponde al registrado en la historia clínica de origen.</td><td>Porcentaje de coincidencia en una muestra auditada mensualmente.</td><td>98 %. Por debajo, se revisa el proceso de codificación con el área clínica.</td></tr>
+          </tbody>
+        </table></div>
+        <p class="ova-apa-tabla__nota"><strong>Nota.</strong> Los umbrales son ilustrativos del caso y deben negociarse con el propietario de cada dominio según el uso que se dará a los datos; un umbral que nadie aceptó no es exigible.</p>
+        <p class="ova-apa-tabla__fuente"><strong>Fuente:</strong> elaboración propia a partir de DAMA International (2024).</p>
+      </figure>
+
+      <p data-reveal>La medición se implementa con reglas ejecutables sobre los propios datos. Conviene que residan junto a la canalización de datos y no en un documento, y que produzcan un registro histórico: la evolución del indicador es más informativa que su valor puntual, porque revela si un problema es crónico o si apareció con un cambio reciente.</p>
+
+      <!-- Bloque de código (catálogo) · sin «Título:» en el Word: no lleva rótulo. «Lenguaje:» no se muestra como etiqueta.
+           Las líneas van tal como vienen en la celda del Word, sin sangría y con su comentario largo en una sola línea (C11). -->
+      <!-- DISEÑO: el comentario «-- La consulta siguiente es detectiva…» (unos 290 caracteres, una instrucción al
+           estudiante) se parte en renglones a la vista; las demás líneas se desplazan de lado, como en el bloque del
+           tema 3 (2026-12-15; regla en los ova:extras). -->
+      <figure class="ova-codigo" data-reveal>
+        <figcaption>SQL</figcaption>
+        <pre><code>-- Regla de unicidad sobre pacientes activos, con registro historico del resultado
+INSERT INTO calidad_resultado (regla, medido_en, total, conformes, porcentaje)
+SELECT 'pac_unicidad_documento',
+now(),
+count(*),
+count(*) FILTER (WHERE dup = 1),
+round(100.0 * count(*) FILTER (WHERE dup = 1) / NULLIF(count(*), 0), 3)
+FROM (
+SELECT paciente_id,
+count(*) OVER (PARTITION BY tipo_documento, numero_documento) AS dup
+FROM paciente
+WHERE estado = 'ACTIVO'
+) t;
+-- La consulta siguiente es detectiva: cuenta resultados publicados sin validación completa. Para prevenirlos, valide ambos campos antes de cambiar el estado a PUBLICADO mediante una restricción o un procedimiento autorizado. Pruebe con datos sintéticos un caso válido y otro que deba rechazarse.
+-- Regla de completitud sobre resultados publicables
+SELECT count(*) AS no_conformes
+FROM resultado_laboratorio
+WHERE estado = 'PUBLICADO'
+AND (validado_en IS NULL OR validado_por IS NULL);</code></pre>
+      </figure>
+
+      <p data-reveal>Dos decisiones acompañan a la medición y determinan su utilidad. La primera es <strong>dónde se aplica la regla</strong>. Validar en el punto de captura evita que el dato defectuoso entre al sistema y es siempre preferible; validar en la ingesta hacia el repositorio analítico permite aislar en cuarentena lo que no cumple, sin detener el resto; y validar sobre el dato ya almacenado solo permite detectar y corregir después. Un programa maduro usa las tres, en ese orden de prioridad. La segunda es el <strong>perfilado de datos</strong>: antes de escribir reglas conviene observar el conjunto ―distribución de valores, proporción de nulos, longitudes, valores más frecuentes, patrones― porque las reglas que se escriben sin perfilar suelen reflejar lo que el equipo supone del dato y no lo que el dato es.</p>
+
+      <!-- Ilustración del agente (.ova-ilustracion, catálogo). Concepto: 2.1, párrafo «Dos decisiones acompañan a la medición…»: «Validar en el punto de captura… validar en la ingesta… y validar sobre el dato ya almacenado solo permite detectar y corregir después»;
+           va después del párrafo que ilustra. EDITORIAL · pie y texto alternativo no vienen del DI.
+           Guion en insumos/ILUSTRACIONES.md (aprobada por el arquitecto, 2026-12-14). -->
+      <figure class="ova-ilustracion" data-reveal>
+        <img src="assets/img/curso/ilustracion-donde-se-valida.svg" alt="Un recorrido de izquierda a derecha, marcado con una línea punteada, que sale de un formulario y termina en una tarjeta con datos guardados. En el camino hay tres controles con una marca de verificación. El primero, amarillo y con el rótulo «punto de captura», está justo después del formulario: un dato marcado con una equis se devuelve y no pasa. El segundo, con el rótulo «ingesta», desvía dos datos marcados con una equis a un corral de borde punteado, con el rótulo «cuarentena», mientras los demás siguen su camino. El tercero, con el rótulo «dato ya almacenado», está sobre la tarjeta final y señala un dato marcado con una equis que ya está guardado entre los demás; debajo dice «detectar y corregir después»." />
+        <figcaption>La misma regla en tres puntos del recorrido: en la captura el dato defectuoso no entra, en la ingesta se aparta sin frenar a los demás y, ya almacenado, solo queda detectarlo y corregirlo después.</figcaption>
+      </figure>
+
+      <!-- Aviso sin rótulo en el Word: subtítulo con viñeta nivel 2 y texto corrido, sin recuadro (C3). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Importante</h3>
+      <p data-reveal>La calidad de datos <strong>no se corrige en el tablero</strong>. Cuando un indicador revela un problema, la intervención debe dirigirse al punto donde el dato se origina: el formulario que admite texto libre donde debería haber una lista, el procedimiento de admisión que permite crear un paciente nuevo sin verificar si ya existe, la integración que no valida el esquema de entrada. Corregir con reglas de limpieza aguas abajo produce un resultado engañoso: el tablero mejora, el problema persiste en el sistema de origen y cada nueva integración deberá reimplementar la misma limpieza. En Red Salud Wari, los duplicados de paciente se resuelven en el proceso de admisión, no en la canalización analítica.</p>
+
+      <p data-reveal>Esa distinción entre corregir el origen y corregir el resultado explica también por qué conviene involucrar al dominio desde el inicio. El área técnica puede detectar que el 3 % de los documentos de identidad no supera la validación de formato, pero solo el área de admisión sabe que ese porcentaje corresponde en su mayoría a pacientes extranjeros atendidos por emergencia, a quienes se les asigna un identificador temporal por un procedimiento aprobado. Sin esa lectura, la regla se calificaría como incumplida y la corrección técnica habría roto un procedimiento asistencial legítimo. La calidad se define con el dominio y se mide con la técnica, nunca al revés.</p>
+
+      <!-- Bloque destacado - fondo de color (catálogo) · «Error frecuente» (rosado). El Word no trae Nota de icono: el del
+           ejemplo de la pieza para «Error frecuente». EDITORIAL · el icono. -->
+      <div class="ova-destacados ova-destacados--color" data-reveal>
+        <div class="ova-destacado ova-destacado--error">
+          <span class="ova-destacado__icono" aria-hidden="true"><img class="ua-ic " src="assets/img/iconos/aviso.svg" alt="" /></span>
+          <div>
+            <h4 class="ova-destacado__titulo"><strong>Error frecuente</strong></h4>
+            <p>Un error habitual es <strong>medir calidad sin propietario y sin acción</strong>. Ocurre cuando el área de datos, con buena intención, construye un tablero con veinte indicadores de calidad y lo comparte con toda la organización. La consecuencia es previsible: los indicadores en rojo permanecen en rojo durante meses porque nadie tiene la responsabilidad de resolverlos ni la autoridad para cambiar el proceso que los origina, y con el tiempo el tablero pierde credibilidad y deja de consultarse. Se detecta revisando cuántos indicadores han estado fuera de umbral por más de un trimestre sin una acción registrada. Se previene con una regla simple: no se publica un indicador de calidad sin un responsable con nombre, un umbral acordado con él y una acción definida para el incumplimiento. Cinco indicadores gobernados valen más que veinte observados.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2.2 -->
+      <section class="ua-seccion" id="tema2-2" data-reveal>
+        <h2 class="ua-seccion__titulo">2.2 Metadatos, catálogo y linaje</h2>
+      </section>
+
+      <p data-reveal>Los metadatos pueden clasificarse, de forma práctica, en técnicos, de negocio, operativos y de gobierno. El catálogo organiza ese conocimiento para que el usuario pueda saber qué significa un conjunto de datos, quién es responsable, qué sensibilidad tiene y cómo utilizarlo. El linaje añade la dimensión de procedencia y transformación: permite recorrer el camino desde una fuente hasta un producto publicado y realizar análisis de impacto antes de modificar una estructura o retirar un atributo. En arquitecturas distribuidas, el reto aumenta porque el linaje debe atravesar particiones, réplicas, procesos de ingesta y transformaciones (DAMA International, 2024; OpenLineage Community, s. f.).</p>
+      <p data-reveal>Los <strong>metadatos</strong> son los datos que describen a los datos, y conviene clasificarlos en cuatro tipos porque cada uno responde a una pregunta distinta. Los metadatos <strong>técnicos</strong> describen la estructura: esquema, tipos, claves, particiones, tamaño. Los de <strong>negocio</strong> describen el significado: qué es una atención, quién es su propietario, qué reglas de cálculo aplican, qué sinónimos existen en la organización. Los <strong>operativos</strong> describen la ejecución: cuándo se actualizó el conjunto por última vez, cuánto tardó el proceso, cuántas filas ingresaron, qué reglas de calidad se evaluaron. Y los de <strong>gobierno</strong> describen las condiciones de uso: clasificación de sensibilidad, base habilitante, plazo de retención, restricciones de acceso y de transferencia.</p>
+
+      <!-- Bloque destacado - fondo de color (catálogo) · «Para tener en cuenta» (amarillo). El Word no trae Nota de icono: el
+           del ejemplo de la pieza para «Para tener en cuenta». EDITORIAL · el icono. -->
+      <div class="ova-destacados ova-destacados--color" data-reveal>
+        <div class="ova-destacado ova-destacado--alerta">
+          <span class="ova-destacado__icono" aria-hidden="true"><img class="ua-ic " src="assets/img/iconos/bombillo.svg" alt="" /></span>
+          <div>
+            <h4 class="ova-destacado__titulo"><strong>Para tener en cuenta</strong></h4>
+            <p>Antes de escribir reglas, dedique tiempo al <strong>perfilado del conjunto</strong>. Observe, para cada campo relevante, la proporción de nulos, el número de valores distintos, los diez valores más frecuentes, las longitudes mínima y máxima y la distribución temporal de los registros. Ese ejercicio, que toma unas horas, revela de manera sistemática cosas que nadie había advertido: campos que en teoría son obligatorios y están vacíos en el 12 % de los casos, catálogos con la misma especialidad escrita de cinco maneras, o un pico de registros creados el mismo día que delata una migración antigua sin documentar. Las reglas escritas después de perfilar reflejan el dato real; las escritas antes reflejan lo que el equipo supone.</p>
+          </div>
+        </div>
+      </div>
+
+      <p data-reveal>El <strong>catálogo de datos</strong> es el sistema que reúne esos metadatos y los hace consultables. Resuelve cuatro problemas concretos que toda organización mediana padece: el descubrimiento ―qué conjuntos de datos existen y dónde―, el significado ―qué mide exactamente esta columna―, la propiedad ―a quién pregunto― y la sensibilidad ―qué puedo hacer con esto―. Herramientas de código abierto como OpenMetadata o Apache Atlas implementan estas funciones e integran la captura automática de metadatos desde los motores de datos (OpenMetadata, s. f.; Apache Software Foundation, s. f.). Conviene advertir, sin embargo, que un catálogo poblado automáticamente con metadatos técnicos y vacío de metadatos de negocio y de gobierno no resuelve ninguno de los dos problemas que más importan: nadie consulta un catálogo para saber el tipo de dato de una columna, se consulta para saber qué significa y si puede usarse.</p>
+      <p data-reveal>El <strong>linaje de datos</strong> describe el recorrido del dato desde su origen hasta su uso final, incluyendo las transformaciones aplicadas. Se representa a dos niveles de detalle.</p>
+
+      <!-- Comparativo (catálogo), neutro. «Título:» no se muestra como etiqueta. En cada tarjeta, solo su párrafo (C2). Sin
+           llamado: no es interactivo. -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>Dos niveles de detalle del linaje</h3>
+      <div class="ova-vs" data-reveal>
+        <div class="ova-vs__card">
+          <span class="ova-vs__card-tag"><strong>Linaje a nivel de tabla</strong></span>
+          <p>Indica que el tablero de atenciones se construye a partir de tres tablas intermedias, que a su vez provienen de dos sistemas de origen; resulta suficiente para el análisis de impacto.</p>
+        </div>
+        <div class="ova-vs__divider">VS</div>
+        <div class="ova-vs__card ova-vs__card--alt">
+          <span class="ova-vs__card-tag"><strong>Linaje a nivel de columna</strong></span>
+          <p>Indica que la columna de total de atenciones resulta de contar registros filtrados por un estado concreto, excluyendo un tipo de atención; es el que permite explicar una cifra.</p>
+        </div>
+      </div>
+
+      <p data-reveal>El segundo es más costoso de mantener y no siempre se justifica: conviene reservarlo para los conjuntos de datos críticos.</p>
+      <p data-reveal>La captura del linaje admite tres estrategias con costos muy distintos.</p>
+
+      <!-- Pestañas (catálogo), de píldora: «Pestaña N» no se muestra; el nombre en negrilla es el de la píldora. Llamado:
+           «Instrucción:» del Word. Sin icono en la píldora (el Word no trae la nota «con icono»). -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>Tres estrategias para capturar el linaje</h3>
+      <p class="ova-llamado" data-reveal><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Seleccione cada pestaña para conocer el contenido.</p>
+      <div class="ova-tabs ova-tabs--pildoras" data-reveal>
+        <div class="ova-tabs__nav">
+          <button class="ova-tabs__btn is-active"><strong>Declaración manual</strong></button>
+          <button class="ova-tabs__btn"><strong>Análisis del código</strong></button>
+          <button class="ova-tabs__btn"><strong>Captura en ejecución</strong></button>
+        </div>
+        <div class="ova-tabs__panels">
+          <div class="ova-tabs__panel is-active"><p>La <strong>declaración manual</strong> es la más barata de iniciar y la primera que se desactualiza, porque depende de que alguien recuerde registrar cada cambio.</p></div>
+          <div class="ova-tabs__panel"><p>El <strong>análisis del código</strong> de las transformaciones permite deducir el linaje a partir de las consultas y es razonablemente fiel mientras el código sea la única vía de transformación.</p></div>
+          <div class="ova-tabs__panel"><p>La <strong>captura en tiempo de ejecución</strong> registra los eventos que cada proceso emite al ejecutarse; es la más fiel porque refleja lo que realmente ocurrió y no lo que se documentó.</p></div>
+        </div>
+      </div>
+
+      <p data-reveal>El estándar abierto OpenLineage define precisamente ese modelo de eventos para que distintas herramientas de procesamiento reporten su linaje de manera uniforme (OpenLineage Community, s. f.).</p>
+
+      <!-- Tabla simple (catálogo) · Tabla 4 con Nota y Fuente -->
+      <figure class="ova-apa-tabla" data-reveal>
+        <figcaption>
+          <span class="ova-apa-tabla__num"><strong>Tabla 4</strong></span>
+          <span class="ova-apa-tabla__titulo"><em>Tipos de metadatos, decisión que habilitan y forma de captura</em></span>
+        </figcaption>
+        <div class="ova-tabla"><table>
+          <thead>
+            <tr><th><strong>Tipo de metadato</strong></th><th><strong>Ejemplo en Red Salud Wari</strong></th><th><strong>Decisión que habilita</strong></th><th><strong>Captura recomendada</strong></th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Técnico</td><td>Esquema, tipos, claves y particiones de la tabla de atenciones.</td><td>Análisis de impacto ante un cambio de estructura.</td><td>Automática desde el motor de datos, con actualización programada.</td></tr>
+            <tr><td>De negocio</td><td>Definición de atención, propietario del dominio y reglas de cálculo publicadas.</td><td>Uso correcto de la métrica por áreas distintas de la que la produce.</td><td>Manual, a cargo del propietario del dominio, con versión y fecha.</td></tr>
+            <tr><td>Operativo</td><td>Última actualización del conjunto, filas ingresadas y reglas de calidad evaluadas.</td><td>Confianza en el dato al momento de usarlo y diagnóstico de un tablero desactualizado.</td><td>Automática, emitida por el propio proceso de transformación.</td></tr>
+            <tr><td>De gobierno</td><td>Clasificación como dato sensible de salud, base habilitante y plazo de retención.</td><td>Autorización de un nuevo uso y localización del dato ante un pedido de supresión.</td><td>Mixta: la clasificación se decide y se registra; su propagación puede automatizarse.</td></tr>
+          </tbody>
+        </table></div>
+        <p class="ova-apa-tabla__nota"><strong>Nota.</strong> Los metadatos de gobierno son los que con mayor frecuencia faltan en los catálogos poblados de forma automática, y son precisamente los que la normativa exige poder demostrar.</p>
+        <p class="ova-apa-tabla__fuente"><strong>Fuente:</strong> elaboración propia a partir de DAMA International (2024), OpenMetadata (s. f.) y OpenLineage Community (s. f.).</p>
+      </figure>
+
+      <p data-reveal>Conviene evitar aquí una confusión terminológica frecuente entre dos usos del término linaje. El que interesa al gobierno de datos es el descrito: el recorrido del dato entre sistemas y transformaciones, con finalidad de explicación, impacto y cumplimiento. Existe otro uso, propio de los motores de procesamiento distribuido, donde el linaje designa la cadena de transformaciones que un conjunto de datos distribuido registra para poder <strong>reconstruirse</strong> si se pierde una partición, mecanismo que Zaharia et al. (2012) introdujeron en la formulación original de los conjuntos de datos distribuidos resilientes. Ambos comparten la intuición de recordar de dónde viene cada dato, pero persiguen fines distintos: uno la tolerancia a fallos, el otro la trazabilidad organizativa. Conservo esta referencia, anterior a 2019, por su carácter fundacional y porque integra la bibliografía obligatoria de la unidad.</p>
+
+      <!-- Aviso sin rótulo en el Word: subtítulo con viñeta nivel 2 y texto corrido (C3). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Importante</h3>
+      <p data-reveal>Para explicar una cifra, combine linaje a nivel de columna, definición de la métrica, reglas de transformación, versión del proceso y corte temporal de los datos. Priorice ese detalle en reportes a terceros y métricas de dirección; justifique cuándo basta un linaje de menor granularidad.</p>
+
+      <p data-reveal>El valor del linaje se aprecia mejor enumerando las preguntas que permite responder y que sin él resultan muy costosas.</p>
+
+      <!-- Acordeón (catálogo): «Ítem N» no se muestra. El título de cada franja es el del Word, en negrilla. Llamado:
+           «Instrucción:» del Word. La primera franja abierta al cargar, como el ejemplo de la pieza. -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>Cinco preguntas que responde el linaje</h3>
+      <p class="ova-llamado" data-reveal><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Despliegue cada sección para conocer su contenido.</p>
+      <div class="ova-acordeon" data-reveal>
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><strong>Ante una cifra discrepante</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">De qué tablas y con qué filtros se construyó cada versión.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><strong>Ante un cambio en el origen</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Qué informes, modelos y procesos se verán afectados, y a quién hay que avisar.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><strong>Ante un incidente de calidad</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Hasta dónde se propagó el dato defectuoso y qué resultados deben recalcularse.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><strong>Ante un pedido de supresión de un titular</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">En qué conjuntos derivados vive su información, incluidos los índices y las copias analíticas.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><strong>Ante una fiscalización</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Qué recorrido siguió un dato personal desde su captura hasta su uso, quién lo transformó y con qué finalidad.</div></div>
+        </div>
+      </div>
+
+      <p data-reveal>Estas cinco preguntas, y no la elegancia del diagrama, son la justificación del esfuerzo.</p>
+      <p data-reveal>A continuación, se presenta un caso de aplicación mediante el cual se evidencia cómo estas capacidades resuelven un problema real con consecuencias económicas concretas.</p>
+
+      <!-- Pestañas - línea (catálogo): «Pestaña N» no se muestra. Sin «Vincular imagen» en ninguna pestaña: la pieza pone un
+           icono al lado del texto (como dpa-u02-adr tema2 y gov-u03-aca). Llamado: «Instrucción:» del Word. EDITORIAL · los
+           iconos, decorativos (de corrido, a confirmar). -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>Ejemplo contextualizado: la aseguradora que retuvo un pago</h3>
+      <p class="ova-llamado" data-reveal><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Seleccione cada pestaña para conocer el contenido.</p>
+      <div class="ova-tabs" data-reveal>
+        <div class="ova-tabs__nav">
+          <button class="ova-tabs__btn is-active"><strong>El problema</strong></button>
+          <button class="ova-tabs__btn"><strong>El diagnóstico</strong></button>
+          <button class="ova-tabs__btn"><strong>La corrección</strong></button>
+        </div>
+        <div class="ova-tabs__panels">
+          <div class="ova-tabs__panel is-active"><div class="ova-tabs__media">
+            <div><p>Una aseguradora observó que Red Salud Wari le facturaba un número de atenciones sistemáticamente superior al que registraba su propio sistema, y retuvo el pago de un periodo completo.</p></div>
+            <div class="ova-tabs__icono" aria-hidden="true"><iconify-icon icon="mdi:cash-remove"></iconify-icon></div>
+          </div></div>
+          <div class="ova-tabs__panel"><div class="ova-tabs__media">
+            <div><p>El equipo de datos activó el linaje del reporte y observó, a nivel de columna, que el total facturado provenía de una tabla intermedia que incluía las atenciones en estado «anulada por duplicado», excluidas en cambio del tablero interno. El linaje mostró además que esa tabla intermedia había cambiado ocho meses antes, cuando se incorporó un nuevo sistema de admisión que generaba el estado adicional. La definición publicada de la métrica no se había actualizado, y el proceso de facturación nunca fue revisado porque nadie identificó que dependía de esa tabla.</p></div>
+            <div class="ova-tabs__icono" aria-hidden="true"><iconify-icon icon="mdi:file-search-outline"></iconify-icon></div>
+          </div></div>
+          <div class="ova-tabs__panel"><div class="ova-tabs__media">
+            <div><p>La corrección consistió en tres acciones: ajustar el filtro del proceso de facturación, actualizar la definición de la métrica con su versión y su responsable, y registrar una regla de calidad de consistencia que compara ambos totales antes de emitir el reporte. El análisis tomó cuatro horas gracias al linaje a nivel de columna; el mismo diagnóstico, dos años antes y sin catálogo, había consumido tres semanas y terminado en una conciliación manual. La organización conservó el contrato y agregó la comparación de totales como control previo a toda emisión.</p></div>
+            <div class="ova-tabs__icono" aria-hidden="true"><iconify-icon icon="mdi:check-decagram-outline"></iconify-icon></div>
+          </div></div>
+        </div>
+      </div>
+
+      <p data-reveal>Observe que lo decisivo no fue la herramienta sino la combinación de tres elementos: linaje capturado en tiempo de ejecución, definición de métrica con propietario, y una regla de calidad que convierte la lección aprendida en un control permanente. Sin el tercero, el mismo problema reaparecería con el siguiente cambio en el sistema de origen.</p>
+
+      <!-- Aviso sin rótulo en el Word: subtítulo con viñeta nivel 2 y texto corrido (C3). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Para tener en cuenta</h3>
+      <p data-reveal>Al implantar un catálogo, <strong>empiece por los conjuntos de datos críticos y exija metadatos de negocio y de gobierno desde el inicio</strong>. La tentación habitual consiste en conectar el catálogo a todos los sistemas y celebrar que aparecieron doce mil tablas; el resultado es un inventario técnico que nadie consulta y que transmite la falsa sensación de que el problema está resuelto. Una regla práctica útil es no publicar un conjunto de datos en el catálogo hasta que tenga propietario identificado, definición escrita de sus campos principales y clasificación de sensibilidad. Veinte conjuntos bien documentados producen más valor ―y más confianza― que doce mil inventariados.</p>
+
+      <p data-reveal>Conviene añadir que el linaje habilita una práctica que las organizaciones maduras incorporan a su proceso de cambio: el <strong>análisis de impacto previo</strong>. Antes de modificar un sistema de origen, de cambiar el tipo de una columna o de retirar una tabla intermedia, el equipo consulta el linaje, identifica los consumidores afectados y les comunica el cambio con antelación. Sin esa práctica, los cambios se descubren aguas abajo cuando algo se rompe, y el costo se traslada a quien menos control tenía sobre la decisión. Incorporar la consulta del linaje como paso obligatorio del procedimiento de cambio cuesta minutos por cada modificación y evita la mayor parte de los incidentes de datos que las organizaciones atribuyen a mala suerte.</p>
+
+      <!-- Aviso sin rótulo en el Word: subtítulo con viñeta nivel 2 y texto corrido (C3). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Criterio de aceptación</h3>
+      <p data-reveal>Las capacidades de calidad y trazabilidad se consideran aceptables cuando:</p>
+
+      <!-- Lista numerada básica (catálogo): la numeración es la automática del Word (1–6). -->
+      <ol class="ova-numerada ova-numerada--basica" data-reveal>
+        <li>Los conjuntos de datos críticos tienen reglas de calidad ejecutables con métrica, umbral acordado, responsable y acción definida.</li>
+        <li>Los resultados de esas reglas se registran históricamente y permiten observar tendencias.</li>
+        <li>Las validaciones se aplican en el punto de captura o en la ingesta, y no solo sobre el dato ya almacenado.</li>
+        <li>Cada conjunto publicado en el catálogo tiene propietario, definición de sus campos principales y clasificación de sensibilidad.</li>
+        <li>Existe linaje a nivel de tabla de todos los conjuntos críticos y a nivel de columna de las métricas publicadas hacia terceros.</li>
+        <li>Es posible responder, en menos de un día hábil, en qué conjuntos derivados vive la información de un titular determinado.</li>
+      </ol>
+
+      <p data-reveal>Con el origen de los datos rastreable y su calidad medida, queda la última pregunta de la asignatura: cómo se protegen esos datos y cómo se demuestra ante la autoridad que el tratamiento se ajusta a la norma. Ese es el objeto del tercer tema.</p>
+      <p data-reveal>El siguiente recurso permite observar que la calidad de los datos también depende de definiciones, estructuras y reglas compartidas, no únicamente de valores completos o correctos. Utilícelo como ampliación del tratamiento de calidad, metadatos y linaje.</p>
+
+      <!-- Video (catálogo) · Wikimedia Commons, enlace del Word
+           (https://commons.wikimedia.org/wiki/File:DataQualityDays_2021_-_Ontology-issues_talk.webm), incrustado con el
+           reproductor de Commons (?embedplayer=yes; C8). «Instrucción:» y «Leyenda:» no se muestran; la leyenda va literal,
+           sin «Video N.». EDITORIAL · el title del iframe sale del título de la leyenda. -->
+      <p class="ova-llamado" data-reveal><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Haga clic en el botón para reproducir el video.</p>
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <div class="ova-video ova-video--marco">
+          <div class="ova-video__frame" style="position:relative; padding-top:56.25%; border-radius:var(--r-lg); overflow:hidden; background:#000;">
+            <iframe src="https://commons.wikimedia.org/wiki/File:DataQualityDays_2021_-_Ontology-issues_talk.webm?embedplayer=yes" title="DataQualityDays 2021 - Ontology-issues talk" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute; inset:0; width:100%; height:100%;"></iframe>
+          </div>
+        </div>
+        <figcaption class="ova-figura__leyenda">
+          <strong>Fuente:</strong> Pintscher, L., y Heintze, S. (2021, 10 de septiembre). <em>DataQualityDays 2021 - Ontology-issues talk</em> [video]. Wikimedia Commons.
+        </figcaption>
+      </figure>
+
+      <!-- «Para reflexionar» en negrilla negra y renglón propio, sin rótulo en rojo: subtítulo con viñeta nivel 2 y su
+           párrafo, no la pieza «Para reflexionar» del catálogo (C3, C5). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Para reflexionar</h3>
+      <p data-reveal>¿Cómo puede una organización medir calidad si los equipos no comparten la misma definición del dato?</p>
+
+      <!-- DISEÑO: «Cierre de aprendizaje» no trae rótulo de componente y viene en negrilla en renglón propio: subtítulo
+           con viñeta nivel 2 y texto corrido (C3 por analogía; de corrido, a confirmar). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Cierre de aprendizaje</h3>
+      <p data-reveal>Convierta un problema de calidad observado en una regla medible con dimensión, métrica, umbral, responsable y acción.</p>
+
+      <p data-reveal>Compruebe lo aprendido en este tema con la siguiente actividad.</p>
+
+      <!-- Relacionar (catálogo). «Título:» e «Instrucción:» (va como llamado) no se muestran. La raya «—» que separa cada par
+           en el Word no se muestra; la segunda columna va en otro orden para que el ejercicio no quede resuelto. Sin «Acierto:»
+           ni «Error:»: las frases son las del componente. -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>Dimensiones de calidad y su regla verificable</h3>
+      <p class="ova-llamado" data-reveal><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Haga clic en un elemento y después en el que le corresponde. La letra de la izquierda aparecerá en la tarjeta que usted una. Para cambiar una unión, vuelva a hacer clic en uno de los dos elementos.</p>
+      <div class="ova-empar" data-reveal>
+        <div class="ova-empar__col">
+          <button class="ova-empar__item" data-ova-match="A">Unicidad</button>
+          <button class="ova-empar__item" data-ova-match="B">Validez</button>
+          <button class="ova-empar__item" data-ova-match="C">Completitud</button>
+          <button class="ova-empar__item" data-ova-match="D">Consistencia</button>
+          <button class="ova-empar__item" data-ova-match="E">Oportunidad</button>
+          <button class="ova-empar__item" data-ova-match="F">Exactitud</button>
+        </div>
+        <div class="ova-empar__col">
+          <button class="ova-empar__item" data-ova-match="D">El total de atenciones del tablero coincide con el del reporte regulatorio del mismo periodo.</button>
+          <button class="ova-empar__item" data-ova-match="A">La combinación de tipo y número de documento no se repite entre pacientes activos.</button>
+          <button class="ova-empar__item" data-ova-match="F">El diagnóstico codificado corresponde al registrado en la historia clínica de origen.</button>
+          <button class="ova-empar__item" data-ova-match="B">El número de documento respeta la longitud y la composición del tipo declarado.</button>
+          <button class="ova-empar__item" data-ova-match="E">El tablero de ocupación refleja información con menos de treinta minutos de antigüedad.</button>
+          <button class="ova-empar__item" data-ova-match="C">Todo resultado de laboratorio publicado tiene fecha y responsable de validación.</button>
+        </div>
+      </div>
+
+<!-- ova:extras -->
+<style>
+  /* Estilo propio de esta pantalla (andina/dpa-u03-gcp · tema2). No toca el motor ni la piel. Mismas reglas que las
+     pantallas de dpa-u02-adr. Nota y Fuente de las tablas sin cursiva (pedido del cliente, 2026-11-23; el Word no las
+     trae en cursiva) hasta KIT-022 #9. */
+  .ova-apa-tabla__nota, .ova-apa-tabla__fuente { font-style: normal; }
+  /* Rótulo de pieza a peso normal: en el Word el valor de «Título:» / «Tema:» no va en negrilla (C20). */
+  .ova-rotulo.dpa-rotulo--normal { font-weight: 400; }
+  /* DISEÑO: «Cómo falla cada dimensión…» tiene cinco tarjetas; la pieza las reparte 3 + 2 y deja una celda vacía a la
+     derecha. Desde escritorio, la segunda fila va centrada (plan del diagramador). De corrido, a confirmar. */
+  @media (min-width: 900px) {
+    .ova-tarjetas--foto:has(> .ova-tarjeta:nth-child(5):last-child) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .ova-tarjetas--foto:has(> .ova-tarjeta:nth-child(5):last-child) > .ova-tarjeta { grid-column: span 2; }
+    .ova-tarjetas--foto:has(> .ova-tarjeta:nth-child(5):last-child) > .ova-tarjeta:nth-child(4) { grid-column: 2 / span 2; }
+  }
+  /* Lupa de la ilustración colgada de la esquina en el celular, como en gov-u01-irp, gov-u02-ddd, pae-u01-fpta, dpa-u01-mep y dpa-u02-adr:
+     dentro del dibujo, a 390 px, tapa parte de la ilustración. Candidata a la piel de Andina por REQ.
+     10 px más afuera que en esas pantallas: a 390 px la lupa rozaba la última letra del rótulo «dato ya almacenado» del dibujo
+     (captura del 2026-12-14). Queda a 4 px del borde de la pantalla, sin desborde. */
+  @media (max-width: 720px) { .ova-ilustracion .ova-ampliar { top: -14px; right: -16px; } }
+  /* Código: solo la línea 14 (el comentario «-- La consulta siguiente es detectiva…», una instrucción al estudiante de
+     unos 290 caracteres) se parte en renglones; las demás se desplazan de lado como en el tema 3. El texto no cambia
+     (C11). Si cambia el código, revisar el número 14. Revisión del diagramador, 2026-12-15. */
+  .ova-codigo__linea:nth-child(14) { white-space: pre-wrap; overflow-wrap: anywhere; width: 0; min-width: 100%; }
+  @media (max-width: 720px) { .ova-codigo__linea:nth-child(14) { min-width: calc(100vw - 42px); } }
+</style>

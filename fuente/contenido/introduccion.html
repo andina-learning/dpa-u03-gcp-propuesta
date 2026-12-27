@@ -1,0 +1,80 @@
+      <header class="ova-screen__head" data-reveal>
+        <!-- Eyebrow: el número de la unidad. Título: el encabezado literal del DI, «Introducción»,
+             sin título editorial (decisión del 2026-10-10, la de Scala; INSTITUCION §2). Sin lead: el
+             Word no distingue el primer párrafo (como dpa-u02-adr, gov-u01-irp, gov-u03-aca y
+             pae-u03-maa; de corrido, a confirmar). -->
+        <div class="ova-screen__eyebrow">Unidad 3</div>
+        <h1 class="ova-screen__title">Introducción</h1>
+      </header>
+
+      <!-- Seis párrafos literales del DI, sin negrilla ni cursiva en el Word. Los tres que empiezan
+           «En el primer / segundo / tercer tema…» van como párrafos corridos y no como «Lista numerada
+           de la introducción» (de corrido, a confirmar): son bloques de 96 a 123 palabras, la pieza
+           pondría numerales que el Word no trae y el párrafo «Aquí aparece una consecuencia directa de
+           la unidad 2…» cuelga del segundo y partiría la serie. -->
+      <p data-reveal>La idea central de esta unidad es que el gobierno de datos se demuestra con evidencia, no se declara con políticas. Una obligación sin control técnico es una declaración; un control sin evidencia no es demostrable ante un auditor ni ante la autoridad; y una evidencia que nadie revisa caduca. Esa cadena —obligación, decisión de gobierno, control técnico, evidencia y verificación periódica— es la estructura que recorre los tres temas y la que conviene retener por encima de cualquier terminología.</p>
+
+      <!-- Ilustración del agente (.ova-ilustracion, catálogo). Concepto: Introducción, párrafo 1: «Esa cadena —obligación, decisión de gobierno, control técnico, evidencia y verificación periódica— es la estructura que recorre los tres temas»;
+           va después del párrafo que ilustra. EDITORIAL · pie y texto alternativo no vienen del DI.
+           Guion en insumos/ILUSTRACIONES.md (aprobada por el arquitecto, 2026-12-14). -->
+      <figure class="ova-ilustracion" data-reveal>
+        <img src="assets/img/curso/ilustracion-cadena-evidencia.svg" alt="Una cadena horizontal de cinco eslabones enlazados, rotulados de izquierda a derecha: obligación, decisión de gobierno, control técnico, evidencia y verificación periódica. Dentro de cada eslabón hay un dibujo: un documento, una persona, un candado, un registro con marcas de comprobado y dos flechas en círculo. El eslabón de la evidencia es el único amarillo." />
+        <figcaption>Cinco eslabones enlazados, de la obligación a la verificación periódica; el de la evidencia es el que permite demostrar el gobierno de datos.</figcaption>
+      </figure>
+
+      <!-- ERRORES-ORIGEN F1 (Corregir, no bloquea): el caso de Red Salud Wari, que los temas nombran
+           desde su primera mención («Vuelva al caso de Red Salud Wari»), no se presenta en ninguna
+           parte; su presentación iría previsiblemente en esta introducción y la redacta el autor.
+           Aquí no se agrega nada: los párrafos van literales. -->
+      <p data-reveal>La continuidad con las unidades anteriores es deliberada: la calidad y el gobierno se aplican sobre estructuras y flujos ya diseñados. Por ejemplo, un catálogo debe reconocer las particiones y réplicas relevantes; el linaje debe atravesar los procesos de ingesta y transformación; y una regla de acceso debe considerar dónde se encuentran los datos y qué copias existen.</p>
+      <p data-reveal>En el primer tema distinguimos tres funciones que suelen confundirse. El gobierno decide: define quién tiene autoridad sobre qué datos, con qué reglas y bajo qué excepciones. La gestión ejecuta: planifica, opera y mantiene el ciclo de vida del dato. La administración cotidiana, ejercida por quienes conocen el dominio, vela por el cumplimiento de esas reglas en el día a día. La causa más frecuente de fracaso no es la falta de tecnología, sino un comité sin autoridad real, políticas sin responsable con nombre y herramientas adquiridas antes de haber definido qué decisiones deben tomarse. Retenemos también que la clasificación de los datos por sensibilidad no es un ejercicio documental: es lo que determina qué controles técnicos se aplican a cada conjunto.</p>
+
+      <!-- ERRORES-ORIGEN P1 (Pregunta, no bloquea): «En el segundo tema trabajamos la calidad y la
+           trazabilidad» y «En el tercer tema abordamos seguridad, privacidad y cumplimiento» frente a
+           los títulos de los temas 2 y 3 («Herramientas modernas de persistencia (…)» y «Streaming de
+           datos (…)»). Va literal. Nota sin fila de ERRORES-ORIGEN: «Sin esos cuatro elementos» tras
+           nombrar tres (umbral, responsable y acción ante el incumplimiento); también literal. -->
+      <p data-reveal>En el segundo tema trabajamos la calidad y la trazabilidad. La calidad no es una cualidad general del dato, sino un conjunto de dimensiones medibles —exactitud, completitud, consistencia, unicidad, validez y oportunidad— que se traducen en reglas con umbral, responsable y acción ante el incumplimiento. Sin esos cuatro elementos, medir calidad produce tableros que nadie atiende. Los metadatos y el catálogo resuelven el problema del significado y de la propiedad; el linaje resuelve el del origen, y es lo que permite explicar una cifra, analizar el impacto de un cambio y, sobre todo, localizar dónde vive la información de un titular cuando este ejerce su derecho de supresión.</p>
+      <p data-reveal>Aquí aparece una consecuencia directa de la unidad 2: las decisiones de distribución, replicación y procesamiento condicionan dónde medir la calidad, cómo capturar metadatos y cómo mantener la trazabilidad cuando existen varias copias o flujos de datos.</p>
+      <p data-reveal>En el tercer tema abordamos seguridad, privacidad y cumplimiento. Combinamos controles de acceso en aplicación y persistencia, diferenciamos seudonimización de anonimización y conservamos auditoría verificable. Determinamos las obligaciones aplicables al tratamiento: inscripción de bancos, base habilitante, consentimiento cuando corresponda, designación del Oficial de Datos Personales según supuesto y cronograma, gestión de incidentes y condiciones de transferencia internacional. La evaluación de impacto es una herramienta preventiva facultativa conforme al artículo 40.1. Los incidentes comprendidos en el artículo 34.1 deben notificarse como máximo dentro de las 48 horas desde que se toma conocimiento o constancia de ellos.</p>
+
+      <section class="ua-seccion" id="que-va-a-lograr" data-reveal>
+        <h2 class="ua-seccion__titulo">¿Qué va a lograr <span class="ua-suave">en esta</span> <span class="ua-remate">unidad</span>?</h2>
+        <!-- DISEÑO: Bloque destacado - sin fondo (catálogo): los cuatro campos del DI, rótulo y párrafo
+             literales, misma pieza para todos; como dpa-u02-adr, gov-u01-irp, gov-u03-aca y pae-u03-maa.
+             Iconos decorativos. En el Word los cuatro rótulos van sin negrilla: son el título de la
+             pieza. Cursiva: la del Word («software» en «¿Qué va a aprender?»); «Software» de «Público
+             objetivo» viene sin cursiva y va así (de corrido, a confirmar). -->
+        <div class="ova-campos">
+          <div class="ova-campo">
+            <img class="ua-ic ova-campo__icono" src="assets/img/iconos/objetivo.svg" alt="" />
+            <h4 class="ova-campo__titulo">Resultado de aprendizaje</h4>
+            <p>Aplica principios de gobierno de datos relacionados con calidad, metadatos, linaje, seguridad, privacidad y cumplimiento normativo, utilizando mecanismos de persistencia y procesamiento de datos para establecer controles pertinentes en un sistema empresarial.</p>
+          </div>
+          <div class="ova-campo">
+            <img class="ua-ic ova-campo__icono" src="assets/img/iconos/personas.svg" alt="" />
+            <h4 class="ova-campo__titulo">Público objetivo</h4>
+            <p>Profesionales participantes de la Maestría en Ingeniería de Sistemas con mención en Ingeniería de Software de la Escuela de Posgrado, en el contexto peruano.</p>
+          </div>
+          <div class="ova-campo">
+            <img class="ua-ic ova-campo__icono" src="assets/img/iconos/libro.svg" alt="" />
+            <h4 class="ova-campo__titulo">¿Qué va a aprender?</h4>
+            <p>Diseñar soluciones de <em>software</em> complejas, escalables y seguras aplicando patrones de arquitectura, ingeniería de requisitos y principios de calidad, para desarrollar sistemas que respondan a las necesidades del ecosistema tecnológico regional e industrial.</p>
+          </div>
+          <div class="ova-campo">
+            <img class="ua-ic ova-campo__icono" src="assets/img/iconos/documento-lapiz.svg" alt="" />
+            <h4 class="ova-campo__titulo">Evidencia de la unidad</h4>
+            <p>Esquema de gobierno de datos para un escenario empresarial, con clasificación de los datos, reglas de calidad, responsables y roles, metadatos y trazabilidad, mecanismos de protección, obligaciones normativas aplicables y controles técnicos implementables con su evidencia de verificación.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- «Desarrollo de contenidos»: separador estructural del Word antes de los temas; no se maqueta. -->
+
+<!-- ova:extras -->
+<style>
+  /* Estilo propio de esta pantalla (andina/dpa-u03-gcp · introduccion). No toca el motor ni la piel. */
+  /* Lupa de la ilustración colgada de la esquina en el celular, como en gov-u01-irp, gov-u02-ddd, pae-u01-fpta, dpa-u01-mep y dpa-u02-adr:
+     dentro del dibujo, a 390 px, tapa parte de la ilustración. Candidata a la piel de Andina por REQ. */
+  @media (max-width: 720px) { .ova-ilustracion .ova-ampliar { top: -12px; right: -6px; } }
+</style>

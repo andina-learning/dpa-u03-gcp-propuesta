@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img"
+     aria-label="Una matriz. En las filas, cuatro decisiones: quién aprueba compartir datos con un tercero, quién define una métrica corporativa, quién aprueba conservar datos más allá del plazo y quién decide si un incidente se notifica. En las columnas, cuatro preguntas: quién la toma, a quién debe consultarse antes, quién la ejecuta y a quién se informa después. Cada casilla tiene una persona; la de la columna «quién la toma» va en azul lleno. Una franja amarilla recorre la primera decisión de lado a lado.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · dpa-u03-gcp · tema 1 (cuerpo, después de «La herramienta práctica…»)
+       Concepto (DI, 1.2): «Para cada decisión se identifica quién la toma, a quién debe consultarse antes, quién la
+       ejecuta y a quién se informa después.»
+       Una matriz: una decisión por fila (cuatro de las que el DI enumera en 1.1, «Para tener en cuenta») y las cuatro
+       preguntas del párrafo en las columnas; una persona sin nombre ni cargo en cada casilla.
+       Único amarillo: la franja que recorre una decisión de lado a lado (la matriz se lee por decisión, no por área).
+       Rótulos: las palabras literales del DI. Queda fuera la matriz por área y el «manual de cincuenta páginas».
+       Guion en insumos/ILUSTRACIONES-tema1.md. -->
+  <defs>
+    <linearGradient id="ilu-matriz-por-decision-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-matriz-por-decision-corte"><rect width="1200" height="440" rx="18"/></clipPath>
+    <filter id="ilu-matriz-por-decision-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-matriz-por-decision-corte)">
+    <rect width="1200" height="440" fill="url(#ilu-matriz-por-decision-fondo)"/>
+    <circle cx="300" cy="120" r="230" fill="#FFFFFF" opacity=".45"/>
+
+    <!-- ══ La matriz: una hoja con cuatro filas (decisiones) y cuatro columnas (preguntas) ══ -->
+    <rect x="60" y="36" width="1080" height="368" rx="16" fill="#FFFFFF" filter="url(#ilu-matriz-por-decision-sombra)"/>
+    <!-- el encabezado de las columnas -->
+    <path d="M400 36H1124Q1140 36 1140 52V120H400Z" fill="#E8EDF5"/>
+    <rect x="400" y="116" width="740" height="4" fill="#00417B"/>
+
+    <!-- ══ ÚNICO AMARILLO: una decisión, leída de lado a lado ══ -->
+    <rect x="70" y="126" width="1060" height="58" rx="12" fill="#F0B443"/>
+
+    <!-- la cuadrícula -->
+    <g stroke="#132B41" stroke-width="2" opacity=".12">
+      <line x1="84" y1="190" x2="1116" y2="190"/>
+      <line x1="84" y1="260" x2="1116" y2="260"/>
+      <line x1="84" y1="330" x2="1116" y2="330"/>
+      <line x1="585" y1="52" x2="585" y2="388"/>
+      <line x1="770" y1="52" x2="770" y2="388"/>
+      <line x1="955" y1="52" x2="955" y2="388"/>
+    </g>
+
+    <!-- ══ Una persona en cada casilla; la que toma la decisión, en azul lleno ══ -->
+    <g><!-- decisión 1 -->
+      <circle cx="492.5" cy="144" r="10" fill="#00417B" />
+      <path d="M473.5 178V170Q473.5 158 492.5 158Q511.5 158 511.5 170V178Z" fill="#00417B"  stroke-linejoin="round"/>
+      <circle cx="677.5" cy="144" r="10" fill="#FFFFFF" stroke="#00417B" stroke-width="4"/>
+      <path d="M658.5 178V170Q658.5 158 677.5 158Q696.5 158 696.5 170V178Z" fill="#FFFFFF" stroke="#00417B" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="862.5" cy="144" r="10" fill="#FFFFFF" stroke="#00417B" stroke-width="4"/>
+      <path d="M843.5 178V170Q843.5 158 862.5 158Q881.5 158 881.5 170V178Z" fill="#FFFFFF" stroke="#00417B" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="1047.5" cy="144" r="10" fill="#FFFFFF" stroke="#00417B" stroke-width="4"/>
+      <path d="M1028.5 178V170Q1028.5 158 1047.5 158Q1066.5 158 1066.5 170V178Z" fill="#FFFFFF" stroke="#00417B" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+    <g><!-- decisión 2 -->
+      <circle cx="492.5" cy="214" r="10" fill="#00417B" />
+      <path d="M473.5 248V240Q473.5 228 492.5 228Q511.5 228 511.5 240V248Z" fill="#00417B"  stroke-linejoin="round"/>
+      <circle cx="677.5" cy="214" r="10" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4"/>
+      <path d="M658.5 248V240Q658.5 228 677.5 228Q696.5 228 696.5 240V248Z" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="862.5" cy="214" r="10" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4"/>
+      <path d="M843.5 248V240Q843.5 228 862.5 228Q881.5 228 881.5 240V248Z" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="1047.5" cy="214" r="10" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4"/>
+      <path d="M1028.5 248V240Q1028.5 228 1047.5 228Q1066.5 228 1066.5 240V248Z" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+    <g><!-- decisión 3 -->
+      <circle cx="492.5" cy="284" r="10" fill="#00417B" />
+      <path d="M473.5 318V310Q473.5 298 492.5 298Q511.5 298 511.5 310V318Z" fill="#00417B"  stroke-linejoin="round"/>
+      <circle cx="677.5" cy="284" r="10" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4"/>
+      <path d="M658.5 318V310Q658.5 298 677.5 298Q696.5 298 696.5 310V318Z" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="862.5" cy="284" r="10" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4"/>
+      <path d="M843.5 318V310Q843.5 298 862.5 298Q881.5 298 881.5 310V318Z" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="1047.5" cy="284" r="10" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4"/>
+      <path d="M1028.5 318V310Q1028.5 298 1047.5 298Q1066.5 298 1066.5 310V318Z" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+    <g><!-- decisión 4 -->
+      <circle cx="492.5" cy="354" r="10" fill="#00417B" />
+      <path d="M473.5 388V380Q473.5 368 492.5 368Q511.5 368 511.5 380V388Z" fill="#00417B"  stroke-linejoin="round"/>
+      <circle cx="677.5" cy="354" r="10" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4"/>
+      <path d="M658.5 388V380Q658.5 368 677.5 368Q696.5 368 696.5 380V388Z" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="862.5" cy="354" r="10" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4"/>
+      <path d="M843.5 388V380Q843.5 368 862.5 368Q881.5 368 881.5 380V388Z" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="1047.5" cy="354" r="10" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4"/>
+      <path d="M1028.5 388V380Q1028.5 368 1047.5 368Q1066.5 368 1066.5 380V388Z" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Los rótulos: las palabras del DI -->
+  <g font-family="Manrope, system-ui, sans-serif" font-size="17" font-weight="600" fill="#132B41" text-anchor="middle">
+    <text x="492.5" y="84">quién la toma</text>
+    <text x="677.5" y="73">a quién debe</text>
+    <text x="677.5" y="95">consultarse antes</text>
+    <text x="862.5" y="84">quién la ejecuta</text>
+    <text x="1047.5" y="73">a quién se informa</text>
+    <text x="1047.5" y="95">después</text>
+  </g>
+  <g font-family="Manrope, system-ui, sans-serif" font-size="17" font-weight="600" fill="#132B41">
+    <text x="92" y="150">quién aprueba compartir</text>
+    <text x="92" y="172">datos con un tercero</text>
+    <text x="92" y="220">quién define una</text>
+    <text x="92" y="242">métrica corporativa</text>
+    <text x="92" y="290">quién aprueba conservar</text>
+    <text x="92" y="312">datos más allá del plazo</text>
+    <text x="92" y="360">quién decide si un</text>
+    <text x="92" y="382">incidente se notifica</text>
+  </g>
+</svg>

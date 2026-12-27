@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img"
+     aria-label="Una cadena horizontal de cinco eslabones enlazados, rotulados de izquierda a derecha: obligación, decisión de gobierno, control técnico, evidencia y verificación periódica. Dentro de cada eslabón hay un dibujo: un documento, una persona, un candado, un registro con marcas de comprobado y dos flechas en círculo. El eslabón de la evidencia es el único amarillo.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · dpa-u03-gcp · introducción (después del primer párrafo)
+       Concepto (DI, Introducción, párrafo 1): «Esa cadena —obligación, decisión de gobierno, control técnico, evidencia y
+       verificación periódica— es la estructura que recorre los tres temas y la que conviene retener por encima de
+       cualquier terminología.»
+       Cinco eslabones enlazados, en el orden del DI. Único amarillo: el eslabón de la evidencia («el gobierno de datos
+       se demuestra con evidencia, no se declara con políticas»). Rótulos: las palabras literales del DI.
+       Queda fuera lo que pasa cuando falta un eslabón («Una obligación sin control técnico es una declaración…»): es
+       otra idea. Sin Red Salud Wari ni artículos de ley.
+       Guion en insumos/ILUSTRACIONES-introduccion.md. -->
+  <defs>
+    <linearGradient id="ilu-cadena-evidencia-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-cadena-evidencia-corte"><rect width="1200" height="380" rx="18"/></clipPath>
+    <filter id="ilu-cadena-evidencia-sombra" x="-10%" y="-40%" width="120%" height="200%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+    <clipPath id="ilu-cadena-evidencia-cruce-0"><rect x="254" y="181" width="74" height="65"/></clipPath>
+    <clipPath id="ilu-cadena-evidencia-cruce-0b"><rect x="253" y="180" width="76" height="67"/></clipPath>
+    <clipPath id="ilu-cadena-evidencia-cruce-1"><rect x="460" y="181" width="74" height="65"/></clipPath>
+    <clipPath id="ilu-cadena-evidencia-cruce-1b"><rect x="459" y="180" width="76" height="67"/></clipPath>
+    <clipPath id="ilu-cadena-evidencia-cruce-2"><rect x="666" y="181" width="74" height="65"/></clipPath>
+    <clipPath id="ilu-cadena-evidencia-cruce-2b"><rect x="665" y="180" width="76" height="67"/></clipPath>
+    <clipPath id="ilu-cadena-evidencia-cruce-3"><rect x="872" y="181" width="74" height="65"/></clipPath>
+    <clipPath id="ilu-cadena-evidencia-cruce-3b"><rect x="871" y="180" width="76" height="67"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#ilu-cadena-evidencia-corte)">
+    <rect width="1200" height="380" fill="url(#ilu-cadena-evidencia-fondo)"/>
+    <circle cx="300" cy="120" r="230" fill="#FFFFFF" opacity=".45"/>
+
+    <!-- ══ La cadena: cinco eslabones enlazados. ÚNICO AMARILLO: el cuarto, la evidencia ══ -->
+    <g filter="url(#ilu-cadena-evidencia-sombra)">
+      <g><rect x="69" y="109" width="238" height="112" rx="56" fill="none" stroke="#FFFFFF" stroke-width="26"/><rect x="69" y="109" width="238" height="112" rx="56" fill="none" stroke="#00417B" stroke-width="18"/></g>
+      <g><rect x="275" y="109" width="238" height="112" rx="56" fill="none" stroke="#FFFFFF" stroke-width="26"/><rect x="275" y="109" width="238" height="112" rx="56" fill="none" stroke="#00417B" stroke-width="18"/></g>
+      <g><rect x="481" y="109" width="238" height="112" rx="56" fill="none" stroke="#FFFFFF" stroke-width="26"/><rect x="481" y="109" width="238" height="112" rx="56" fill="none" stroke="#00417B" stroke-width="18"/></g>
+      <g><rect x="687" y="109" width="238" height="112" rx="56" fill="none" stroke="#FFFFFF" stroke-width="26"/><rect x="687" y="109" width="238" height="112" rx="56" fill="none" stroke="#F0B443" stroke-width="18"/></g>
+      <g><rect x="893" y="109" width="238" height="112" rx="56" fill="none" stroke="#FFFFFF" stroke-width="26"/><rect x="893" y="109" width="238" height="112" rx="56" fill="none" stroke="#00417B" stroke-width="18"/></g>
+      <!-- el cruce de abajo: cada eslabón pasa por encima del siguiente -->
+      <rect x="69" y="109" width="238" height="112" rx="56" fill="none" stroke="#FFFFFF" stroke-width="26" clip-path="url(#ilu-cadena-evidencia-cruce-0)"/><rect x="69" y="109" width="238" height="112" rx="56" fill="none" stroke="#00417B" stroke-width="18" clip-path="url(#ilu-cadena-evidencia-cruce-0b)"/>
+      <rect x="275" y="109" width="238" height="112" rx="56" fill="none" stroke="#FFFFFF" stroke-width="26" clip-path="url(#ilu-cadena-evidencia-cruce-1)"/><rect x="275" y="109" width="238" height="112" rx="56" fill="none" stroke="#00417B" stroke-width="18" clip-path="url(#ilu-cadena-evidencia-cruce-1b)"/>
+      <rect x="481" y="109" width="238" height="112" rx="56" fill="none" stroke="#FFFFFF" stroke-width="26" clip-path="url(#ilu-cadena-evidencia-cruce-2)"/><rect x="481" y="109" width="238" height="112" rx="56" fill="none" stroke="#00417B" stroke-width="18" clip-path="url(#ilu-cadena-evidencia-cruce-2b)"/>
+      <rect x="687" y="109" width="238" height="112" rx="56" fill="none" stroke="#FFFFFF" stroke-width="26" clip-path="url(#ilu-cadena-evidencia-cruce-3)"/><rect x="687" y="109" width="238" height="112" rx="56" fill="none" stroke="#F0B443" stroke-width="18" clip-path="url(#ilu-cadena-evidencia-cruce-3b)"/>
+    </g>
+
+    <!-- 1 · obligación: el documento que la enuncia -->
+    <g>
+      <rect x="167" y="136" width="42" height="58" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="4"/>
+      <path d="M177 152H199M177 165H199M177 178H191" stroke="#3A93D0" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <!-- 2 · decisión de gobierno: quien tiene la autoridad -->
+    <g>
+      <circle cx="394" cy="150" r="13" fill="#FFFFFF" stroke="#00417B" stroke-width="5"/>
+      <path d="M371 195V187Q371 169 394 169Q417 169 417 187V195Z" fill="#00417B"/>
+    </g>
+    <!-- 3 · control técnico: el candado -->
+    <g>
+      <path d="M587 161V151A13 13 0 0 1 613 151V161" fill="none" stroke="#00417B" stroke-width="6" stroke-linecap="round"/>
+      <rect x="577" y="159" width="46" height="36" rx="7" fill="#00417B"/>
+      <circle cx="600" cy="174" r="4.5" fill="#FFFFFF"/>
+      <rect x="598" y="175" width="4" height="10" rx="2" fill="#FFFFFF"/>
+    </g>
+    <!-- 4 · evidencia: el registro que queda, línea por línea -->
+    <path d="M779 146l5 5l9 -10M802 146H833M779 165l5 5l9 -10M802 165H833M779 184l5 5l9 -10M802 184H833" fill="none" stroke="#132B41" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- 5 · verificación periódica: la vuelta que se repite -->
+    <g>
+      <path d="M990.2 154.9A24 24 0 0 1 1031.7 151.2" fill="none" stroke="#00417B" stroke-width="5.5" stroke-linecap="round"/><path d="M1038.0 160.2L1039.0 146.1L1024.3 156.4Z" fill="#00417B" stroke="#00417B" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M1033.8 175.1A24 24 0 0 1 992.3 178.8" fill="none" stroke="#00417B" stroke-width="5.5" stroke-linecap="round"/><path d="M986.0 169.8L985.0 183.9L999.7 173.6Z" fill="#00417B" stroke="#00417B" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Los rótulos: las palabras del DI -->
+  <g font-family="Manrope, system-ui, sans-serif" font-size="17" font-weight="600" fill="#132B41" text-anchor="middle">
+    <text x="188" y="284">obligación</text>
+    <text x="394" y="284">decisión</text>
+    <text x="394" y="306">de gobierno</text>
+    <text x="600" y="284">control</text>
+    <text x="600" y="306">técnico</text>
+    <text x="806" y="284">evidencia</text>
+    <text x="1012" y="284">verificación</text>
+    <text x="1012" y="306">periódica</text>
+  </g>
+</svg>

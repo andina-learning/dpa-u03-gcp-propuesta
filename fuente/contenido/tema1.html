@@ -1,0 +1,453 @@
+      <div class="ua-encabezado"><img src="assets/img/curso/encabezado-tema.jpg" alt="" /></div>
+      <!-- Cabecera sin lead: el propósito del tema va como párrafo (C1). -->
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">Gobierno de datos</h1>
+      </header>
+
+      <p data-reveal>El propósito de este primer tema es que usted pueda <strong>distinguir qué se decide, quién lo decide y cómo se hace exigible</strong> en materia de datos, y que pueda construir el andamiaje mínimo que sostiene cualquier control posterior. Es el tema más organizativo de toda la asignatura y, por esa razón, el que los equipos técnicos suelen subestimar. Conviene decirlo desde el inicio:</p>
+
+      <!-- Banner · fondo claro (catálogo): la frase literal, con su negrilla. -->
+      <div class="ova-banner ova-banner--claro" data-reveal>
+        <p class="ova-banner__frase">La mayoría de los programas de gobierno de datos que fracasan no lo hacen por deficiencias técnicas, sino porque <strong>nadie tenía autoridad para decidir y nadie respondía por el resultado</strong>.</p>
+      </div>
+
+      <!-- ERRORES-ORIGEN F1 (no bloquea): «Vuelva al caso de Red Salud Wari», caso que el Word no presenta antes. Va literal. -->
+      <p data-reveal>Vuelva al caso de Red Salud Wari. El tablero de la gerencia médica y el reporte enviado a la aseguradora informan cifras distintas de atenciones del mismo mes. Antes de leer, formule su hipótesis sobre quién debería resolver esa discrepancia: ¿el equipo que construyó el tablero, el área médica que lo usa, la gerencia que lo recibe o el área de datos que administra los sistemas? La respuesta correcta es que <strong>ninguno puede resolverlo solo</strong>, y que la ausencia de una regla previa sobre quién define la métrica de atención es exactamente el vacío que el gobierno de datos viene a llenar.</p>
+
+      <!-- Foto decorativa (catálogo) · 02_img del diseñador, sin pie (el Word no trae «Pie:»). DISEÑO: la foto ya viene
+           enmarcada por el diseñador (esquinas redondeadas y un sol en la esquina): va tal como llegó, con la variante
+           «tal cual» de gov-u01-dcc y gov-u01-irp (ova:extras, al final). Texto alternativo literal de
+           Accesibilidad_imagenes.docx. -->
+      <figure class="ova-foto-ancha ova-foto-ancha--tal-cual" data-reveal>
+        <img src="assets/img/curso/02_img_datosypersistenciaavanzada.webp"
+             alt="Interior de un hospital con pasillo amplio, habitaciones de atención, camas y estaciones de trabajo con equipos informáticos." />
+      </figure>
+
+      <!-- Etiqueta en negrilla dentro del párrafo: no se separa como título ni va en recuadro (C4). -->
+      <p data-reveal><strong>Articulación con las unidades 1 y 2.</strong> Esta unidad recibe como insumo una solución que ya fue modelada y seleccionada en la unidad 1 y posteriormente sometida a decisiones de arquitectura, particionado, distribución, replicación y rendimiento en la unidad 2. El propósito ahora no es volver a diseñar esas capas desde cero, sino demostrar que pueden ser gobernadas: qué datos existen, quién responde por ellos, qué calidad se exige, de dónde provienen, quién puede acceder, cuánto tiempo se conservan y cómo se evidencia el cumplimiento. Cada control debe poder localizarse en la arquitectura que las unidades anteriores construyeron.</p>
+
+      <!-- 1.1 · el numeral va escrito en el título de la sección y en el menú (C6). -->
+      <section class="ua-seccion" id="tema1-1" data-reveal>
+        <h2 class="ua-seccion__titulo">1.1 Gobierno, gestión y administración de datos</h2>
+      </section>
+
+      <p data-reveal>Gobierno, gestión y administración cumplen funciones distintas y complementarias. El gobierno establece quién puede decidir, qué reglas se aplican y cómo se resuelven excepciones; la gestión convierte esas decisiones en procesos, planes y mecanismos de seguimiento; la administración ejecuta actividades operativas sobre los datos. Esta distinción permite evitar un error frecuente: asignar a una herramienta la responsabilidad que en realidad corresponde a una función organizacional (DAMA International, 2024).</p>
+      <p data-reveal>El <strong>gobierno de datos</strong> es el ejercicio de autoridad y control sobre la gestión de los activos de datos: define quién puede tomar qué decisiones, bajo qué reglas y con qué consecuencias. La formulación proviene del cuerpo de conocimiento de la disciplina, que sitúa al gobierno en el centro de todas las demás funciones de gestión de datos precisamente porque no produce datos ni los procesa: los gobierna (DAMA International, 2024). Note el sustantivo clave: <strong>decisiones</strong>. Un programa de gobierno que no puede enumerar las decisiones que administra ―quién autoriza un nuevo uso de datos personales, quién aprueba una transferencia a un tercero, quién define qué significa «atención» en el tablero, quién autoriza una excepción a la política de retención― no está gobernando nada, aunque tenga comité, política y herramienta.</p>
+
+      <!-- Tabla simple (catálogo) · Tabla 1 con Nota y Fuente; Nota y Fuente sin cursiva (ova:extras, al final; C9) -->
+      <figure class="ova-apa-tabla" data-reveal>
+        <figcaption>
+          <span class="ova-apa-tabla__num"><strong>Tabla 1</strong></span>
+          <span class="ova-apa-tabla__titulo"><em>Gobierno, gestión y administración de datos: decisión típica, responsable y artefacto que produce</em></span>
+        </figcaption>
+        <div class="ova-tabla"><table>
+          <thead>
+            <tr><th><strong>Función</strong></th><th><strong>Pregunta que responde</strong></th><th><strong>Quién la ejerce</strong></th><th><strong>Artefacto característico</strong></th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Gobierno</td><td>¿Quién decide sobre estos datos, con qué regla y con qué excepciones admitidas?</td><td>Comité de gobierno con representación del negocio y patrocinio de la alta dirección.</td><td>Políticas, estándares, matriz de decisiones y clasificación de la información.</td></tr>
+            <tr><td>Gestión</td><td>¿Cómo se diseña, opera y mantiene el dato a lo largo de su ciclo de vida?</td><td>Áreas de arquitectura, ingeniería de datos y operaciones tecnológicas.</td><td>Modelos, canalizaciones de datos, controles implementados y procedimientos operativos.</td></tr>
+            <tr><td>Administración del dominio</td><td>¿Se están cumpliendo las reglas en este conjunto de datos concreto?</td><td>Personas del negocio con conocimiento del dominio y responsabilidad asignada.</td><td>Definiciones de negocio, reglas de calidad y resolución de excepciones documentadas.</td></tr>
+            <tr><td>Cumplimiento y privacidad</td><td>¿El tratamiento se ajusta a la norma y puede demostrarse?</td><td>Oficial de Datos Personales y área legal o de cumplimiento.</td><td>Registro de actividades, evaluaciones de impacto y constancias de consentimiento.</td></tr>
+          </tbody>
+        </table></div>
+        <p class="ova-apa-tabla__nota"><strong>Nota.</strong> Las cuatro funciones son complementarias y suelen convivir en organizaciones medianas con las mismas personas ejerciendo más de un rol; lo que no debe confundirse es la naturaleza de la decisión que cada una toma.</p>
+        <p class="ova-apa-tabla__fuente"><strong>Fuente:</strong> elaboración propia a partir de DAMA International (2024).</p>
+      </figure>
+
+      <p data-reveal>La <strong>gestión de datos</strong> es la función que ejecuta: planifica, diseña, opera y mantiene los datos a lo largo de su ciclo de vida. Incluye la arquitectura, el modelado, el almacenamiento, la seguridad, la integración, los metadatos y la calidad, es decir, prácticamente todo lo que usted trabajó en las dos unidades anteriores. Y la <strong>administración cotidiana</strong> ―lo que la literatura denomina <em>stewardship</em>― es la responsabilidad delegada en personas que conocen el dominio y velan por que las reglas se cumplan en el día a día: quien sabe que un resultado de laboratorio sin fecha de validación no es publicable, o que dos registros de paciente con el mismo documento deben fusionarse siguiendo un procedimiento y no a criterio del operador.</p>
+
+      <!-- Aviso sin rótulo en el Word: subtítulo con viñeta nivel 2 y texto corrido, sin recuadro (C3). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Importante</h3>
+      <p data-reveal>La confusión más costosa en este terreno consiste en <strong>encargar el gobierno de datos al área de tecnología</strong>. Parece razonable ―los datos viven en sistemas― y sin embargo produce un resultado predecible: el área de tecnología no tiene autoridad para decidir qué significa «atención» para el negocio, ni para negar el uso de un dato a una gerencia, ni para aceptar el riesgo de una excepción. El gobierno requiere autoridad sobre decisiones de negocio y, por lo tanto, patrocinio de la alta dirección y participación de las áreas que usan los datos. Lo que sí corresponde al área técnica es implementar los controles que las decisiones de gobierno definen, y aportar la evidencia de que funcionan. Esa división de trabajo es la que hace viable el programa.</p>
+
+      <p data-reveal>Existe una segunda decisión estructural que conviene tomar de manera consciente: el <strong>modelo operativo</strong>.</p>
+
+      <!-- Tarjetas conectadas - clara (catálogo): «Tarjeta N» no se muestra. En la tercera, solo su párrafo (C2).
+           EDITORIAL · iconos decorativos (el Word no los pide). -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>Tres modelos operativos de gobierno</h3>
+      <div class="ova-tarjetas ova-tarjetas--conectadas ova-tarjetas--claras" data-reveal>
+        <div class="ova-tarjeta">
+          <div class="ova-tarjeta__cuerpo">
+            <div class="ova-tarjeta__avatar ova-tarjeta__avatar--icono"><iconify-icon icon="mdi:source-commit"></iconify-icon></div>
+            <h4><strong>Centralizado</strong></h4>
+            <p>En un modelo centralizado, un equipo único define las reglas y las aplica a toda la organización; garantiza consistencia y suele volverse un cuello de botella cuando el volumen de dominios crece.</p>
+          </div>
+        </div>
+        <div class="ova-tarjeta">
+          <div class="ova-tarjeta__cuerpo">
+            <div class="ova-tarjeta__avatar ova-tarjeta__avatar--icono"><iconify-icon icon="mdi:source-branch"></iconify-icon></div>
+            <h4><strong>Descentralizado</strong></h4>
+            <p>En un modelo descentralizado, cada área gobierna sus propios datos; gana velocidad y pierde interoperabilidad, con definiciones divergentes de las mismas entidades.</p>
+          </div>
+        </div>
+        <div class="ova-tarjeta">
+          <div class="ova-tarjeta__cuerpo">
+            <div class="ova-tarjeta__avatar ova-tarjeta__avatar--icono"><iconify-icon icon="mdi:hub-outline"></iconify-icon></div>
+            <h4><strong>Federado</strong></h4>
+            <p>El modelo <strong>federado</strong> ―el más frecuente en organizaciones de tamaño medio― combina ambos: un núcleo define los principios, el marco de clasificación, las políticas transversales y los estándares mínimos, y cada dominio ejerce la administración de sus datos dentro de ese marco.</p>
+          </div>
+        </div>
+      </div>
+
+      <p data-reveal>Esta idea conecta directamente con lo trabajado en la unidad 2 sobre la propiedad del dato por dominio: gobernar de manera federada es la contraparte organizativa de una arquitectura de datos distribuida.</p>
+      <p data-reveal>Para Red Salud Wari, el modelo federado resuelve un problema concreto. La definición de «atención» no puede fijarla el área de tecnología ni cada clínica por separado; debe fijarla el dominio clínico, dentro de un marco que establezca que toda métrica publicada tiene una definición escrita, un responsable y una versión. Con esa sola regla, la discrepancia entre el tablero y el reporte de la aseguradora deja de ser un misterio: o bien ambos usan la definición publicada y coinciden, o bien uno de los dos aplica una regla distinta que debe declararse y justificarse ante quien recibe el reporte.</p>
+
+      <!-- Bloque destacado - fondo de color (catálogo) · «Para tener en cuenta» (amarillo). El Word no trae Nota de icono:
+           el del catálogo para ese título. EDITORIAL · el icono. -->
+      <div class="ova-destacados ova-destacados--color" data-reveal>
+        <div class="ova-destacado ova-destacado--alerta">
+          <span class="ova-destacado__icono" aria-hidden="true"><img class="ua-ic " src="assets/img/iconos/bombillo.svg" alt="" /></span>
+          <div>
+            <h4 class="ova-destacado__titulo"><strong>Para tener en cuenta</strong></h4>
+            <p>Al iniciar un programa de gobierno, <strong>empiece por las decisiones y no por la herramienta</strong>. Enumere entre diez y quince decisiones reales que la organización toma hoy de manera informal o inconsistente ―quién aprueba compartir datos con un tercero, quién autoriza un acceso a la historia clínica fuera del horario de atención, quién define una métrica corporativa, quién aprueba conservar datos más allá del plazo, quién decide si un incidente se notifica― y asigne para cada una un decisor, un consultado y un informado. Ese inventario cabe en dos páginas, no cuesta licencias y suele revelar que buena parte de las decisiones no tiene hoy responsable. Un catálogo de datos adquirido antes de ese ejercicio termina siendo un inventario técnico sin uso.</p>
+          </div>
+        </div>
+      </div>
+
+      <p data-reveal>Conviene también anticipar el argumento con el que el gobierno de datos suele venderse mal dentro de las organizaciones: como una función de control que restringe el uso de la información. Esa presentación garantiza resistencia. El gobierno bien entendido <strong>habilita</strong>: permite que un equipo use datos de otro dominio sabiendo qué significan y en qué condiciones puede hacerlo; permite que un proyecto de analítica avance porque existe una base habilitante documentada y no porque nadie preguntó; permite responder en horas a un requerimiento de la autoridad en lugar de en semanas. En un sector regulado como el de salud, esa capacidad de respuesta tiene además consecuencia económica directa.</p>
+      <p data-reveal>Para dimensionar esa consecuencia en el contexto peruano actual, conviene observar el comportamiento reciente de la autoridad de control.</p>
+
+      <!-- Bloque destacado - fondo claro (catálogo) · «Dato con evidencia». Icono de la Nota del Word (gráfico de barras).
+           EDITORIAL · el icono mdi concreto. ERRORES-ORIGEN F3 (no bloquea): el párrafo anterior anuncia el comportamiento
+           reciente de la autoridad y el bloque no trae ninguna cifra («Estas cifras…») ni «Fuente:». Va literal. -->
+      <div class="ova-destacados" data-reveal>
+        <div class="ova-destacado">
+          <span class="ova-destacado__icono" aria-hidden="true"><img class="ua-ic " src="assets/img/iconos/documento-lupa.svg" alt="" /></span>
+          <div>
+            <h4 class="ova-destacado__titulo"><strong>Dato con evidencia</strong></h4>
+            <p>La exposición regulatoria debe analizarse con el régimen sancionador vigente y con estadísticas oficiales de la ANPD. Para calcular un importe en soles, utilice el valor oficial de la UIT del ejercicio correspondiente y verifique los límites y la metodología aplicables. Estas cifras contextualizan el riesgo; no constituyen una estimación de sanción para el caso.</p>
+          </div>
+        </div>
+      </div>
+
+      <p data-reveal>Antes de avanzar hacia los roles concretos, fije el criterio que permite reconocer un programa de gobierno que efectivamente gobierna.</p>
+
+      <!-- Aviso sin rótulo en el Word: subtítulo con viñeta nivel 2 y texto corrido (C3). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Criterio de aceptación</h3>
+      <p data-reveal>Un esquema de gobierno de datos se considera aceptablemente constituido cuando:</p>
+
+      <!-- Lista numerada básica (catálogo): la numeración es la automática del Word (1–6). -->
+      <ol class="ova-numerada ova-numerada--basica" data-reveal>
+        <li>Existe un inventario de decisiones sobre datos, cada una con un responsable identificado por su cargo.</li>
+        <li>Cada política vigente declara su alcance, la regla, el procedimiento de excepción, el responsable de aplicarla y la forma de verificar su cumplimiento.</li>
+        <li>Los conjuntos de datos críticos están clasificados por sensibilidad y esa clasificación tiene consecuencia técnica observable.</li>
+        <li>El modelo operativo ―centralizado, federado o descentralizado― está declarado y cada dominio conoce su ámbito de decisión.</li>
+        <li>El comité sesiona con periodicidad definida y sus acuerdos quedan registrados.</li>
+        <li>Existe al menos un indicador que la dirección revisa y que refleja el estado del programa, más allá del número de reuniones realizadas.</li>
+      </ol>
+
+      <!-- 1.2 -->
+      <section class="ua-seccion" id="tema1-2" data-reveal>
+        <h2 class="ua-seccion__titulo">1.2 Roles, políticas, responsabilidades y ciclo de vida del dato</h2>
+      </section>
+
+      <!-- ERRORES-ORIGEN P2 (no bloquea): este párrafo enumera el ciclo de vida como «creación o captura, uso, intercambio,
+           conservación, archivo y eliminación»; los seis puntos de la infografía, la Tabla 2 y la actividad final dicen
+           «creación o captura, almacenamiento, uso, compartición, archivo y destrucción». Las dos listas van literales. -->
+      <p data-reveal>Una política de datos adquiere valor operativo cuando puede asociarse con un responsable, un ámbito de aplicación, una regla, una excepción y una evidencia. Para hacer explícita la responsabilidad puede utilizarse una matriz RACI por dominio o proceso, distinguiendo quién responde por la decisión, quién la ejecuta, quién debe ser consultado y quién debe ser informado. El ciclo de vida debe contemplar creación o captura, uso, intercambio, conservación, archivo y eliminación, relacionando cada etapa con controles pertinentes (DAMA International, 2024).</p>
+
+      <!-- ERRORES-ORIGEN F2 (no bloquea): «Conviene distinguir seis» y las pestañas traen cuatro roles (los otros dos,
+           responsable y encargado, van en el párrafo que sigue a las pestañas). Va literal. -->
+      <p data-reveal>Los roles del gobierno de datos se enuncian con facilidad y se asignan con dificultad, porque exigen nombres propios y tiempo protegido. Conviene distinguir seis.</p>
+
+      <!-- Pestañas - línea (catálogo): «Pestaña N» no se muestra. Sin «Vincular imagen» en ninguna pestaña: la pieza pone un
+           icono al lado del texto (como dpa-u02-adr). Llamado: «Instrucción:» del Word. En la cuarta, solo su párrafo (C2).
+           EDITORIAL · los iconos, decorativos (de corrido, a confirmar). -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>Roles del gobierno de datos</h3>
+      <p class="ova-llamado" data-reveal><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Seleccione cada pestaña para conocer el contenido.</p>
+      <div class="ova-tabs" data-reveal>
+        <div class="ova-tabs__nav">
+          <button class="ova-tabs__btn is-active"><strong>Propietario del dominio</strong></button>
+          <button class="ova-tabs__btn"><strong>Custodio técnico</strong></button>
+          <button class="ova-tabs__btn"><strong>Administrador del dominio</strong></button>
+          <button class="ova-tabs__btn"><strong>Comité de gobierno</strong></button>
+        </div>
+        <div class="ova-tabs__panels">
+          <div class="ova-tabs__panel is-active"><div class="ova-tabs__media">
+            <div><p>El <strong>propietario del dominio</strong> es quien responde por un conjunto de datos ante la organización: decide su definición, autoriza su uso y acepta el riesgo de sus excepciones; en Red Salud Wari, el propietario del dominio clínico es una jefatura médica, no un cargo técnico.</p></div>
+            <div class="ova-tabs__icono" aria-hidden="true"><iconify-icon icon="mdi:account-tie-outline"></iconify-icon></div>
+          </div></div>
+          <div class="ova-tabs__panel"><div class="ova-tabs__media">
+            <div><p>El <strong>custodio técnico</strong> administra el sistema que almacena los datos y ejecuta los controles: copias de seguridad, permisos, cifrado, disponibilidad.</p></div>
+            <div class="ova-tabs__icono" aria-hidden="true"><iconify-icon icon="mdi:server-security"></iconify-icon></div>
+          </div></div>
+          <div class="ova-tabs__panel"><div class="ova-tabs__media">
+            <div><p>El <strong>administrador del dominio</strong> vela por el cumplimiento cotidiano de las reglas y resuelve las excepciones ordinarias.</p></div>
+            <div class="ova-tabs__icono" aria-hidden="true"><iconify-icon icon="mdi:clipboard-check-outline"></iconify-icon></div>
+          </div></div>
+          <div class="ova-tabs__panel"><div class="ova-tabs__media">
+            <div><p>El <strong>comité de gobierno</strong> decide sobre lo transversal y resuelve los conflictos entre dominios.</p></div>
+            <div class="ova-tabs__icono" aria-hidden="true"><iconify-icon icon="mdi:account-group-outline"></iconify-icon></div>
+          </div></div>
+        </div>
+      </div>
+
+      <p data-reveal>El responsable decide las finalidades y medios del tratamiento; el encargado actúa por cuenta o instrucción del responsable. Un proveedor o laboratorio externo será encargado solo si su actuación responde a ese encargo; si define finalidades propias, analice su condición como responsable. El contrato debe precisar instrucciones, seguridad y comunicación de incidentes. El Oficial de Datos Personales supervisa y asesora; confirme el supuesto de designación y el plazo aplicable antes de concluir que su ausencia es una infracción.</p>
+
+      <!-- Aviso sin rótulo en el Word: subtítulo con viñeta nivel 2 y texto corrido (C3). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Importante</h3>
+      <p data-reveal>La asignación de roles debe acompañarse de tiempo, recursos, acceso a información y un canal de comunicación con la dirección. El Oficial de Datos Personales asesora, supervisa y comunica riesgos; la organización debe identificar quién decide sobre la continuidad o suspensión del tratamiento. Registre la dedicación y los accesos necesarios para cada rol.</p>
+
+      <p data-reveal>La herramienta práctica para ordenar todo esto es una <strong>matriz de responsabilidades por decisión</strong>, no por área. La diferencia importa: una matriz por área produce listas genéricas de funciones que nadie consulta; una matriz por decisión responde a la pregunta que surge en el momento del conflicto. Para cada decisión se identifica quién la toma, a quién debe consultarse antes, quién la ejecuta y a quién se informa después. Diez o quince decisiones bien resueltas ordenan más que un manual de cincuenta páginas.</p>
+
+      <!-- Ilustración del agente (.ova-ilustracion, catálogo). Concepto: 1.2, párrafo de la matriz de responsabilidades por decisión: «Para cada decisión se identifica quién la toma, a quién debe consultarse antes, quién la ejecuta y a quién se informa después»;
+           va después del párrafo que ilustra. EDITORIAL · pie y texto alternativo no vienen del DI.
+           Guion en insumos/ILUSTRACIONES.md (aprobada por el arquitecto, 2026-12-14). -->
+      <figure class="ova-ilustracion" data-reveal>
+        <img src="assets/img/curso/ilustracion-matriz-por-decision.svg" alt="Una matriz. En las filas, cuatro decisiones: quién aprueba compartir datos con un tercero, quién define una métrica corporativa, quién aprueba conservar datos más allá del plazo y quién decide si un incidente se notifica. En las columnas, cuatro preguntas: quién la toma, a quién debe consultarse antes, quién la ejecuta y a quién se informa después. Cada casilla tiene una persona; la de la columna «quién la toma» va en azul lleno. Una franja amarilla recorre la primera decisión de lado a lado." />
+        <figcaption>Cada fila es una decisión, y la matriz responde por ella cuatro preguntas: quién la toma, a quién se consulta antes, quién la ejecuta y a quién se informa después.</figcaption>
+      </figure>
+
+      <p data-reveal>Las <strong>políticas</strong> requieren una anatomía que las haga operables. Una política de datos útil declara seis elementos:</p>
+
+      <!-- Lista numerada con icono (catálogo): el número lo pone el componente. Iconos de la Nota del Word (alcance, regla,
+           excepción, persona, verificación, advertencia). EDITORIAL · el icono mdi concreto. -->
+      <ol class="ova-numerada ova-numerada--icono" data-reveal>
+        <li class="ova-numerada__item">
+          <div class="ova-numerada__marca" aria-hidden="true"><span class="ova-numerada__num">01</span><iconify-icon class="ova-numerada__icono" icon="mdi:target"></iconify-icon></div>
+          <p>Su alcance ―a qué datos, sistemas y personas aplica―.</p>
+        </li>
+        <li class="ova-numerada__item">
+          <div class="ova-numerada__marca" aria-hidden="true"><span class="ova-numerada__num">02</span><iconify-icon class="ova-numerada__icono" icon="mdi:ruler"></iconify-icon></div>
+          <p>La regla, enunciada de modo que pueda determinarse si se cumple o no.</p>
+        </li>
+        <li class="ova-numerada__item">
+          <div class="ova-numerada__marca" aria-hidden="true"><span class="ova-numerada__num">03</span><iconify-icon class="ova-numerada__icono" icon="mdi:asterisk"></iconify-icon></div>
+          <p>El procedimiento de excepción, con quién la autoriza y por cuánto tiempo.</p>
+        </li>
+        <li class="ova-numerada__item">
+          <div class="ova-numerada__marca" aria-hidden="true"><span class="ova-numerada__num">04</span><iconify-icon class="ova-numerada__icono" icon="mdi:account-outline"></iconify-icon></div>
+          <p>El responsable de su aplicación.</p>
+        </li>
+        <li class="ova-numerada__item">
+          <div class="ova-numerada__marca" aria-hidden="true"><span class="ova-numerada__num">05</span><iconify-icon class="ova-numerada__icono" icon="mdi:check-decagram-outline"></iconify-icon></div>
+          <p>El método de verificación, es decir, qué evidencia demuestra el cumplimiento y con qué periodicidad se revisa.</p>
+        </li>
+        <li class="ova-numerada__item">
+          <div class="ova-numerada__marca" aria-hidden="true"><span class="ova-numerada__num">06</span><iconify-icon class="ova-numerada__icono" icon="mdi:alert-outline"></iconify-icon></div>
+          <p>La consecuencia del incumplimiento.</p>
+        </li>
+      </ol>
+
+      <p data-reveal>Conviene distinguirlas de los <strong>estándares</strong> ―que fijan el cómo técnico, por ejemplo, qué algoritmo de cifrado se emplea― y de los <strong>procedimientos</strong>, que describen la secuencia de pasos. Una organización que mezcla los tres niveles en un solo documento termina modificando la política cada vez que cambia una versión de <em>software</em>.</p>
+
+      <!-- Aviso sin rótulo en el Word: subtítulo con viñeta nivel 2 y texto corrido (C3). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Error frecuente</h3>
+      <p data-reveal>El error más extendido en esta materia es la <strong>política sin verificación</strong>: un documento aprobado que declara, por ejemplo, que «el acceso a la historia clínica se otorga según el principio de mínimo privilegio», sin indicar quién revisa los permisos, con qué frecuencia ni qué evidencia se conserva. Ocurre porque redactar la regla es barato y verificarla cuesta tiempo de personas. La consecuencia aparece en la primera auditoría o en el primer incidente: la organización tiene la política, pero no puede demostrar que se cumple, y en un régimen de responsabilidad proactiva esa imposibilidad equivale a incumplimiento. Se detecta revisando cada política vigente y preguntando qué evidencia probaría su cumplimiento la semana pasada; si no existe respuesta, la política es declarativa. Se previene exigiendo que ninguna política se apruebe sin su método de verificación y sin un responsable con nombre.</p>
+
+      <p data-reveal>El <strong>ciclo de vida del dato</strong> organiza los controles en el tiempo y evita que el gobierno se concentre solo en la etapa de uso, que es la más visible. Seis etapas bastan para estructurarlo.</p>
+
+      <!-- Imagen con puntos interactivos (hotspots) (catálogo) · 01_inf del diseñador. Cada punto va sobre el sector de
+           su etapa, donde lo ubica la referencia del diseñador (insumos/imagenes/01_inf_referencia-puntos-calientes.png,
+           que no entra al curso); «Punto N», «Elemento:» y «Texto emergente:» no se muestran. Llamado: «Instrucción:» del
+           Word. Texto alternativo literal de Accesibilidad_imagenes.docx. -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>Seis etapas del ciclo de vida del dato</h3>
+      <p class="ova-llamado" data-reveal><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Pase el cursor sobre cada punto para conocer su contenido.</p>
+      <div class="ova-hotspots ova-hotspots--figura" data-reveal>
+        <div class="ova-hotspots__img">
+          <img src="assets/img/curso/01_inf_datosypersistenciaavanzada.webp" alt="Infografía interactiva del ciclo de vida del dato en seis etapas dispuestas en círculo: creación o captura, almacenamiento, uso, compartición, archivo y destrucción." />
+          <div class="ova-hotspot" style="left:58.1%; top:18.8%;"><div class="ova-hotspot__pulse"></div><div class="ova-hotspot__dot">1</div><div class="ova-hotspot__tooltip"><strong>Creación o captura</strong> Se decide la base habilitante, la finalidad, el consentimiento cuando corresponde y la calidad mínima de entrada.</div></div>
+          <div class="ova-hotspot" style="left:65.9%; top:48.1%;"><div class="ova-hotspot__pulse"></div><div class="ova-hotspot__dot">2</div><div class="ova-hotspot__tooltip"><strong>Almacenamiento</strong> Se aplican la clasificación, el cifrado, la segregación de entornos y la ubicación geográfica de los datos.</div></div>
+          <div class="ova-hotspot" style="left:58.5%; top:77.1%;"><div class="ova-hotspot__pulse"></div><div class="ova-hotspot__dot">3</div><div class="ova-hotspot__tooltip"><strong>Uso</strong> Operan el control de acceso, la minimización y el registro de auditoría.</div></div>
+          <div class="ova-hotspot" style="left:41.8%; top:77.1%;"><div class="ova-hotspot__pulse"></div><div class="ova-hotspot__dot">4</div><div class="ova-hotspot__tooltip"><strong>Compartición</strong> Se activan los contratos con encargados, las condiciones de transferencia internacional y los acuerdos con terceros.</div></div>
+          <div class="ova-hotspot" style="left:33.4%; top:48.1%;"><div class="ova-hotspot__pulse"></div><div class="ova-hotspot__dot">5</div><div class="ova-hotspot__tooltip"><strong>Archivo</strong> Se decide qué se conserva, por cuánto tiempo, en qué clase de almacenamiento y con qué accesibilidad.</div></div>
+          <div class="ova-hotspot" style="left:41.4%; top:18.8%;"><div class="ova-hotspot__pulse"></div><div class="ova-hotspot__dot">6</div><div class="ova-hotspot__tooltip"><strong>Destrucción</strong> Se ejecuta la supresión, que debe alcanzar copias, respaldos, entornos no productivos e índices derivados, y dejar constancia de haberse realizado.</div></div>
+        </div>
+      </div>
+
+      <p data-reveal>La siguiente tabla resume el riesgo dominante, el control esperado y la evidencia de cada etapa.</p>
+
+      <!-- Tabla simple (catálogo) · Tabla 2 con Nota y Fuente -->
+      <figure class="ova-apa-tabla" data-reveal>
+        <figcaption>
+          <span class="ova-apa-tabla__num"><strong>Tabla 2</strong></span>
+          <span class="ova-apa-tabla__titulo"><em>Ciclo de vida del dato: riesgo dominante y control esperado en cada etapa</em></span>
+        </figcaption>
+        <div class="ova-tabla"><table>
+          <thead>
+            <tr><th><strong>Etapa</strong></th><th><strong>Riesgo dominante</strong></th><th><strong>Control esperado</strong></th><th><strong>Evidencia que debe quedar</strong></th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Creación o captura</td><td>Tratar datos sin base habilitante o con una finalidad no informada al titular.</td><td>Registro de finalidad y base habilitante; consentimiento expreso cuando corresponda; validación de calidad en la entrada.</td><td>Constancia del consentimiento con fecha, versión del texto y canal.</td></tr>
+            <tr><td>Almacenamiento</td><td>Copias no controladas, entornos no productivos con datos reales y ubicación no declarada.</td><td>Clasificación por sensibilidad, cifrado en reposo, segregación de entornos y enmascaramiento en no producción.</td><td>Inventario de bancos de datos y de entornos, con su clasificación y su ubicación.</td></tr>
+            <tr><td>Uso</td><td>Acceso de personas que no lo necesitan para su función.</td><td>Acceso por rol y por fila, mínimo privilegio y registro de auditoría de consultas sensibles.</td><td>Registro de auditoría consultable y revisión periódica de permisos.</td></tr>
+            <tr><td>Compartición</td><td>Transferencia a terceros sin contrato ni garantías, incluidas las transferencias internacionales.</td><td>Contrato con el encargado, cláusulas de seguridad y verificación del nivel de protección del destino.</td><td>Contratos vigentes y registro de las transferencias realizadas.</td></tr>
+            <tr><td>Archivo</td><td>Conservar más de lo necesario o perder el acceso a información exigible.</td><td>Política de retención por conjunto de datos, con clase de almacenamiento y accesibilidad declaradas.</td><td>Política aprobada y evidencia de su ejecución automatizada.</td></tr>
+            <tr><td>Destrucción</td><td>Suprimir solo en el sistema principal y conservar el dato en copias derivadas.</td><td>Procedimiento de supresión que alcance respaldos, entornos no productivos e índices derivados.</td><td>Constancia de supresión con alcance y fecha, vinculada a la solicitud del titular.</td></tr>
+          </tbody>
+        </table></div>
+        <p class="ova-apa-tabla__nota"><strong>Nota.</strong> La etapa de destrucción es la que con mayor frecuencia carece de procedimiento probado, y es también la que la normativa peruana exige poder ejecutar cuando el titular ejerce su derecho de supresión.</p>
+        <p class="ova-apa-tabla__fuente"><strong>Fuente:</strong> elaboración propia a partir de DAMA International (2024) y del Reglamento de la Ley N.º 29733 (Perú, 2024).</p>
+      </figure>
+
+      <p data-reveal>La <strong>clasificación de la información</strong> merece un comentario porque es el punto donde el gobierno deja de ser documental y empieza a tener consecuencia técnica. Clasificar no consiste en poner etiquetas: consiste en declarar, para cada nivel, qué controles son obligatorios. En Red Salud Wari, un esquema de cuatro niveles resulta suficiente.</p>
+
+      <!-- Tarjetas con icono - centrado (catálogo): «Tarjeta N» no se muestra. Iconos de las Notas del Word (globo,
+           edificio, carpeta con candado, escudo). EDITORIAL · el icono mdi concreto. -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>Cuatro niveles de clasificación de la información</h3>
+      <div class="ova-tarjetas ova-tarjetas--centradas" data-reveal>
+        <div class="ova-tarjeta">
+          <div class="ova-tarjeta__avatar"><iconify-icon icon="mdi:earth"></iconify-icon></div>
+          <div class="ova-tarjeta__cuerpo">
+            <h4><strong>Pública</strong></h4>
+            <p>La información <strong>pública</strong> ―directorio de sedes, horarios― no exige control de acceso.</p>
+          </div>
+        </div>
+        <div class="ova-tarjeta">
+          <div class="ova-tarjeta__avatar"><iconify-icon icon="mdi:office-building-outline"></iconify-icon></div>
+          <div class="ova-tarjeta__cuerpo">
+            <h4><strong>Interna</strong></h4>
+            <p>La <strong>interna</strong> ―indicadores agregados de ocupación― exige autenticación.</p>
+          </div>
+        </div>
+        <div class="ova-tarjeta">
+          <div class="ova-tarjeta__avatar"><iconify-icon icon="mdi:folder-lock-outline"></iconify-icon></div>
+          <div class="ova-tarjeta__cuerpo">
+            <h4><strong>Confidencial</strong></h4>
+            <p>La <strong>confidencial</strong> ―datos de contacto de pacientes, condiciones comerciales de convenios― exige acceso por rol, cifrado y registro de auditoría.</p>
+          </div>
+        </div>
+        <div class="ova-tarjeta">
+          <div class="ova-tarjeta__avatar"><iconify-icon icon="mdi:shield-outline"></iconify-icon></div>
+          <div class="ova-tarjeta__cuerpo">
+            <h4><strong>Sensible</strong></h4>
+            <p>La <strong>sensible</strong> ―diagnósticos, resultados de laboratorio, datos biométricos― exige además acceso por fila, prohibición de uso en entornos no productivos sin seudonimización y evaluación de impacto previa a cualquier nuevo tratamiento.</p>
+          </div>
+        </div>
+      </div>
+
+      <p data-reveal>Note que la categoría de dato sensible no es una opinión de la organización: la normativa peruana la define expresamente e incluye los datos de salud y los biométricos.</p>
+
+      <!-- Aviso sin rótulo en el Word: subtítulo con viñeta nivel 2 y texto corrido (C3). En 1.1 el mismo título trae
+           rótulo «Bloque destacado - fondo de color» y allá va con su pieza. -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Para tener en cuenta</h3>
+      <p data-reveal>Al definir la política de retención, distinga entre el <strong>plazo mínimo exigido</strong> por una norma sectorial o contractual y el <strong>plazo máximo admisible</strong> por la normativa de protección de datos, que ordena conservar los datos personales solo mientras sean necesarios para la finalidad que los justificó. Ambos plazos deben coexistir en la misma política y para el mismo conjunto de datos: el primero impide destruir antes de tiempo y el segundo impide conservar indefinidamente. Cuando entran en conflicto aparente ―una norma sectorial exige conservar y el titular solicita supresión― la decisión no corresponde al área técnica: debe escalarse al Oficial de Datos Personales y documentarse la base que sustenta la respuesta.</p>
+
+      <p data-reveal>El siguiente pódcast aborda dos frentes del gobierno que suelen resolverse tarde: los datos que administran terceros y la capacidad de las personas que operan los datos a diario.</p>
+
+      <!-- Pódcast · portada por defecto (catálogo). Título, conductor e instrucción literales. Audio:
+           insumos/multimedia/01_pod_datosypersistenciaavanzada.mp3 → assets/audio/. Transcripción literal en el
+           desplegable, en un solo párrafo como en el Word; «Fin del pódcast» no se muestra (C10).
+           ERRORES-ORIGEN F4 (no bloquea): «0ódcast» en la transcripción. Va literal. -->
+      <section class="ova-episodio" data-reveal>
+        <div class="ova-episodio__cabecera">
+          <div class="ova-episodio__portada"><img class="ua-ic " src="assets/img/iconos/sonido.svg" alt="" /></div>
+          <div><span class="ova-episodio__eyebrow">Pódcast</span><h3 class="ova-episodio__titulo">Terceros y personas: dos frentes del gobierno de datos</h3><p class="ova-episodio__conductor">Con Universidad Andina del Cusco</p></div>
+        </div>
+        <p class="ova-llamado"><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Haga clic en el botón para reproducir el audio.</p>
+        <audio data-ova-plyr preload="metadata"><source src="assets/audio/01_pod_datosypersistenciaavanzada.mp3" type="audio/mpeg"></audio>
+        <details class="ova-episodio__transcripcion"><summary>Leer transcripción del pódcast</summary><div class="ova-episodio__texto">
+          <p>Un punto que las organizaciones peruanas de tamaño medio resuelven tarde es el gobierno sobre los datos que administran terceros. Bienvenido al 0ódcast de Posgrados de la Universidad Andina Virtual. Usted va a conocer dos frentes del gobierno de datos: terceros y personas. Buena parte de la información crítica de una red de clínicas no reside en sistemas propios. La historia clínica electrónica suele ser de un proveedor. El laboratorio externo procesa y devuelve resultados. La plataforma de citas es un servicio contratado. Y los respaldos viven en una nube. En todos esos casos la responsabilidad frente al titular de los datos permanece en la organización que decidió la finalidad. No se transfiere junto con la operación. De ahí que el gobierno deba alcanzar la relación contractual. Qué medidas de seguridad se exigen y qué usos propios quedan prohibidos. En qué plazo debe comunicarse un incidente. Qué ocurre con los datos al terminar el contrato. ¿Y quién verifica que todo ello se cumple? Conviene añadir una observación sobre el factor que más determina el resultado de un programa de gobierno. Rara vez aparece en los planes: la capacidad de las personas que operan los datos a diario. Una cláusula genérica de confidencialidad no satisface ninguno de esos puntos. Su insuficiencia se descubre siempre en el peor momento. Esto fue el pódcast de Posgrados de la Universidad Andina Virtual. Gracias por escucharnos.</p>
+        </div></details>
+      </section>
+
+      <p data-reveal>Un administrador que no distingue un dato sensible de uno confidencial otorgará permisos por conveniencia; un analista que desconoce el principio de finalidad reutilizará un conjunto clínico para una campaña comercial creyendo que hace bien su trabajo; y un desarrollador que no sabe que el entorno de pruebas no debe contener datos reales copiará la base de producción para avanzar más rápido.</p>
+      <p data-reveal>Ninguno de los tres actúa de mala fe. La formación específica y breve ―qué significa cada nivel de clasificación, qué decisiones requieren autorización y a quién se acude ante una duda― rinde en estos casos más que una herramienta adicional, y es además una medida que la autoridad valora al evaluar la diligencia de una organización.</p>
+      <p data-reveal>Un programa de gobierno necesita además <strong>indicadores que la dirección pueda leer</strong>, y conviene elegirlos con cuidado porque los equivocados desvían el esfuerzo. Contar reuniones del comité, políticas aprobadas o tablas catalogadas mide actividad, no resultado. Cuatro indicadores resultan más útiles y son verificables:</p>
+
+      <!-- Lista numerada básica (catálogo): la numeración es la automática del Word (1–4). -->
+      <ol class="ova-numerada ova-numerada--basica" data-reveal>
+        <li>La proporción de conjuntos de datos críticos con propietario y clasificación asignados.</li>
+        <li>La proporción de reglas de calidad dentro de umbral en los conjuntos críticos.</li>
+        <li>El tiempo medio de atención de una solicitud de derechos de un titular.</li>
+        <li>El número de accesos a información sensible sin justificación registrada, detectados en la revisión periódica.</li>
+      </ol>
+
+      <p data-reveal>Los cuatro se pueden medir con lo que la organización ya tiene y los cuatro empeoran cuando el programa se abandona, que es exactamente lo que un indicador debe hacer.</p>
+      <p data-reveal>Vale la pena señalar, finalmente, cómo este tema se apoya en lo que usted decidió en las unidades anteriores. Un modelo de datos que, como se propuso en la unidad 1, separa los identificadores directos del núcleo del esquema hace viable clasificar y proteger de manera diferenciada; una arquitectura que, como se trabajó en la unidad 2, conserva instantáneas y particiona por periodo hace operable la política de retención y la supresión selectiva. Lo contrario también es cierto y vale como advertencia: un gobierno bien diseñado sobre una arquitectura que no puede localizar ni eliminar un dato termina produciendo políticas que la organización no está en condiciones de cumplir. Gobierno y arquitectura se condicionan mutuamente, y esa es la razón por la cual esta asignatura los trata como un mismo recorrido.</p>
+      <p data-reveal>Conviene cerrar el tema con una observación de orden práctico. Todo lo anterior puede implementarse de manera incremental y conviene hacerlo así: un programa que intenta gobernar los ciento veinte conjuntos de datos de una organización a la vez no termina nunca. La ruta que mejor funciona en organizaciones medianas empieza por identificar los cinco a diez conjuntos de datos críticos ―aquellos cuyo error produce consecuencia clínica, económica o regulatoria―, asignarles propietario y clasificación, aplicarles los controles que su nivel exige y recién entonces extender el marco. Esa priorización es también la que permite mostrar resultados a la dirección en un plazo razonable, sin el cual ningún programa de gobierno sobrevive a su segundo año.</p>
+
+      <!-- Bloque destacado - fondo claro (catálogo) · «Póngase a prueba». Icono de la Nota del Word (destornillador).
+           EDITORIAL · el icono mdi concreto. Dentro, el párrafo etiquetado, que termina en «Determine:», y la «Lista
+           numerada básica» (catálogo; numeración automática del Word, 1–4) que lo completa, como en dpa-u02-adr.
+           «Escriba su respuesta…» queda fuera, como texto corrido (C2). De corrido, a confirmar. -->
+      <div class="ova-destacados" data-reveal>
+        <div class="ova-destacado">
+          <span class="ova-destacado__icono" aria-hidden="true"><img class="ua-ic " src="assets/img/iconos/pregunta.svg" alt="" /></span>
+          <div>
+            <h4 class="ova-destacado__titulo"><strong>Póngase a prueba</strong></h4>
+            <p>En Red Salud Wari, la gerencia comercial solicita al área de datos una extracción con el historial de atenciones de los últimos tres años, incluyendo diagnóstico principal, para diseñar una campaña de prevención dirigida por correo electrónico. El área de datos tiene la capacidad técnica de producir esa extracción en una hora. Determine:</p>
+            <ol class="ova-numerada ova-numerada--basica">
+              <li>Quién debe tomar la decisión de autorizar o denegar esa solicitud y a quién debe consultarse antes.</li>
+              <li>Qué información necesita el decisor para resolver.</li>
+              <li>Qué controles técnicos aplicaría si la solicitud fuera autorizada de manera parcial.</li>
+              <li>Qué evidencia debería quedar registrada cualquiera sea la decisión.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <p data-reveal>Escriba su respuesta antes de avanzar y consérvela: el Tema 3 le permitirá contrastarla con las obligaciones normativas aplicables.</p>
+      <p data-reveal>Con las decisiones asignadas y el ciclo de vida ordenado, queda pendiente el problema que abrió esta unidad: por qué dos informes de la misma organización arrojan cifras distintas y cómo se rastrea el origen de un dato. Ese es el objeto del segundo tema.</p>
+      <p data-reveal>El siguiente recurso aborda el ciclo de vida y la gobernanza de comunidades de conocimiento producidas entre pares. Úselo como comparación sobre reglas y participación; no como explicación directa del ciclo de captura, almacenamiento y eliminación de datos empresariales. El recurso está en inglés.</p>
+
+      <!-- Video (catálogo) · Wikimedia Commons, enlace del Word
+           (https://commons.wikimedia.org/wiki/File:A_model_of_peer-produced_knowledge_commons_lifecycles_and_governance.webm),
+           incrustado con el reproductor de Commons (?embedplayer=yes; C8). «Instrucción:» y «Leyenda:» no se muestran;
+           la leyenda va literal, sin «Video N.». EDITORIAL · el title del iframe sale del título de la leyenda. -->
+      <p class="ova-llamado" data-reveal><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Haga clic en el botón para reproducir el video.</p>
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <div class="ova-video ova-video--marco">
+          <div class="ova-video__frame" style="position:relative; padding-top:56.25%; border-radius:var(--r-lg); overflow:hidden; background:#000;">
+            <iframe src="https://commons.wikimedia.org/wiki/File:A_model_of_peer-produced_knowledge_commons_lifecycles_and_governance.webm?embedplayer=yes" title="A model of peer-produced knowledge commons lifecycles and governance" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute; inset:0; width:100%; height:100%;"></iframe>
+          </div>
+        </div>
+        <figcaption class="ova-figura__leyenda">
+          <strong>Fuente:</strong> Hill, B. M. (2025, 8 de agosto). <em>A model of peer-produced knowledge commons lifecycles and governance</em> [video]. Wikimedia Commons.
+        </figcaption>
+      </figure>
+
+      <!-- «Para reflexionar» sin rótulo en rojo, en negrilla en renglón propio: título y texto, no la pieza del catálogo (C5). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Para reflexionar</h3>
+      <p data-reveal>¿Qué diferencia existe entre definir una regla de gobierno y demostrar que esa regla se aplica durante el ciclo de vida del dato?</p>
+
+      <!-- DISEÑO: «Cierre de aprendizaje» no trae rótulo de componente y viene en negrilla en renglón propio: subtítulo
+           con viñeta nivel 2 y texto corrido (C3 por analogía, como en dpa-u02-adr tema3; de corrido, a confirmar). -->
+      <h3 class="ova-subtitulo ova-subtitulo--2 ova-subtitulo--vineta" data-reveal>Cierre de aprendizaje</h3>
+      <p data-reveal>Construya una relación entre una decisión de gobierno, su responsable, el punto del ciclo de vida afectado y la evidencia que permitiría comprobarla.</p>
+
+      <p data-reveal>Compruebe lo aprendido en este tema con la siguiente actividad.</p>
+
+      <!-- Ordenar (catálogo). Llamado: «Instrucción:» del Word. El «N.» de cada elemento no se muestra: es su lugar en el
+           Word (data-ova-order) y el número lo pone la pieza; los elementos van mezclados. -->
+      <h3 class="ova-rotulo dpa-rotulo--normal" data-reveal>Etapas del ciclo de vida del dato</h3>
+      <p class="ova-llamado" data-reveal><span class="ova-llamado__mano" aria-hidden="true"><iconify-icon icon="mdi:cursor-pointer"></iconify-icon></span>Ordene los elementos y después seleccione «Verificar orden».</p>
+      <ul class="ova-orden" data-reveal>
+        <li class="ova-orden__item" data-ova-order="4"><span class="ova-orden__num">1</span> Compartición.</li>
+        <li class="ova-orden__item" data-ova-order="1"><span class="ova-orden__num">2</span> Creación o captura.</li>
+        <li class="ova-orden__item" data-ova-order="6"><span class="ova-orden__num">3</span> Destrucción.</li>
+        <li class="ova-orden__item" data-ova-order="2"><span class="ova-orden__num">4</span> Almacenamiento.</li>
+        <li class="ova-orden__item" data-ova-order="5"><span class="ova-orden__num">5</span> Archivo.</li>
+        <li class="ova-orden__item" data-ova-order="3"><span class="ova-orden__num">6</span> Uso.</li>
+      </ul>
+      <button class="ova-btn ova-btn--primary" data-ova-orden-check data-reveal><iconify-icon icon="mdi:check-bold"></iconify-icon> Verificar orden</button>
+
+<!-- ova:extras -->
+<style>
+  /* Estilo propio de esta pantalla (andina/dpa-u03-gcp · tema1). No toca el motor ni la piel. Mismas reglas que
+     dpa-u02-adr. Nota y Fuente de las tablas sin cursiva (pedido del cliente, 2026-11-23; el Word no las trae en
+     cursiva) hasta KIT-022 #9. */
+  .ova-apa-tabla__nota, .ova-apa-tabla__fuente { font-style: normal; }
+  /* Rótulo de pieza a peso normal: en el Word el valor de «Título:» no va en negrilla (solo la etiqueta; C20). */
+  .ova-rotulo.dpa-rotulo--normal { font-weight: 400; }
+  /* DISEÑO · Foto decorativa tal como llegó del diseñador (02_img), que ya trae su marco y su sol: sin la mordida con
+     sol, la estrella ni los cuadros de la piel, y sin recortarla a franja (la variante de gov-u01-dcc, gov-u01-irp y
+     gov-u03-dcc, aprobada por el arquitecto el 2026-11-22). */
+  .ova-foto-ancha--tal-cual::before,
+  .ova-foto-ancha--tal-cual::after { content: none; }
+  .ova-foto-ancha--tal-cual img {
+    height: auto; max-height: none;
+    object-fit: contain;
+    border-radius: 0;
+  }
+  /* «Póngase a prueba»: la lista numerada va dentro del recuadro, a 12 px del párrafo que completa (como dpa-u01-mep
+     y dpa-u02-adr). */
+  .ova-destacado p + .ova-numerada { margin-top: 12px; }
+  /* Lupa de la ilustración colgada de la esquina en el celular, como en gov-u01-irp, gov-u02-ddd, pae-u01-fpta, dpa-u01-mep y dpa-u02-adr:
+     dentro del dibujo, a 390 px, tapa parte de la ilustración. Candidata a la piel de Andina por REQ.
+     10 px más afuera que en esas pantallas: a 390 px la lupa rozaba la última letra del rótulo «a quién se informa después» del dibujo
+     (captura del 2026-12-14). Queda a 4 px del borde de la pantalla, sin desborde. */
+  @media (max-width: 720px) { .ova-ilustracion .ova-ampliar { top: -14px; right: -16px; } }
+</style>
