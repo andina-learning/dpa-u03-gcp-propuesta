@@ -3889,3 +3889,22 @@ html:not([data-version="clara"]){--mn-fondo:linear-gradient(170deg,#00417B 42%,#
 .ova-numerada--icono .ova-numerada__num{font-size:2.5rem!important}
 .ova-numerada--icono .ova-numerada__icono{display:grid!important;place-items:center;width:52px;height:52px;border-radius:12px;background:#E3EAF3;color:#00417B;font-size:1.7rem}
 @media(max-width:720px){.ova-numerada--icono>.ova-numerada__item{grid-template-columns:52px minmax(0,1fr);column-gap:16px;padding:16px 18px!important}.ova-numerada--icono .ova-numerada__marca{flex-direction:column!important;gap:6px;justify-content:center}.ova-numerada--icono .ova-numerada__num{font-size:1.7rem!important}.ova-numerada--icono .ova-numerada__icono{width:44px;height:44px;font-size:1.45rem}}
+
+.ua-modelos{--g:#00417B;--l:#00417B;--p:#E3EAF3}
+.ua-modelos .d{display:block;width:100%;height:auto}
+.ua-modelos .d-lin{fill:none;stroke:var(--l);stroke-width:2.5}.ua-modelos .d-caja{fill:var(--p);stroke:var(--l);stroke-width:2.5}.ua-modelos .d-gob{fill:var(--g)}.ua-modelos .d-marco{fill:none;stroke:var(--l);stroke-width:2;stroke-dasharray:7 6}
+.ova-tarjetas.ua-modelos.ua-modelos .ova-tarjeta{border:0!important;padding:0!important}
+.ova-tarjetas.ua-modelos.ua-modelos h4{color:#00417B!important;font-size:1.5rem!important;letter-spacing:-.02em;margin:0 0 8px!important}
+.ova-tarjetas.ua-modelos.ua-modelos .ova-tarjeta__cuerpo{padding:0!important}
+.ova-tarjetas.ua-modelos.ua-modelos .ova-tarjeta:nth-child(3){--g:#F0B443;--l:#fff;--p:#00417B;}
+.ova-tarjetas.ua-modelos.ua-modelos.ua-modelos .ova-tarjeta:nth-child(3){background:#00417B!important}
+.ova-tarjetas.ua-modelos.ua-modelos .ova-tarjeta:nth-child(3) :is(h4,h4 strong,p,p strong){color:#fff!important}
+.ova-tarjetas.ua-modelos.ua-modelos{display:grid!important;grid-template-columns:1fr 1fr!important;gap:20px!important}
+.ova-tarjetas.ua-modelos.ua-modelos .ova-tarjeta{background:#E3EAF3!important;padding:30px 34px 34px!important}
+.ova-tarjetas.ua-modelos.ua-modelos .d{max-width:260px;margin:0 0 24px}
+.ova-tarjetas.ua-modelos.ua-modelos .ova-tarjeta:nth-child(3){grid-column:1/-1!important;display:grid!important;grid-template-columns:360px minmax(0,1fr);gap:44px;align-items:center;padding:38px 40px!important}
+.ova-tarjetas.ua-modelos.ua-modelos .ova-tarjeta:nth-child(3) .d{max-width:none;margin:0}
+.ova-tarjetas.ua-modelos.ua-modelos .ova-tarjeta:nth-child(3) h4{font-size:1.9rem!important}
+.ova-tarjetas.ua-modelos.ua-modelos .ova-tarjeta__avatar{display:none!important}
+@media(max-width:640px){.ova-tarjetas.ua-modelos.ua-modelos{grid-template-columns:1fr!important}
+.ova-tarjetas.ua-modelos.ua-modelos .ova-tarjeta,.ova-tarjetas.ua-modelos.ua-modelos .ova-tarjeta:nth-child(3){grid-template-columns:1fr;gap:24px;padding:26px 24px 28px!important}}
