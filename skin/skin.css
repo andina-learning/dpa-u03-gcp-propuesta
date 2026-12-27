@@ -3794,21 +3794,7 @@ html[data-sidebar-collapsed="true"]{--enc-h:calc((100vw - var(--sidebar-w-collap
 .ova-banner--claro .ova-banner__frase{font-size:clamp(1.45rem,2.7vw,2.1rem)!important;line-height:1.32;font-weight:300;color:var(--c-acento);text-align:left;max-width:none;margin:0;text-wrap:pretty}
 .ova-banner--claro strong{color:inherit!important;font-weight:700}
 
-.ova-tarjeta__avatar:has(iconify-icon),.ova-numerada__icono,.ova-tabs__icono{display:none!important}
 .ova-tabs__media{display:block!important}
-.ova-tarjeta,.ova-tarjetas{box-shadow:none!important}
-.ova-tarjetas:not(.ova-tarjetas--foto) .ova-tarjeta{background:none!important;border:0!important;border-top:3px solid var(--c-acento)!important;border-radius:0!important;transform:none!important}
-.ova-tarjetas:not(.ova-tarjetas--foto){background:none!important;border-radius:0!important;gap:32px!important;overflow:visible!important}
-.ova-tarjetas:not(.ova-tarjetas--foto) .ova-tarjeta__cuerpo{padding:18px 0 0!important;text-align:left!important;align-items:flex-start!important}
-.ova-tarjeta h4{font-size:1.2rem!important}
-.ova-tarjeta::before,.ova-tarjeta::after{display:none!important}
-.ova-tarjetas.ova-tarjetas--foto{display:block!important;background:none!important;border-radius:0!important;overflow:visible!important}
-.ova-tarjetas--foto .ova-tarjeta{display:grid!important;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:0 40px;align-items:center;background:none!important;border:0!important;border-top:1px solid #C9D5E3!important;border-radius:0!important;transform:none!important;padding:24px 0!important}
-.ova-tarjetas--foto .ova-tarjeta:last-child{border-bottom:1px solid #C9D5E3!important}
-.ova-tarjetas--foto .ova-tarjeta img{width:100%!important;height:auto!important;aspect-ratio:3/2;object-fit:cover;border-radius:0!important;transform:none!important}
-.ova-tarjetas--foto .ova-tarjeta__cuerpo{padding:0!important;max-width:58ch}
-.ova-tarjetas--foto .ova-tarjeta h4{font-size:1.6rem!important;line-height:1.2;letter-spacing:-.02em;color:var(--c-acento)!important;margin:0 0 8px!important}
-@media(max-width:640px){.ova-tarjetas--foto .ova-tarjeta{grid-template-columns:1fr;gap:16px;padding:22px 0!important}.ova-tarjetas--foto .ova-tarjeta h4{font-size:1.4rem!important}}
 
 .ova-giro__cara{border-radius:0!important;box-shadow:none!important}
 .ova-giro__frente{background:#00417B!important}
@@ -3871,3 +3857,35 @@ html[data-sidebar-collapsed="true"]{--enc-h:calc((100vw - var(--sidebar-w-collap
 .ova-burger{background:#00417B!important}
 
 html:not([data-version="clara"]){--mn-fondo:linear-gradient(170deg,#00417B 42%,#001E3A 100%)}
+
+.ova-tabs__icono{display:none!important}
+.ova-tarjetas>.ova-tarjeta::before{display:none!important}
+.ova-tarjetas>.ova-tarjeta{transform:none!important;box-shadow:none!important}
+.ova-tarjetas:not(.ova-tarjetas--conectadas)>.ova-tarjeta{background:#fff!important;border:1px solid #CBD6E3!important;border-radius:14px!important;overflow:hidden}
+.ova-tarjetas .ova-tarjeta__cuerpo h4{font-size:1.25rem!important;letter-spacing:-.015em;color:#00417B!important;margin-bottom:8px!important}
+.ova-tarjetas .ova-tarjeta__cuerpo p{font-size:1rem!important;line-height:1.6!important}
+.ova-tarjetas .ova-tarjeta__avatar:has(iconify-icon){width:60px!important;height:60px!important;border-radius:12px!important;background:#E3EAF3!important;color:#00417B!important;font-size:1.9rem!important}
+.ova-tarjetas--foto>.ova-tarjeta>img{width:100%;height:200px;aspect-ratio:auto;object-fit:cover;border-radius:0!important}
+.ova-tarjetas--foto .ova-tarjeta__cuerpo{padding:20px 24px 26px!important}
+@media(min-width:900px){
+.ova-tarjetas--foto:has(>.ova-tarjeta:nth-child(5):last-child)>.ova-tarjeta:nth-child(n){grid-column:span 2!important}
+.ova-tarjetas--foto:has(>.ova-tarjeta:nth-child(5):last-child)>.ova-tarjeta:nth-child(-n+2){grid-column:span 3!important}
+.ova-tarjetas--foto:has(>.ova-tarjeta:nth-child(5):last-child)>.ova-tarjeta:nth-child(-n+2)>img{height:250px}}
+.ova-tarjetas--centradas>.ova-tarjeta{padding:30px 14px 12px!important}
+.ova-tarjetas--conectadas.ova-tarjetas--claras{gap:0!important;border:1px solid #A9BACB;border-radius:14px!important;overflow:hidden;background:#fff}
+.ova-tarjetas--conectadas.ova-tarjetas--claras>.ova-tarjeta{--fr:#E3EAF3;background:linear-gradient(var(--fr) 0 84px,#fff 84px)!important;border:0!important;border-radius:0!important}
+.ova-tarjetas--conectadas.ova-tarjetas--claras>.ova-tarjeta:nth-child(2){--fr:#CDDEEF}
+.ova-tarjetas--conectadas.ova-tarjetas--claras>.ova-tarjeta:nth-child(3){--fr:#B4CFE9}
+.ova-tarjetas--conectadas.ova-tarjetas--claras>.ova-tarjeta+.ova-tarjeta{border-left:1px solid #CBD6E3!important}
+.ova-tarjetas--conectadas.ova-tarjetas--claras .ova-tarjeta__cuerpo{display:grid!important;grid-template-columns:48px minmax(0,1fr);grid-template-rows:84px auto;gap:0 12px;align-items:center;padding:0 22px 28px!important}
+.ova-tarjetas--conectadas.ova-tarjetas--claras .ova-tarjeta__avatar:has(iconify-icon){width:48px!important;height:48px!important;margin:0!important;background:#fff!important;font-size:1.6rem!important}
+.ova-tarjetas--conectadas.ova-tarjetas--claras .ova-tarjeta__cuerpo h4{margin:0!important}
+.ova-tarjetas--conectadas.ova-tarjetas--claras .ova-tarjeta__cuerpo p{grid-column:1/-1;padding-top:22px;align-self:start}
+@media(max-width:820px){.ova-tarjetas--conectadas.ova-tarjetas--claras{grid-template-columns:1fr!important}.ova-tarjetas--conectadas.ova-tarjetas--claras>.ova-tarjeta+.ova-tarjeta{border-left:0!important}}
+.ova-numerada.ova-numerada--icono{gap:0;border:1px solid #CBD6E3;border-radius:14px;background:#fff;overflow:hidden}
+.ova-numerada--icono>.ova-numerada__item{grid-template-columns:128px minmax(0,1fr);align-items:center;column-gap:24px;padding:18px 28px!important;border-top:1px solid #DCE4ED!important}
+.ova-numerada--icono>.ova-numerada__item:first-child{border-top:0!important}
+.ova-numerada--icono .ova-numerada__marca{flex-direction:row!important;align-items:center;justify-content:space-between;gap:12px}
+.ova-numerada--icono .ova-numerada__num{font-size:2.5rem!important}
+.ova-numerada--icono .ova-numerada__icono{display:grid!important;place-items:center;width:52px;height:52px;border-radius:12px;background:#E3EAF3;color:#00417B;font-size:1.7rem}
+@media(max-width:720px){.ova-numerada--icono>.ova-numerada__item{grid-template-columns:52px minmax(0,1fr);column-gap:16px;padding:16px 18px!important}.ova-numerada--icono .ova-numerada__marca{flex-direction:column!important;gap:6px;justify-content:center}.ova-numerada--icono .ova-numerada__num{font-size:1.7rem!important}.ova-numerada--icono .ova-numerada__icono{width:44px;height:44px;font-size:1.45rem}}
