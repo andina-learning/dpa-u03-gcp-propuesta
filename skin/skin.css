@@ -3869,3 +3869,5 @@ html[data-sidebar-collapsed="true"]{--enc-h:calc((100vw - var(--sidebar-w-collap
 .ova-campo.ua-sin-icono>*{grid-column:1!important}
 .ova-banner--claro{margin-inline:0!important;width:auto!important}
 .ova-burger{background:#00417B!important}
+
+html:not([data-version="clara"]){--mn-fondo:linear-gradient(170deg,#00417B 42%,#001E3A 100%)}
