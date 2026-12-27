@@ -3927,3 +3927,6 @@ html:not([data-version="clara"]){--mn-fondo:linear-gradient(170deg,#00417B 42%,#
 .ova-screen-nav__btn{border-radius:14px!important}
 @media(max-width:640px){.ova-acordeon .ova-acordeon__head{padding:18px!important}.ova-acordeon .ova-acordeon__item .ova-acordeon__body-inner{padding-inline:18px}.ova-vs .ova-vs__card{padding:22px 20px 24px!important}}
 @media(max-width:720px){.ova-destacados .ova-destacado{margin-inline:0!important}}
+
+.ova-topbar .ova-topbar__actions .ova-iconbtn.ua-anterior{display:grid!important;background:#E3EAF3;color:#00417B}
+.ova-topbar .ova-iconbtn.ua-anterior:hover{background:#CFDBEA}

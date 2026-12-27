@@ -557,3 +557,22 @@
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', iniciar) : iniciar();
 })();
 
+
+/* Botón «Anterior» en la barra de arriba, junto al de avanzar. Toma el destino del botón «Anterior» del pie de la pantalla. */
+(() => {
+  'use strict';
+  function poner() {
+    const sig = document.querySelector('.ova-topbar [data-ova-next-iconbtn]');
+    const pie = document.querySelector('.ova-screen-nav__btn--prev');
+    if (!sig || !pie || sig.parentElement.querySelector('.ua-anterior')) return;
+    const a = document.createElement('a');
+    a.className = 'ova-iconbtn ua-anterior';
+    a.href = pie.getAttribute('href');
+    a.title = 'Anterior: ' + pie.querySelector('strong').textContent;
+    a.setAttribute('aria-label', a.title);
+    a.innerHTML = '<iconify-icon icon="mdi:arrow-left"></iconify-icon>';
+    sig.before(a);
+  }
+  const iniciar = () => { poner(); new MutationObserver(poner).observe(document.body, { childList: true, subtree: true }); };
+  document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', iniciar) : iniciar();
+})();
