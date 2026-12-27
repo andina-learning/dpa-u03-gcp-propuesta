@@ -3930,3 +3930,11 @@ html:not([data-version="clara"]){--mn-fondo:linear-gradient(170deg,#00417B 42%,#
 
 .ova-topbar .ova-topbar__actions .ova-iconbtn.ua-anterior{display:grid!important;background:#E3EAF3;color:#00417B}
 .ova-topbar .ova-iconbtn.ua-anterior:hover{background:#CFDBEA}
+
+.ova-vs.ova-vs{position:relative;gap:40px!important}
+.ova-vs .ova-vs__divider{display:grid!important;place-items:center;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:60px;height:60px;margin:0;border-radius:50%;background:#00417B!important;color:#fff!important;font-size:1.05rem;font-weight:700;letter-spacing:0;border:0!important;box-shadow:0 0 0 6px var(--bg-base,#F7F9FD)!important;z-index:1}
+@media(max-width:720px){.ova-vs.ova-vs{gap:0!important}.ova-vs .ova-vs__divider{position:relative;left:auto;top:auto;transform:none;justify-self:center;margin:-12px 0;width:54px;height:54px}}
+
+.ova-giro__frente{background:linear-gradient(170deg,#00417B 42%,#001E3A 100%)!important}
+.ova-giro__num{color:#3FC0F0!important;font-weight:700!important;font-size:3.2rem!important}
+.ova-ilustracion picture{display:block}
