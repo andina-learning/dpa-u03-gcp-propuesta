@@ -3908,3 +3908,22 @@ html:not([data-version="clara"]){--mn-fondo:linear-gradient(170deg,#00417B 42%,#
 .ova-tarjetas.ua-modelos.ua-modelos .ova-tarjeta__avatar{display:none!important}
 @media(max-width:640px){.ova-tarjetas.ua-modelos.ua-modelos{grid-template-columns:1fr!important}
 .ova-tarjetas.ua-modelos.ua-modelos .ova-tarjeta,.ova-tarjetas.ua-modelos.ua-modelos .ova-tarjeta:nth-child(3){grid-template-columns:1fr;gap:24px;padding:26px 24px 28px!important}}
+
+.ova-tabs,.ova-tabs.ova-tabs--pildoras{border-radius:14px!important;overflow:hidden}
+.ova-destacado,.ova-episodio,.ova-giro__cara{border-radius:14px!important}
+.ova-tabla{border:1px solid #CBD6E3!important;border-radius:14px!important;background:#fff!important;overflow-y:hidden}
+.ova-tabla tbody tr:last-child>*{border-bottom:0!important}
+.ova-acordeon{border:1px solid #CBD6E3;border-radius:14px;background:#fff;overflow:hidden}
+.ova-acordeon .ova-acordeon__item:first-child{border-top:0!important}
+.ova-acordeon .ova-acordeon__item:last-child{border-bottom:0!important}
+.ova-acordeon .ova-acordeon__head{padding:20px 26px!important}
+.ova-acordeon .ova-acordeon__item .ova-acordeon__body-inner{padding-inline:26px 60px}
+.ova-acordeon__item.is-open .ova-acordeon__head{background:#E3EAF3!important}
+.ova-acordeon__item.is-open .ova-acordeon__body-inner{padding-top:20px}
+.ova-vs.ova-vs{gap:20px!important;align-items:stretch!important}
+.ova-vs .ova-vs__card{background:#fff!important;border:1px solid #CBD6E3!important;border-radius:14px!important;padding:26px 28px 28px!important}
+.ova-vs .ova-vs__card-tag{color:#00417B!important;font-size:1.25rem!important}
+.ova-orden__item,.ova-empar__item{border-radius:12px!important;background:#fff!important;border:1px solid #CBD6E3!important}
+.ova-screen-nav__btn{border-radius:14px!important}
+@media(max-width:640px){.ova-acordeon .ova-acordeon__head{padding:18px!important}.ova-acordeon .ova-acordeon__item .ova-acordeon__body-inner{padding-inline:18px}.ova-vs .ova-vs__card{padding:22px 20px 24px!important}}
+@media(max-width:720px){.ova-destacados .ova-destacado{margin-inline:0!important}}
